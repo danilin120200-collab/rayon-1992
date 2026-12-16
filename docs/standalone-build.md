@@ -9,7 +9,7 @@ git lfs pull
 .\tools\Package-Win64.ps1 -OutputRoot C:\CityRunnerStudio\RayonBuilds -Configuration Development
 ```
 
-With a copy already hydrated, a preflight without a full cook is available via `-VerifyContentOnly`. The current Blueprint-only project can use the installed UE4 Win64 game target, provided UE4 AutomationTool confirms a valid receipt and no native module is needed; if native code is adopted, revisit compiler requirements and do not silently reuse the precompiled target.
+With a copy already hydrated, a preflight without a full cook is available via `-VerifyContentOnly`. The current Blueprint-only project can use the installed UE4 Win64 game target, provided UE4 AutomationTool confirms a valid receipt and no native module is needed. The Python, editor utility and Sequencer scripting extensions are restricted to the Editor target; native Sequencer playback and its cooked content remain part of the game; if native code is adopted, revisit compiler requirements and do not silently reuse the precompiled target.
 
 The script makes a new revision-named directory and writes the build provenance separately from the distributable. Run **WindowsNoEditor/Rayon1992.exe**. For a direct download, archive the **whole WindowsNoEditor folder**, including the engine/requirements and game content, not just the executable. Extract before running. A development preview is not a signed Shipping game, clean-machine validation, or Steam release.
 
