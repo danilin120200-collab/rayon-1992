@@ -88,7 +88,16 @@ def build(design):
     mask = sample('arm', 420, 'SAMPLERTYPE_MASKS')
     paint_tint = node('Constant3Vector', -465, -680, constant=u.LinearColor(*tint, 1.0))
     soft = node('LinearInterpolate', -570, -470, const_a=(0.24 if style == 'LandingOilPaint' else 0.38), const_alpha=contrast)
-    connect(color, soft, 'B', 'RGB')
+    if style == 'WornStairConcrete':
+        # Neutralize some earth hue without losing the aggregate and wear variation.
+        luminance = node('DotProduct', -840, -680)
+        coefficients = node('Constant3Vector', -1100, -690, constant=u.LinearColor(0.2126,0.7152,0.0722,1.0))
+        connect(color, luminance, 'A', 'RGB'); connect(coefficients, luminance, 'B')
+        desat = node('LinearInterpolate', -690, -540, const_alpha=0.58)
+        connect(color, desat, 'A', 'RGB'); connect(luminance, desat, 'B')
+        connect(desat, soft, 'B')
+    else:
+        connect(color, soft, 'B', 'RGB')
     blend = node('Multiply', -280, -465)
     connect(soft, blend, 'A'); connect(paint_tint, blend, 'B')
     prop(blend, 'BASE_COLOR')

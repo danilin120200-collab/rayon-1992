@@ -16,6 +16,7 @@ MAP = '/Game/Rayon1992/Maps/L_ApartmentCourtyard_Graybox'
 VIEWS = [
     ('01-Landing-Textured', (585,117,280), (690,109,252), 72),
     ('02-Stair-Close-Textured', (160,162,444), (175,289,477), 68),
+    ('03-Material-Swatches', (9420,0,6040), (10000,0,6000), 57),
 ]
 
 def aim(a,b):
@@ -38,6 +39,24 @@ def run():
                     count[key] += 1
     assert min(count.values()) > 0, 'No mapped slots: ' + str(count)
     u.log('RAYON_PBR_TEMPORARY_SLOTS ' + str(count))
+    # Equal-scale panels isolated above the existing level, not saved.
+    cube = u.load_asset('/Engine/BasicShapes/Cube.Cube')
+    for i, key in enumerate(('M_StairwellPaint', 'M_StairwellPlaster', 'M_StairwellConcrete')):
+        actor = u.EditorLevelLibrary.spawn_actor_from_class(u.StaticMeshActor, u.Vector(10000, 190*(i-1), 6000), u.Rotator(), True)
+        actor.set_actor_scale3d(u.Vector(.14,1.76,2.52))
+        comp = actor.get_component_by_class(u.StaticMeshComponent)
+        comp.set_static_mesh(cube)
+        comp.set_material(0,mats[key])
+    light = u.EditorLevelLibrary.spawn_actor_from_class(u.PointLight, u.Vector(9750,-180,6180), u.Rotator(), True)
+    lc = light.get_component_by_class(u.PointLightComponent)
+    lc.set_editor_property('attenuation_radius',1100.0)
+    lc.set_editor_property('intensity_units',u.LightUnits.LUMENS)
+    lc.set_intensity(560.0)
+    light2 = u.EditorLevelLibrary.spawn_actor_from_class(u.PointLight, u.Vector(9730,260,5950), u.Rotator(), True)
+    lc2 = light2.get_component_by_class(u.PointLightComponent)
+    lc2.set_editor_property('attenuation_radius',1100.0)
+    lc2.set_editor_property('intensity_units',u.LightUnits.LUMENS)
+    lc2.set_intensity(240.0)
     camera = u.EditorLevelLibrary.spawn_actor_from_class(u.SceneCapture2D, u.Vector(*VIEWS[0][1]), aim(VIEWS[0][1], VIEWS[0][2]), True)
     sc = camera.get_component_by_class(u.SceneCaptureComponent2D)
     sc.set_editor_property('capture_every_frame', False)
@@ -56,6 +75,16 @@ def run():
             camera.set_actor_location(u.Vector(*p),False,True)
             camera.set_actor_rotation(aim(p,q),True)
             sc.set_editor_property('fov_angle', fov)
+            if data['index'] == 2:
+                settings = u.PostProcessSettings()
+                for key,val in {
+                    'override_auto_exposure_method':True,'auto_exposure_method':u.AutoExposureMethod.AEM_MANUAL,
+                    'override_auto_exposure_apply_physical_camera_exposure':True,'auto_exposure_apply_physical_camera_exposure':False,
+                    'override_auto_exposure_bias':True,'auto_exposure_bias':-1.6,
+                    'override_bloom_intensity':True,'bloom_intensity':0.0}.items():
+                    settings.set_editor_property(key,val)
+                sc.set_editor_property('post_process_settings',settings)
+                sc.set_editor_property('post_process_blend_weight',1.0)
             sc.capture_scene()
             sc.capture_scene()
             u.RenderingLibrary.export_render_target(world,rt,OUT,name+'.png')
