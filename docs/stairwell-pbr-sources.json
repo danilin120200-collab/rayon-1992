@@ -1,0 +1,101 @@
+[
+  {
+    "asset": "painted_concrete",
+    "map": "diff",
+    "file": "painted_concrete-diff.png",
+    "dimensions": "1024x1024",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/painted_concrete/painted_concrete_diff_1k.png",
+    "md5": "0f7c67e0500716b4b71056864194f55b",
+    "sha256": "021c8198ad102558cb94bdc86573d1b3353470e0a273892405a8b3e88bf52dbf",
+    "license": "CC0-1.0",
+    "source": "https://polyhaven.com/a/painted_concrete"
+  },
+  {
+    "asset": "painted_concrete",
+    "map": "nor_dx",
+    "file": "painted_concrete-nor_dx.png",
+    "dimensions": "1024x1024",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/painted_concrete/painted_concrete_nor_dx_1k.png",
+    "md5": "dba0a1723b42b9bbb24953883044cee1",
+    "sha256": "8d3f505461557cd909838c0f16744fda714a0feb4d3568894fa48f23c5bb76ec",
+    "license": "CC0-1.0",
+    "source": "https://polyhaven.com/a/painted_concrete"
+  },
+  {
+    "asset": "painted_concrete",
+    "map": "arm",
+    "file": "painted_concrete-arm.png",
+    "dimensions": "1024x1024",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/painted_concrete/painted_concrete_arm_1k.png",
+    "md5": "0753ca9714a000323498ddaf36dc2553",
+    "sha256": "4b0110e2d59e1cc31ddac5b91a41a2b480bd8157d0e8051c230c9c787248da4e",
+    "license": "CC0-1.0",
+    "source": "https://polyhaven.com/a/painted_concrete"
+  },
+  {
+    "asset": "painted_plaster_wall",
+    "map": "diff",
+    "file": "painted_plaster_wall-diff.png",
+    "dimensions": "1024x1024",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/painted_plaster_wall/painted_plaster_wall_diff_1k.png",
+    "md5": "a579bdf62c32e5d8ada9b167da322416",
+    "sha256": "3a4516b94c7072b201c0423811d709ed955230114d9319888a9850ee64453d71",
+    "license": "CC0-1.0",
+    "source": "https://polyhaven.com/a/painted_plaster_wall"
+  },
+  {
+    "asset": "painted_plaster_wall",
+    "map": "nor_dx",
+    "file": "painted_plaster_wall-nor_dx.png",
+    "dimensions": "1024x1024",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/painted_plaster_wall/painted_plaster_wall_nor_dx_1k.png",
+    "md5": "0a6104ec9e3da58ed4e835f4a232a3fb",
+    "sha256": "98fdfd450e8bc9b982c90466a9936b608d9364098f625263924e9a91259d4668",
+    "license": "CC0-1.0",
+    "source": "https://polyhaven.com/a/painted_plaster_wall"
+  },
+  {
+    "asset": "painted_plaster_wall",
+    "map": "arm",
+    "file": "painted_plaster_wall-arm.png",
+    "dimensions": "1024x1024",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/painted_plaster_wall/painted_plaster_wall_arm_1k.png",
+    "md5": "49999d9339d68766779ba7208aad0a7a",
+    "sha256": "aeeee8ebd5854b536f0fecc83b92b4af4851ab6e78cb945c006dec55929222e0",
+    "license": "CC0-1.0",
+    "source": "https://polyhaven.com/a/painted_plaster_wall"
+  },
+  {
+    "asset": "concrete_floor",
+    "map": "diff",
+    "file": "concrete_floor-diff.png",
+    "dimensions": "1024x1024",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/concrete_floor/concrete_floor_diff_1k.png",
+    "md5": "148161026a79e05d55136265e25136ca",
+    "sha256": "ef52fafc07f1e577be40e2de1b69111534544f108068ef8a497a59c8336ae1df",
+    "license": "CC0-1.0",
+    "source": "https://polyhaven.com/a/concrete_floor"
+  },
+  {
+    "asset": "concrete_floor",
+    "map": "nor_dx",
+    "file": "concrete_floor-nor_dx.png",
+    "dimensions": "1024x1024",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/concrete_floor/concrete_floor_nor_dx_1k.png",
+    "md5": "5dce0213c6b7c8dcc70e4ecce16d77c8",
+    "sha256": "58c911bcd436134e36c39248d6b3953891133b8a825f7b30b659570c64bc45e4",
+    "license": "CC0-1.0",
+    "source": "https://polyhaven.com/a/concrete_floor"
+  },
+  {
+    "asset": "concrete_floor",
+    "map": "arm",
+    "file": "concrete_floor-arm.png",
+    "dimensions": "1024x1024",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/concrete_floor/concrete_floor_arm_1k.png",
+    "md5": "34d314565917ae8dbc60c5a15e9b7f35",
+    "sha256": "8c8f4aa55ba7575d1fe53067266844ca0e21daa0d0057c071a315c264e0322b7",
+    "license": "CC0-1.0",
+    "source": "https://polyhaven.com/a/concrete_floor"
+  }
+]
