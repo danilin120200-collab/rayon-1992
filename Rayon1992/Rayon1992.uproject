@@ -6,15 +6,24 @@
   "Plugins": [
     {
       "Name": "PythonScriptPlugin",
-      "Enabled": true
+      "Enabled": true,
+      "WhitelistTargets": [
+        "Editor"
+      ]
     },
     {
       "Name": "EditorScriptingUtilities",
-      "Enabled": true
+      "Enabled": true,
+      "WhitelistTargets": [
+        "Editor"
+      ]
     },
     {
       "Name": "SequencerScripting",
-      "Enabled": true
+      "Enabled": true,
+      "WhitelistTargets": [
+        "Editor"
+      ]
     }
   ]
 }
