@@ -1,0 +1,15 @@
+# Second-floor landing look development
+
+This is an isolated source-map copy comparison, not a production map change. The tool opens the original copied apartment/courtyard map, holds camera and exposure constant between takes, then adjusts only one second-floor landing and descending flight. Its edits are transient and are never saved. On the first-generation source stair geometry, one thick wall mesh spans multiple storeys; the preview uses thin non-colliding overlays exactly at its inside face so the art can be assessed without replacing or moving load-bearing geometry or contaminating the package.
+
+## Apply with the environment owner
+
+- Existing landing shell remains. Put `M_LandingOilPaint` below the historical paint line, about 120 cm above local landing level; put `M_UpperWallPlaster` above it. Cut physical final wall surfaces or add two material sections, not production overlay boxes. Use the same lighting pass for paint and plaster and retain lower reflectivity on damp concrete.
+- The nine F02-B treads, their adjacent landing and half landing use `M_WornStairConcrete` in the preview. On final modeled treads project UVs at roughly 2.1 m per tile with varied offsets across neighboring steps. The underlying collision is independent and unchanged.
+- The original game-ready rounded prop under `/Game/Rayon1992/Props/Stairwell/SM_WovenThresholdMat` is 72 × 45 × 1.05 cm. Its model origin is centered at bottom surface. Place it within about 0.1–0.2 cm of the finished floor using NoCollision. The manufactured model and original procedurally woven color and DirectX normal textures can be rebuilt with `tools/build_original_threshold_mat.py` in the UE 4.27 editor-only Python commandlet. No images or geometry were taken from any other game.
+- The paired shoes are rearranged existing original Entryway mesh components, not newly modeled assets. Put them at a doorway edge outside normal circulation, with no collision. The comparator does not alter any door Blueprint, mesh swing, proportions, or handle mechanics.
+- Wood frame and handle wear should be a separate close-up flourish after this surface decision. Use selectively lightened jamb contact points and darker unpolished recesses, not uniform edge highlighting. This preview does not claim that final door wear is implemented.
+
+## Reproduce the preview
+
+Set `RAYON_STAIR_COMPARE_OUT` to an external output folder. Use an isolated copy and launch `UE4Editor.exe` with its project, `-ExecCmds="py <absolute path to tools/compare_stairwell_landing.py>" -RenderOffScreen -unattended`. Headless validation only: set `RAYON_STAIR_COMPARE_QA=1` and use regular UE4Editor.exe with `-NullRHI -ExecCmds="py <script>,Quit"` instead of `-RenderOffScreen`. The two matching PNG pairs are generated in one actual D3D11 renderer session with the existing scene lights, no image generation or post-process retouching. The mannequin is a size reference, not the intended lead character. Do not assign the proof shots a frame rate or publish the images with the game's final visuals.
