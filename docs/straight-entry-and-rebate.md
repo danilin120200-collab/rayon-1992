@@ -1,0 +1,9 @@
+# Straight entry, Flat 24 frame and second-landing cabinet
+
+The home entry now has aligned exterior and inner portals on the lower flight's centreline. The old side opening is closed; the extra number 19 and its frame, trim, number and hardware are removed. The remaining first-floor apartment doors are to the sides, with 17 and 20 on the south wall and 18 on the north. The approach connects directly to the old courtyard slab without changing yard props.
+
+Flat 24 has a real fixed stepped reveal, transom backing and small moving rubber lips attached to its original physics leaf. The fixed and moving dressing has no collision; it cannot block the capsule or add motor force. The existing physical push from inside, sustained opening while occupied and damped closer are retained. Closed return by pressing E is **not** in this checkpoint. No hand animation is claimed.
+
+The same upper slab uses single-surface floor zones on top but neutral plaster below, so the new ground vestibule does not show an upside-down tiled floor. One original second-floor cabinet has muted green enamel, localized wear, a stamped plate and attached conduits. There are no new lights or blocking props, and no imported textures or copied reference pixels.
+
+UE 4.27.2: a 105 x 192 cm capsule fitted the apartment kitchen and an 84 x 192 cm capsule checked the route; actual stock character movement went from the original apartment through both flights and both aligned portals, then turned on the paved approach and reached the original courtyard. The original push test measured auto-close in 0.93 s after clearing. The authored build scripts are derived from the camera checkpoint 0097cc9; place dress/portals before applying finish_entry_joinery.py. The walk QA script saves a fixture, so run it only in a disposable test copy.
