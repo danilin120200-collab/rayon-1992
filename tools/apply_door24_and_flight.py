@@ -6,7 +6,7 @@ E=u.EditorLevelLibrary
 MAP='/Game/Rayon1992/Maps/L_ApartmentCourtyard_Graybox'
 ART='/Game/Rayon1992/Props/LandingDoor24/'
 PBR='/Game/Rayon1992/Materials/StairwellPBR/'
-PANEL='/Game/Rayon1992/LookDevScratch/'
+PANEL='/Game/Rayon1992/Props/Stairwell/LandingFinish/'
 LABEL='RAYON LOOKDEV - '
 LEGACY=('Stained wood inset ','Wood door stile ','Handle plate ','Lever handle ',
         'Flat 24 revised - distinct exterior pull plate','Flat 24 revised - worn exterior grip')
@@ -102,6 +102,20 @@ def apply(transient=True):
     for n in tread_labels|floor_labels: comp(by[n]).set_material(0,mats['M_WornStairConcrete'])
     lower=spawn('flight lower paint',panels['Lower'],(425,314.45,270),(1,1,1),material=mats['M_LandingOilPaint'],transient=transient)
     upper=spawn('flight upper plaster',panels['Upper'],(425,314.45,394),(1,1,1),material=mats['M_UpperWallPlaster'],transient=transient)
+    # Optional candidate-only localized diffuse bounce for the actual dark landing.
+    old_bounce=by.get(LABEL+'Flat 24 diffuse bounce')
+    if old_bounce:
+        assert old_bounce.get_component_by_class(u.PointLightComponent)
+        assert E.destroy_actor(old_bounce)
+    if os.environ.get('RAYON_DOOR24_NIGHTLY_BOUNCE')=='1':
+        light=E.spawn_actor_from_class(u.PointLight,V((164,55,428)),u.Rotator(),transient)
+        light.set_actor_label(LABEL+'Flat 24 diffuse bounce')
+        c=light.get_component_by_class(u.PointLightComponent)
+        c.set_editor_property('intensity_units',u.LightUnits.LUMENS)
+        c.set_editor_property('attenuation_radius',245.0)
+        c.set_editor_property('cast_shadows',False)
+        c.set_intensity(102.0)
+        u.log('RAYON_DOOR24_BOUNCE_OK 102 lumen shadowless local practical approximation')
     assert signature(body)==before,'Original body state changed'
     assert all(xyz(by[n].get_actor_location())==q for n,q in proof_protected.items()), 'Approved seal/rebate/number moved'
     assert all(comp(a).get_collision_enabled()==u.CollisionEnabled.NO_COLLISION for a in created+[lower,upper])
@@ -112,7 +126,7 @@ def run():
     assert E.load_level(MAP)
     save=os.environ.get('RAYON_DOOR24_APPLY_SAVE')=='1'
     if save:
-        assert os.path.basename(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))).lower() == 'rayon-1992-door24-integration', 'Save restricted to named disposable checkout'
+        assert os.path.basename(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))).lower() in ('rayon-1992-door24-integration','rayon-1992-house-nightly'), 'Save restricted to named disposable checkout'
     apply(transient=not save)
     if save:
         assert E.save_current_level()

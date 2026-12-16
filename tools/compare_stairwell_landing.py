@@ -35,7 +35,7 @@ def dressing():
         'Upper':((425,314.45,394),'M_UpperWallPlaster'),
     }
     for k,(p,m) in cfg.items():
-        panel=u.load_asset('/Game/Rayon1992/LookDevScratch/SM_WallSample'+k)
+        panel=u.load_asset('/Game/Rayon1992/Props/Stairwell/LandingFinish/SM_WallSample'+k)
         assert panel, 'Generate temporary 2m UV proof panel with tools/build_stairwell_lookdev_panels.py'
         box(panel,'LOOKDEV ONLY physical UV '+k,p,(100,100,100),mats[m])
     count=0

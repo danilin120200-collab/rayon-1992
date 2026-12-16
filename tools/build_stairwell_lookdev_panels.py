@@ -1,7 +1,7 @@
 """Generate the temporary two wall-surface samples for the second-floor renderer check."""
 import os,tempfile,unreal as u
 tmp=tempfile.gettempdir()
-d='/Game/Rayon1992/LookDevScratch'
+d='/Game/Rayon1992/Props/Stairwell/LandingFinish'
 at=u.AssetToolsHelpers.get_asset_tools()
 for name,height in (('SM_WallSampleLower',124.0),('SM_WallSampleUpper',172.0)):
     path=os.path.join(tmp,name+'.obj')
