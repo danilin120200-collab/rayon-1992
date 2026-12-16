@@ -1,0 +1,79 @@
+"""Actual template-controller movement in bigger rooms; scratch only."""
+import math,os,traceback,unreal
+E=unreal.EditorLevelLibrary;G=unreal.GameplayStatics;V=unreal.Vector;R=unreal.Rotator
+A=unreal.AssetRegistryHelpers.get_asset_registry()
+M="/Game/Rayon1992/Maps/L_ApartmentCourtyard_Graybox";P="RayonAdultRoomProbe"
+S={"i":0,"wait":0,"part":0,"t":0,"last":-1}
+assert os.environ.get("RAYON_ADULT_ROOM_QA")=="scratch"
+steps=[
+ ("kitchen_approach","y",1,148.,"Go in through actual framed arch"),
+ ("kitchen_turn","x",-1,-216.,"Adult kitchen aisle alongside furniture"),
+ ("kitchen_interior","y",1,185.,"Go toward work area at window"),
+ ("kitchen_retreat","y",-1,110.,"Back along same keep-clear strip"),
+ ("kitchen_align","x",1,-148.,"Align to arch"),
+ ("kitchen_back","y",-1,2.,"Return to corridor"),
+ ("hall_bath_align","x",1,-109.,"Bathroom door approach"),
+ ("bath_doorway","y",-1,-136.,"Through the true inward-opening door"),
+ ("pan_front","y",-1,-145.9,"Standing in front of seat/knee zone"),
+ ("pan_back","y",1,-131.3,"Retreat to clearance strip without stepping onto seat"),
+ ("tub_along","x",-1,-264.,"Cross enlarged bathroom without clipping fixtures"),
+ ("tub_approach","y",-1,-135.3,"Approach broad side of full-size bathtub"),
+ ("tub_back","y",1,-131.3,"Retreat from bath tub body"),
+ ("sink_approach","x",-1,-292.3,"Approach and turn at separate west-wall access to sink"),
+ ("sink_retreat_east","x",1,-109.,"Walk back to door clear of fixtures"),
+ ("bath_retreat","y",1,-6.,"Return to hall without taking collision shortcuts"),
+]
+def log(x):unreal.log("RAYON_FIXTURE_WALK "+str(x))
+def need(x,m):
+ if not x:raise RuntimeError(m)
+def close():
+ unreal.unregister_slate_post_tick_callback(S["cb"])
+ E.editor_end_play();unreal.SystemLibrary.execute_console_command(E.get_editor_world(),"QUIT_EDITOR")
+def tick(_):
+ try:
+  w=E.get_game_world()
+  if not w or "UEDPIE" not in w.get_path_name():return
+  p=G.get_all_actors_with_tag(w,unreal.Name(P))[0];q=p.get_actor_location();dt=G.get_world_delta_seconds(w)
+  n,axis,sgn,end,expected=steps[S["i"]]
+  S["t"]+=dt;S["part"]+=dt
+  k=int(S["t"]*3)
+  if k!=S["last"]:
+   S["last"]=k;log("tick %s t=%.2f x=%.1f y=%.1f z=%.1f"%(n,S["part"],q.x,q.y,q.z))
+  if abs(q.z-368.1)>=5:
+   for a in unreal.GameplayStatics.get_all_actors_of_class(w,unreal.StaticMeshActor):
+    c,e=a.get_actor_bounds(True)
+    if not (e.x>0 and e.y>0 and e.z>0):continue
+    if c.z-e.z>320 or c.z+e.z<271:continue
+    if abs(q.x-c.x)<=44+e.x and abs(q.y-c.y)<=44+e.y:
+     log("FLOOR_CLIMB_DUMP %s %s c=(%.1f %.1f %.1f) scale=(%.1f %.1f %.1f) collision=%s"%(a.get_name(),a.get_actor_label(),c.x,c.y,c.z,e.x,e.y,e.z,a.static_mesh_component.get_collision_profile_name()))
+   pc=p.get_component_by_class(unreal.CharacterMovementComponent)
+   try:log("FLOOR_CLIMB_NATIVE "+str(pc.get_editor_property("current_floor")))
+   except Exception as er:log("FLOOR_CLIMB_NATIVE "+str(er))
+   need(False,"Actor climbs a prop/drops: %s %.2f %.2f %.2f"%(n,q.x,q.y,q.z))
+  if S["wait"]>0:
+   S["wait"]-=dt;return
+  v=q.x if axis=="x" else q.y
+  if sgn*(v-end)>=0:
+   log("PASS_STEP %s x=%.1f y=%.1f %s"%(n,q.x,q.y,expected))
+   heading={"pan_front":-90,"tub_approach":-90,"sink_approach":180}
+   if n in heading:p.set_actor_rotation(R(0,0,heading[n]),True)
+   S.update(i=S["i"]+1,part=0.0,wait=.18 if n in heading else .11)
+   if S["i"]==len(steps):
+    log("ALL_PASS native 84cm pawn entered both rooms, reached the fixtures and retreated through the hall")
+    close()
+   return
+  p.add_movement_input(V(sgn if axis=="x" else 0,sgn if axis=="y" else 0,0),min(.83,max(.22,abs(v-end)/25.)),True)
+  need(S["part"]<3.2,"Fixture route blocked, not enough clearance: %s x=%.2f y=%.2f"%(n,q.x,q.y))
+ except Exception:
+  unreal.log_error(traceback.format_exc());log("FAILED");close()
+def setup(_):
+ if A.is_loading_assets():return
+ unreal.unregister_slate_post_tick_callback(S["pre"])
+ need(E.load_level(M),"Real size room map")
+ p=E.spawn_actor_from_class(unreal.EditorAssetLibrary.load_blueprint_class("/Game/ThirdPersonBP/Blueprints/ThirdPersonCharacter"),V(-146,0,368.8),R(),False)
+ p.set_actor_label("Scratch adult-room occupant");p.set_editor_property("tags",[unreal.Name(P)])
+ pc=p.get_component_by_class(unreal.CharacterMovementComponent);pc.set_editor_property("run_physics_with_no_controller",True);pc.set_editor_property("max_walk_speed",165.)
+ need(E.save_current_level(),"Save temporary pawn to scratch")
+ S["cb"]=unreal.register_slate_post_tick_callback(tick)
+ E.editor_play_simulate()
+S["pre"]=unreal.register_slate_post_tick_callback(setup)
