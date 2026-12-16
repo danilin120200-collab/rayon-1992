@@ -2,7 +2,7 @@
 """Offscreen review angles for the four-flat walk-up and entrance props."""
 import os,math,time,traceback,unreal
 ROOT=os.path.dirname(os.path.dirname(os.path.realpath(__file__)))
-OUT=os.path.join(ROOT,".git","landing","review")
+OUT=os.path.join(ROOT,".git","landing","review-final")
 MAP="/Game/Rayon1992/Maps/L_ApartmentCourtyard_Graybox"
 def look(eye,at):
     x,y,z=(at[i]-eye[i] for i in range(3))
