@@ -31,10 +31,13 @@ def dressing():
     assert all(mats.values())
     cube=u.load_asset('/Engine/BasicShapes/Cube.Cube')
     cfg={
-        'the paint half':((425,314.7,332),(515,.35,124),'M_LandingOilPaint'),
-        'the plaster half':((425,314.7,457),(515,.35,126),'M_UpperWallPlaster'),
+        'Lower':((425,314.45,270),'M_LandingOilPaint'),
+        'Upper':((425,314.45,394),'M_UpperWallPlaster'),
     }
-    for k,(p,d,m) in cfg.items(): box(cube,'LOOKDEV ONLY '+k,p,d,mats[m])
+    for k,(p,m) in cfg.items():
+        panel=u.load_asset('/Game/Rayon1992/LookDevScratch/SM_WallSample'+k)
+        assert panel, 'Generate temporary 2m UV proof panel with tools/build_stairwell_lookdev_panels.py'
+        box(panel,'LOOKDEV ONLY physical UV '+k,p,(100,100,100),mats[m])
     count=0
     for a in E.get_all_level_actors():
         name=a.get_actor_label()
@@ -52,7 +55,7 @@ def dressing():
     art='/Game/Rayon1992/Materials/WalkupArt/M_Art_'
     for i,(x,y,yaw) in enumerate(((163,293,-16),(176,296,8))):
         for mesh, material in (('SM_ShoeUpper_Original','entry_worn_oxblood_leather'),('SM_ShoeSole_Original','entry_dark_rubber'),('SM_ShoeLaces_Original','entry_waxed_laces')):
-            a=E.spawn_actor_from_class(u.StaticMeshActor,v((x,y,270.1)),u.Rotator(0,0,yaw),True)
+            a=E.spawn_actor_from_class(u.StaticMeshActor,v((x,y,270.1)),u.Rotator(90,0,yaw),True)
             a.set_actor_label('LOOKDEV ONLY composed shoe '+str(i))
             c=a.static_mesh_component;c.set_static_mesh(u.load_asset(shoe_dir+mesh))
             c.set_material(0,u.load_asset(art+material))
@@ -81,7 +84,7 @@ def run():
     rt.set_editor_property('target_gamma',2.2);c.set_editor_property('texture_target',rt)
     os.makedirs(OUT,exist_ok=True)
     views=[(f'{state}-{name}',p,q,fov) for state in ('before','after') for name,p,q,fov in VIEWS]
-    data={'i':0,'when':time.monotonic()+26.0}
+    data={'i':0,'when':time.monotonic()+float(os.environ.get('RAYON_STAIR_COMPARE_WARMUP','26'))}
     def tick(_):
         if time.monotonic()<data['when']:return
         try:
