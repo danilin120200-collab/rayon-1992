@@ -7,7 +7,8 @@ import time
 import unreal
 
 ROOT=os.path.dirname(os.path.dirname(os.path.realpath(__file__)))
-OUT=os.path.join(ROOT,".git","interior","final-review")
+FINISH=os.environ.get("RAYON_CAPTURE_STAIR_FINISH") == "1"
+OUT=os.path.join(ROOT,".git","interior","finish-review" if FINISH else "final-review")
 MAP="/Game/Rayon1992/Maps/L_ApartmentCourtyard_Graybox"
 
 def point(eye,target):
@@ -33,6 +34,12 @@ def run():
         ("06-landing-offset",(110,36,424),(306,286,407)),
         ("07-floor4",(90,89,964),(165,302,987)), ("08-shadow-A",(-590,-50,447),(-194,37,388)), ("09-shadow-B",(-590,-50,447),(-194,37,388))
     ]
+    if FINISH:
+        walls=[art["Walkup outside wall "+side].static_mesh_component for side in ("north","south")]
+        if any("integrated_paint" not in w.get_material(0).get_name() for w in walls): raise RuntimeError("Integrated paint missing")
+        if any(n.startswith(("Landing paint F","Stair paint panel ")) for n in art): raise RuntimeError("Overlaid paint actors remain")
+        views=[("01-stair-finish",(107,35,423),(304,287,406)), ("02-stair-finish-step",(135,51,425),(323,283,409)), ("03-stair-finish-step",(157,66,427),(342,280,411)), ("04-floor4-finish",(90,89,964),(165,302,987))]
+        unreal.log("RAYON_ART_FINISH_RELOAD_PASS two structural wall materials and zero separated green panels")
     actor=unreal.EditorLevelLibrary.spawn_actor_from_class(unreal.SceneCapture2D,unreal.Vector(*views[0][1]),point(views[0][1],views[0][2]))
     comp=actor.get_component_by_class(unreal.SceneCaptureComponent2D)
     comp.set_editor_property("capture_every_frame",False)
@@ -43,7 +50,7 @@ def run():
     rt=unreal.RenderingLibrary.create_render_target2d(world,1440,900,unreal.TextureRenderTargetFormat.RTF_RGBA8)
     rt.set_editor_property("target_gamma",2.2)
     comp.set_editor_property("texture_target",rt)
-    state={"count":0,"i":0,"ready_after":time.monotonic()+42}
+    state={"count":0,"i":0,"ready_after":time.monotonic()+(26 if FINISH else 42)}
     def tick(dt):
         try:
             state["count"]+=1
@@ -57,7 +64,7 @@ def run():
                 if idx==7:
                     state["pawn"]=unreal.EditorLevelLibrary.spawn_actor_from_class(cls,where,unreal.Rotator(),True)
                 state["pawn"].set_actor_location(where,False,True)
-            if idx == 3:
+            if idx == 3 and not FINISH:
                 art["Apartment door hinge pivot"].set_actor_rotation(unreal.Rotator(0,0,-92),True)
             actor.set_actor_location(unreal.Vector(*eye),False,True)
             actor.set_actor_rotation(point(eye,target),True)
@@ -69,7 +76,7 @@ def run():
                 raise RuntimeError("Native frame missing or blank: " + name)
             unreal.log("RAYON_ART_FRAME %s %s"%(name,os.stat(exists).st_size))
             state["i"]+=1
-            state["count"]=60
+            state["count"]=83 if FINISH else 60
             if state["i"]==len(views):
                 unreal.unregister_slate_post_tick_callback(state["handle"])
                 unreal.EditorLevelLibrary.destroy_actor(actor)
