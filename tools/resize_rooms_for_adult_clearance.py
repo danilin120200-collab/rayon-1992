@@ -84,12 +84,12 @@ def bath(d,items):
  # West wetted interior X is -382.5. A missed decimal here would expose side-jamb tile.
  rep("bath_room_vs_hall_partition",[("Pos.y>-90.9","Pos.y>-81.9"),("Pos.x<-240.55","Pos.x<-382.55")])
  leaf=d["Bath revised - hinged oil-painted wooden leaf"]
- pivot=(-46,-85,374);rest=-105.0;center=-137.5;r=50.5
+ pivot=(-46,-85,374);rest=-90.0;center=-135.5;r=50.5
  a=math.radians(rest);p=(pivot[0]+r*math.cos(a),pivot[1]+r*math.sin(a),pivot[2])
  move(leaf,p);leaf.set_actor_rotation(R(0,0,rest),True)
  hinge=d["Bath revised - real hinge"];move(hinge,pivot)
  c=hinge.get_component_by_class(unreal.PhysicsConstraintComponent)
- c.set_angular_twist_limit(unreal.AngularConstraintMotion.ACM_LIMITED,44.)
+ c.set_angular_twist_limit(unreal.AngularConstraintMotion.ACM_LIMITED,45.5)
  b=math.radians(center)
  c.set_constraint_reference_position(unreal.ConstraintFrame.FRAME2,V(*pivot))
  c.set_constraint_reference_orientation(unreal.ConstraintFrame.FRAME2,V(0,0,1),V(-math.sin(b),math.cos(b),0))
