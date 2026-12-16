@@ -144,5 +144,6 @@ def run():
     art.need(unreal.EditorLevelLibrary.save_current_level(),"Save original entryway models")
     unreal.EditorLoadingAndSavingUtils.save_dirty_packages(True,True)
     unreal.log("RAYON_ENTRY_ORIGINAL_PASS material and rounded lofts saved")
-try:run()
-except Exception:unreal.log_error(traceback.format_exc());raise
+if __name__ == '__main__':
+    try:run()
+    except Exception:unreal.log_error(traceback.format_exc());raise
