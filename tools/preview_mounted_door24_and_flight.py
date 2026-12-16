@@ -5,9 +5,9 @@ E=u.EditorLevelLibrary
 OUT=os.environ['RAYON_DOOR24_APPLY_PREVIEW']
 MAP='/Game/Rayon1992/Maps/L_ApartmentCourtyard_Graybox'
 VIEWS=[
-    ('01-flat24-from-landing',(237,82,433),(15,-4,381),78),
+    ('01-flat24-from-landing',(253,118,425),(15,-4,380),82),
     ('02-flat24-and-finished-flight',(540,236,529),(151,257,365),77),
-    ('03-hinge-seal-close',(99,-71,432),(12,-52,400),53),
+    ('03-hinge-seal-close',(122,-43,415),(15,-55,385),58),
 ]
 def aim(a,b):
     x,y,z=(b[i]-a[i] for i in range(3))
@@ -19,6 +19,13 @@ def run():
     assert 'RAYON LOOKDEV - leaf24' in actors and 'RAYON LOOKDEV - flight lower paint' in actors
     fixture=actors.get('Scratch pressure check character')
     if fixture:fixture.set_actor_hidden_in_game(True)
+    if os.environ.get('RAYON_DOOR24_APPLY_FILL')=='1':
+        light=E.spawn_actor_from_class(u.PointLight,u.Vector(164,55,428),u.Rotator(),True)
+        component=light.get_component_by_class(u.PointLightComponent)
+        component.set_editor_property('intensity_units',u.LightUnits.LUMENS)
+        component.set_editor_property('attenuation_radius',265.0)
+        component.set_intensity(175.0)
+        u.log('RAYON_DOOR24_MOUNT_OPTIONAL_FILL preview-only; map lights not changed')
     cam=E.spawn_actor_from_class(u.SceneCapture2D,u.Vector(*VIEWS[0][1]),aim(VIEWS[0][1],VIEWS[0][2]),True)
     c=cam.get_component_by_class(u.SceneCaptureComponent2D)
     for k,val in dict(capture_every_frame=False,capture_on_movement=False,always_persist_rendering_state=True,capture_source=u.SceneCaptureSource.SCS_FINAL_COLOR_LDR).items():c.set_editor_property(k,val)
