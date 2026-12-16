@@ -73,3 +73,19 @@ Plugins/**/Intermediate/*
 
 # Cache files for the editor to use
 DerivedDataCache/*
+
+# Unreal project nested in Rayon1992
+/Rayon1992/.vs/
+/Rayon1992/Binaries/
+/Rayon1992/DerivedDataCache/
+/Rayon1992/Intermediate/
+/Rayon1992/Saved/
+/Rayon1992/Build/*
+!/Rayon1992/Build/*/
+/Rayon1992/Build/*/**
+!/Rayon1992/Build/*/PakBlacklist*.txt
+!/Rayon1992/Build/**/*.ico
+/Rayon1992/Plugins/**/Binaries/
+/Rayon1992/Plugins/**/Intermediate/
+/Rayon1992/Content/Developers/
+/Rayon1992/Content/Collections/
