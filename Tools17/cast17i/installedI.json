@@ -1,0 +1,98 @@
+{
+  "MH17F_Sergey": {
+    "mesh": "/Game/Cast/Wardrobe17/SK_Training17I.SK_Training17I",
+    "materials": [
+      "MI_Sergey_Top",
+      "MI_Sergey_Leg",
+      "MI_Sergey_Top",
+      "MI_Sergey_Leg",
+      "MI_Sergey_Top",
+      "MI_Track_Metal17",
+      "MI_Track_Shoe17",
+      "MI_Track_Rubber17",
+      "MI_Track_Midsole17"
+    ],
+    "bones": 342,
+    "leader": "BP_MH17 at runtime"
+  },
+  "MH17F_Andrey": {
+    "mesh": "/Game/Cast/Wardrobe17/SK_Training17I.SK_Training17I",
+    "materials": [
+      "MI_Andrey_Top",
+      "MI_Andrey_Leg",
+      "MI_Andrey_Top",
+      "MI_Andrey_Leg",
+      "MI_Andrey_Top",
+      "MI_Track_Metal17",
+      "MI_Track_Shoe17",
+      "MI_Track_Rubber17",
+      "MI_Track_Midsole17"
+    ],
+    "bones": 342,
+    "leader": "BP_MH17 at runtime"
+  },
+  "MH17F_Yura": {
+    "mesh": "/Game/Cast/Wardrobe17/SK_Training17I.SK_Training17I",
+    "materials": [
+      "MI_Yura_Top",
+      "MI_Yura_Leg",
+      "MI_Yura_Top",
+      "MI_Yura_Leg",
+      "MI_Yura_Top",
+      "MI_Track_Metal17",
+      "MI_Track_Shoe17",
+      "MI_Track_Rubber17",
+      "MI_Track_Midsole17"
+    ],
+    "bones": 342,
+    "leader": "BP_MH17 at runtime"
+  },
+  "MH17F_Grigory": {
+    "mesh": "/Game/Cast/Wardrobe17/SK_Training17I.SK_Training17I",
+    "materials": [
+      "MI_Grigory_Top",
+      "MI_Grigory_Leg",
+      "MI_Grigory_Top",
+      "MI_Grigory_Leg",
+      "MI_Grigory_Top",
+      "MI_Track_Metal17",
+      "MI_Track_Shoe17",
+      "MI_Track_Rubber17",
+      "MI_Track_Midsole17"
+    ],
+    "bones": 342,
+    "leader": "BP_MH17 at runtime"
+  },
+  "MH17F_Nikolay": {
+    "mesh": "/Game/Cast/Wardrobe17/SK_Training17I.SK_Training17I",
+    "materials": [
+      "MI_Nikolay_Top",
+      "MI_Nikolay_Leg",
+      "MI_Nikolay_Top",
+      "MI_Nikolay_Leg",
+      "MI_Nikolay_Top",
+      "MI_Track_Metal17",
+      "MI_Track_Shoe17",
+      "MI_Track_Rubber17",
+      "MI_Track_Midsole17"
+    ],
+    "bones": 342,
+    "leader": "BP_MH17 at runtime"
+  },
+  "MH17.Hero": {
+    "mesh": "/Game/Cast/Wardrobe17/SK_Training17I.SK_Training17I",
+    "materials": [
+      "MI_Track_Jacket17",
+      "MI_Track_Trouser17",
+      "MI_Track_Ivory17",
+      "MI_Track_Rib17",
+      "MI_Track_Panel17",
+      "MI_Track_Metal17",
+      "MI_Track_Shoe17",
+      "MI_Track_Rubber17",
+      "MI_Track_Midsole17"
+    ],
+    "bones": 342,
+    "leader": "BP_MH17 at runtime"
+  }
+}

@@ -8,7 +8,7 @@ assert git('branch','--show-current').strip()==b'dev/0.17'
 for arg in sys.argv[1:]:
     p=(repo/arg).resolve(strict=True)
     rel=p.relative_to(repo).as_posix()
-    assert p.suffix.lower() in ['.uasset','.umap','.blend','.glb'] and p.is_file()
+    assert p.suffix.lower() in ['.uasset','.umap','.blend','.glb','.fbx'] and p.is_file()
     attr=git('check-attr','filter','--',rel)
     assert attr.strip().endswith(b'filter: lfs'),attr
     with p.open('rb') as f:
@@ -23,4 +23,3 @@ for arg in sys.argv[1:]:
     git('update-index','--add','--cacheinfo','100644',sha,rel)
     assert git('show',':'+rel)==expected
     print('LFS OK',rel,h[:12])
-

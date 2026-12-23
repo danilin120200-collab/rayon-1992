@@ -1,0 +1,2496 @@
+{
+  "diameter_cm": {
+    "E": {
+      "l20": 12.12,
+      "l24": 11.737,
+      "l8": 11.351,
+      "l17": 9.648,
+      "r20": 11.867,
+      "r24": 11.708,
+      "r8": 11.353,
+      "r17": 9.573
+    },
+    "I": {
+      "l20": 12.12,
+      "l24": 11.737,
+      "l8": 11.351,
+      "l17": 9.648,
+      "r20": 11.867,
+      "r24": 11.708,
+      "r8": 11.353,
+      "r17": 9.573
+    }
+  },
+  "poses": [
+    {
+      "sample": "rest",
+      "upper_sleeve_intersections": {
+        "E": 382,
+        "I": 0
+      },
+      "collar": {
+        "E": 0,
+        "I": 0
+      },
+      "nape": {
+        "E": 0,
+        "I": 0
+      },
+      "sleeve": {
+        "E": 0,
+        "I": 0
+      }
+    },
+    {
+      "sample": "Sergey-0",
+      "upper_sleeve_intersections": {
+        "E": 349,
+        "I": 0
+      },
+      "collar": {
+        "E": 0,
+        "I": 0
+      },
+      "nape": {
+        "E": 0,
+        "I": 0
+      },
+      "sleeve": {
+        "E": 0,
+        "I": 0
+      }
+    },
+    {
+      "sample": "Sergey-97",
+      "upper_sleeve_intersections": {
+        "E": 360,
+        "I": 0
+      },
+      "collar": {
+        "E": 0,
+        "I": 0
+      },
+      "nape": {
+        "E": 0,
+        "I": 0
+      },
+      "sleeve": {
+        "E": 0,
+        "I": 0
+      }
+    },
+    {
+      "sample": "Sergey-194",
+      "upper_sleeve_intersections": {
+        "E": 350,
+        "I": 0
+      },
+      "collar": {
+        "E": 0,
+        "I": 0
+      },
+      "nape": {
+        "E": 0,
+        "I": 0
+      },
+      "sleeve": {
+        "E": 0,
+        "I": 0
+      }
+    },
+    {
+      "sample": "Andrey-0",
+      "upper_sleeve_intersections": {
+        "E": 359,
+        "I": 0
+      },
+      "collar": {
+        "E": 0,
+        "I": 0
+      },
+      "nape": {
+        "E": 0,
+        "I": 0
+      },
+      "sleeve": {
+        "E": 0,
+        "I": 0
+      }
+    },
+    {
+      "sample": "Andrey-111",
+      "upper_sleeve_intersections": {
+        "E": 355,
+        "I": 0
+      },
+      "collar": {
+        "E": 0,
+        "I": 0
+      },
+      "nape": {
+        "E": 0,
+        "I": 0
+      },
+      "sleeve": {
+        "E": 0,
+        "I": 0
+      }
+    },
+    {
+      "sample": "Andrey-222",
+      "upper_sleeve_intersections": {
+        "E": 356,
+        "I": 0
+      },
+      "collar": {
+        "E": 0,
+        "I": 0
+      },
+      "nape": {
+        "E": 0,
+        "I": 0
+      },
+      "sleeve": {
+        "E": 0,
+        "I": 0
+      }
+    },
+    {
+      "sample": "Grigory-0",
+      "upper_sleeve_intersections": {
+        "E": 343,
+        "I": 0
+      },
+      "collar": {
+        "E": 0,
+        "I": 0
+      },
+      "nape": {
+        "E": 0,
+        "I": 0
+      },
+      "sleeve": {
+        "E": 0,
+        "I": 0
+      }
+    },
+    {
+      "sample": "Grigory-84",
+      "upper_sleeve_intersections": {
+        "E": 354,
+        "I": 0
+      },
+      "collar": {
+        "E": 0,
+        "I": 0
+      },
+      "nape": {
+        "E": 0,
+        "I": 0
+      },
+      "sleeve": {
+        "E": 0,
+        "I": 0
+      }
+    },
+    {
+      "sample": "Grigory-168",
+      "upper_sleeve_intersections": {
+        "E": 349,
+        "I": 0
+      },
+      "collar": {
+        "E": 0,
+        "I": 0
+      },
+      "nape": {
+        "E": 0,
+        "I": 0
+      },
+      "sleeve": {
+        "E": 0,
+        "I": 0
+      }
+    },
+    {
+      "sample": "Yura-0",
+      "upper_sleeve_intersections": {
+        "E": 350,
+        "I": 0
+      },
+      "collar": {
+        "E": 0,
+        "I": 0
+      },
+      "nape": {
+        "E": 0,
+        "I": 0
+      },
+      "sleeve": {
+        "E": 0,
+        "I": 0
+      }
+    },
+    {
+      "sample": "Yura-176",
+      "upper_sleeve_intersections": {
+        "E": 345,
+        "I": 0
+      },
+      "collar": {
+        "E": 0,
+        "I": 0
+      },
+      "nape": {
+        "E": 0,
+        "I": 0
+      },
+      "sleeve": {
+        "E": 0,
+        "I": 0
+      }
+    },
+    {
+      "sample": "Yura-352",
+      "upper_sleeve_intersections": {
+        "E": 352,
+        "I": 0
+      },
+      "collar": {
+        "E": 0,
+        "I": 0
+      },
+      "nape": {
+        "E": 0,
+        "I": 0
+      },
+      "sleeve": {
+        "E": 0,
+        "I": 0
+      }
+    },
+    {
+      "sample": "Gasp_Rest-0",
+      "upper_sleeve_intersections": {
+        "E": 377,
+        "I": 0
+      },
+      "collar": {
+        "E": 0,
+        "I": 0
+      },
+      "nape": {
+        "E": 0,
+        "I": 0
+      },
+      "sleeve": {
+        "E": 0,
+        "I": 0
+      }
+    },
+    {
+      "sample": "Gasp_Rest-100",
+      "upper_sleeve_intersections": {
+        "E": 383,
+        "I": 0
+      },
+      "collar": {
+        "E": 0,
+        "I": 0
+      },
+      "nape": {
+        "E": 0,
+        "I": 0
+      },
+      "sleeve": {
+        "E": 0,
+        "I": 0
+      }
+    },
+    {
+      "sample": "Gasp_Rest-200",
+      "upper_sleeve_intersections": {
+        "E": 389,
+        "I": 0
+      },
+      "collar": {
+        "E": 0,
+        "I": 0
+      },
+      "nape": {
+        "E": 0,
+        "I": 0
+      },
+      "sleeve": {
+        "E": 0,
+        "I": 0
+      }
+    },
+    {
+      "sample": "Gasp_Walk-0",
+      "upper_sleeve_intersections": {
+        "E": 386,
+        "I": 0
+      },
+      "collar": {
+        "E": 0,
+        "I": 0
+      },
+      "nape": {
+        "E": 0,
+        "I": 0
+      },
+      "sleeve": {
+        "E": 0,
+        "I": 0
+      }
+    },
+    {
+      "sample": "Gasp_Walk-40",
+      "upper_sleeve_intersections": {
+        "E": 373,
+        "I": 0
+      },
+      "collar": {
+        "E": 0,
+        "I": 0
+      },
+      "nape": {
+        "E": 0,
+        "I": 0
+      },
+      "sleeve": {
+        "E": 0,
+        "I": 0
+      }
+    },
+    {
+      "sample": "Gasp_Walk-80",
+      "upper_sleeve_intersections": {
+        "E": 377,
+        "I": 0
+      },
+      "collar": {
+        "E": 0,
+        "I": 0
+      },
+      "nape": {
+        "E": 0,
+        "I": 0
+      },
+      "sleeve": {
+        "E": 0,
+        "I": 0
+      }
+    },
+    {
+      "sample": "Gasp_Run-0",
+      "upper_sleeve_intersections": {
+        "E": 370,
+        "I": 0
+      },
+      "collar": {
+        "E": 0,
+        "I": 0
+      },
+      "nape": {
+        "E": 0,
+        "I": 0
+      },
+      "sleeve": {
+        "E": 0,
+        "I": 0
+      }
+    },
+    {
+      "sample": "Gasp_Run-25",
+      "upper_sleeve_intersections": {
+        "E": 371,
+        "I": 0
+      },
+      "collar": {
+        "E": 0,
+        "I": 0
+      },
+      "nape": {
+        "E": 0,
+        "I": 0
+      },
+      "sleeve": {
+        "E": 0,
+        "I": 0
+      }
+    },
+    {
+      "sample": "Gasp_Run-50",
+      "upper_sleeve_intersections": {
+        "E": 374,
+        "I": 0
+      },
+      "collar": {
+        "E": 0,
+        "I": 0
+      },
+      "nape": {
+        "E": 0,
+        "I": 0
+      },
+      "sleeve": {
+        "E": 0,
+        "I": 0
+      }
+    },
+    {
+      "sample": "Gasp_TurnL-0",
+      "upper_sleeve_intersections": {
+        "E": 381,
+        "I": 0
+      },
+      "collar": {
+        "E": 0,
+        "I": 0
+      },
+      "nape": {
+        "E": 0,
+        "I": 0
+      },
+      "sleeve": {
+        "E": 0,
+        "I": 0
+      }
+    },
+    {
+      "sample": "Gasp_TurnL-20",
+      "upper_sleeve_intersections": {
+        "E": 373,
+        "I": 0
+      },
+      "collar": {
+        "E": 0,
+        "I": 0
+      },
+      "nape": {
+        "E": 0,
+        "I": 0
+      },
+      "sleeve": {
+        "E": 0,
+        "I": 0
+      }
+    },
+    {
+      "sample": "Gasp_TurnL-40",
+      "upper_sleeve_intersections": {
+        "E": 375,
+        "I": 0
+      },
+      "collar": {
+        "E": 0,
+        "I": 0
+      },
+      "nape": {
+        "E": 0,
+        "I": 0
+      },
+      "sleeve": {
+        "E": 0,
+        "I": 0
+      }
+    },
+    {
+      "sample": "Crouch-0",
+      "upper_sleeve_intersections": {
+        "E": 366,
+        "I": 0
+      },
+      "collar": {
+        "E": 0,
+        "I": 0
+      },
+      "nape": {
+        "E": 0,
+        "I": 0
+      },
+      "sleeve": {
+        "E": 0,
+        "I": 0
+      }
+    },
+    {
+      "sample": "Crouch-30",
+      "upper_sleeve_intersections": {
+        "E": 365,
+        "I": 0
+      },
+      "collar": {
+        "E": 0,
+        "I": 0
+      },
+      "nape": {
+        "E": 0,
+        "I": 0
+      },
+      "sleeve": {
+        "E": 0,
+        "I": 0
+      }
+    },
+    {
+      "sample": "Crouch-60",
+      "upper_sleeve_intersections": {
+        "E": 362,
+        "I": 0
+      },
+      "collar": {
+        "E": 0,
+        "I": 0
+      },
+      "nape": {
+        "E": 0,
+        "I": 0
+      },
+      "sleeve": {
+        "E": 0,
+        "I": 0
+      }
+    },
+    {
+      "sample": "Jump-0",
+      "upper_sleeve_intersections": {
+        "E": 368,
+        "I": 0
+      },
+      "collar": {
+        "E": 0,
+        "I": 0
+      },
+      "nape": {
+        "E": 0,
+        "I": 0
+      },
+      "sleeve": {
+        "E": 0,
+        "I": 0
+      }
+    },
+    {
+      "sample": "Jump-8",
+      "upper_sleeve_intersections": {
+        "E": 361,
+        "I": 0
+      },
+      "collar": {
+        "E": 0,
+        "I": 0
+      },
+      "nape": {
+        "E": 0,
+        "I": 0
+      },
+      "sleeve": {
+        "E": 0,
+        "I": 0
+      }
+    },
+    {
+      "sample": "Jump-16",
+      "upper_sleeve_intersections": {
+        "E": 361,
+        "I": 0
+      },
+      "collar": {
+        "E": 0,
+        "I": 0
+      },
+      "nape": {
+        "E": 0,
+        "I": 0
+      },
+      "sleeve": {
+        "E": 0,
+        "I": 0
+      }
+    },
+    {
+      "sample": "StairsUp-0",
+      "upper_sleeve_intersections": {
+        "E": 388,
+        "I": 0
+      },
+      "collar": {
+        "E": 0,
+        "I": 0
+      },
+      "nape": {
+        "E": 0,
+        "I": 0
+      },
+      "sleeve": {
+        "E": 0,
+        "I": 0
+      }
+    },
+    {
+      "sample": "StairsUp-10",
+      "upper_sleeve_intersections": {
+        "E": 385,
+        "I": 0
+      },
+      "collar": {
+        "E": 0,
+        "I": 0
+      },
+      "nape": {
+        "E": 0,
+        "I": 0
+      },
+      "sleeve": {
+        "E": 0,
+        "I": 0
+      }
+    },
+    {
+      "sample": "StairsUp-20",
+      "upper_sleeve_intersections": {
+        "E": 385,
+        "I": 0
+      },
+      "collar": {
+        "E": 0,
+        "I": 0
+      },
+      "nape": {
+        "E": 0,
+        "I": 0
+      },
+      "sleeve": {
+        "E": 0,
+        "I": 0
+      }
+    },
+    {
+      "sample": "Box-0",
+      "upper_sleeve_intersections": {
+        "E": 354,
+        "I": 0
+      },
+      "collar": {
+        "E": 0,
+        "I": 0
+      },
+      "nape": {
+        "E": 0,
+        "I": 0
+      },
+      "sleeve": {
+        "E": 0,
+        "I": 0
+      }
+    },
+    {
+      "sample": "Box-20",
+      "upper_sleeve_intersections": {
+        "E": 350,
+        "I": 0
+      },
+      "collar": {
+        "E": 0,
+        "I": 0
+      },
+      "nape": {
+        "E": 0,
+        "I": 0
+      },
+      "sleeve": {
+        "E": 0,
+        "I": 0
+      }
+    },
+    {
+      "sample": "Box-40",
+      "upper_sleeve_intersections": {
+        "E": 353,
+        "I": 0
+      },
+      "collar": {
+        "E": 0,
+        "I": 0
+      },
+      "nape": {
+        "E": 0,
+        "I": 0
+      },
+      "sleeve": {
+        "E": 0,
+        "I": 0
+      }
+    },
+    {
+      "sample": "Driver-0",
+      "upper_sleeve_intersections": {
+        "E": 347,
+        "I": 0
+      },
+      "collar": {
+        "E": 0,
+        "I": 0
+      },
+      "nape": {
+        "E": 0,
+        "I": 0
+      },
+      "sleeve": {
+        "E": 0,
+        "I": 0
+      }
+    },
+    {
+      "sample": "Driver-30",
+      "upper_sleeve_intersections": {
+        "E": 362,
+        "I": 0
+      },
+      "collar": {
+        "E": 0,
+        "I": 0
+      },
+      "nape": {
+        "E": 0,
+        "I": 0
+      },
+      "sleeve": {
+        "E": 0,
+        "I": 0
+      }
+    },
+    {
+      "sample": "Driver-60",
+      "upper_sleeve_intersections": {
+        "E": 359,
+        "I": 0
+      },
+      "collar": {
+        "E": 0,
+        "I": 0
+      },
+      "nape": {
+        "E": 0,
+        "I": 0
+      },
+      "sleeve": {
+        "E": 0,
+        "I": 0
+      }
+    },
+    {
+      "sample": "Greet-0",
+      "upper_sleeve_intersections": {
+        "E": 386,
+        "I": 0
+      },
+      "collar": {
+        "E": 0,
+        "I": 0
+      },
+      "nape": {
+        "E": 0,
+        "I": 0
+      },
+      "sleeve": {
+        "E": 0,
+        "I": 0
+      }
+    },
+    {
+      "sample": "Greet-22",
+      "upper_sleeve_intersections": {
+        "E": 366,
+        "I": 0
+      },
+      "collar": {
+        "E": 0,
+        "I": 0
+      },
+      "nape": {
+        "E": 0,
+        "I": 0
+      },
+      "sleeve": {
+        "E": 0,
+        "I": 0
+      }
+    },
+    {
+      "sample": "Greet-44",
+      "upper_sleeve_intersections": {
+        "E": 364,
+        "I": 0
+      },
+      "collar": {
+        "E": 0,
+        "I": 0
+      },
+      "nape": {
+        "E": 0,
+        "I": 0
+      },
+      "sleeve": {
+        "E": 0,
+        "I": 0
+      }
+    },
+    {
+      "sample": "Take-0",
+      "upper_sleeve_intersections": {
+        "E": 386,
+        "I": 0
+      },
+      "collar": {
+        "E": 0,
+        "I": 0
+      },
+      "nape": {
+        "E": 0,
+        "I": 0
+      },
+      "sleeve": {
+        "E": 0,
+        "I": 0
+      }
+    },
+    {
+      "sample": "Take-20",
+      "upper_sleeve_intersections": {
+        "E": 381,
+        "I": 0
+      },
+      "collar": {
+        "E": 0,
+        "I": 0
+      },
+      "nape": {
+        "E": 0,
+        "I": 0
+      },
+      "sleeve": {
+        "E": 0,
+        "I": 0
+      }
+    },
+    {
+      "sample": "Take-40",
+      "upper_sleeve_intersections": {
+        "E": 388,
+        "I": 0
+      },
+      "collar": {
+        "E": 0,
+        "I": 0
+      },
+      "nape": {
+        "E": 0,
+        "I": 0
+      },
+      "sleeve": {
+        "E": 0,
+        "I": 0
+      }
+    },
+    {
+      "sample": "Bench-0",
+      "upper_sleeve_intersections": {
+        "E": 369,
+        "I": 0
+      },
+      "collar": {
+        "E": 0,
+        "I": 0
+      },
+      "nape": {
+        "E": 0,
+        "I": 0
+      },
+      "sleeve": {
+        "E": 0,
+        "I": 0
+      }
+    },
+    {
+      "sample": "Bench-30",
+      "upper_sleeve_intersections": {
+        "E": 372,
+        "I": 0
+      },
+      "collar": {
+        "E": 0,
+        "I": 0
+      },
+      "nape": {
+        "E": 0,
+        "I": 0
+      },
+      "sleeve": {
+        "E": 0,
+        "I": 0
+      }
+    },
+    {
+      "sample": "Bench-60",
+      "upper_sleeve_intersections": {
+        "E": 381,
+        "I": 0
+      },
+      "collar": {
+        "E": 0,
+        "I": 0
+      },
+      "nape": {
+        "E": 0,
+        "I": 0
+      },
+      "sleeve": {
+        "E": 0,
+        "I": 0
+      }
+    },
+    {
+      "sample": "ClimbC-0",
+      "upper_sleeve_intersections": {
+        "E": 383,
+        "I": 0
+      },
+      "collar": {
+        "E": 0,
+        "I": 0
+      },
+      "nape": {
+        "E": 0,
+        "I": 0
+      },
+      "sleeve": {
+        "E": 0,
+        "I": 0
+      }
+    },
+    {
+      "sample": "ClimbC-10",
+      "upper_sleeve_intersections": {
+        "E": 340,
+        "I": 0
+      },
+      "collar": {
+        "E": 0,
+        "I": 0
+      },
+      "nape": {
+        "E": 0,
+        "I": 0
+      },
+      "sleeve": {
+        "E": 0,
+        "I": 0
+      }
+    },
+    {
+      "sample": "ClimbC-15",
+      "upper_sleeve_intersections": {
+        "E": 352,
+        "I": 0
+      },
+      "collar": {
+        "E": 0,
+        "I": 0
+      },
+      "nape": {
+        "E": 0,
+        "I": 0
+      },
+      "sleeve": {
+        "E": 0,
+        "I": 0
+      }
+    },
+    {
+      "sample": "ClimbC-20",
+      "upper_sleeve_intersections": {
+        "E": 372,
+        "I": 0
+      },
+      "collar": {
+        "E": 0,
+        "I": 0
+      },
+      "nape": {
+        "E": 0,
+        "I": 0
+      },
+      "sleeve": {
+        "E": 0,
+        "I": 0
+      }
+    },
+    {
+      "sample": "BrushC-0",
+      "upper_sleeve_intersections": {
+        "E": 368,
+        "I": 0
+      },
+      "collar": {
+        "E": 0,
+        "I": 0
+      },
+      "nape": {
+        "E": 0,
+        "I": 0
+      },
+      "sleeve": {
+        "E": 0,
+        "I": 0
+      }
+    },
+    {
+      "sample": "BrushC-29",
+      "upper_sleeve_intersections": {
+        "E": 363,
+        "I": 0
+      },
+      "collar": {
+        "E": 0,
+        "I": 0
+      },
+      "nape": {
+        "E": 0,
+        "I": 0
+      },
+      "sleeve": {
+        "E": 0,
+        "I": 0
+      }
+    },
+    {
+      "sample": "BrushC-32",
+      "upper_sleeve_intersections": {
+        "E": 362,
+        "I": 0
+      },
+      "collar": {
+        "E": 0,
+        "I": 0
+      },
+      "nape": {
+        "E": 0,
+        "I": 0
+      },
+      "sleeve": {
+        "E": 0,
+        "I": 0
+      }
+    },
+    {
+      "sample": "BrushC-43",
+      "upper_sleeve_intersections": {
+        "E": 364,
+        "I": 0
+      },
+      "collar": {
+        "E": 0,
+        "I": 0
+      },
+      "nape": {
+        "E": 0,
+        "I": 0
+      },
+      "sleeve": {
+        "E": 0,
+        "I": 0
+      }
+    },
+    {
+      "sample": "BrushC-58",
+      "upper_sleeve_intersections": {
+        "E": 365,
+        "I": 0
+      },
+      "collar": {
+        "E": 0,
+        "I": 0
+      },
+      "nape": {
+        "E": 0,
+        "I": 0
+      },
+      "sleeve": {
+        "E": 0,
+        "I": 0
+      }
+    },
+    {
+      "sample": "RefuelC-0",
+      "upper_sleeve_intersections": {
+        "E": 363,
+        "I": 0
+      },
+      "collar": {
+        "E": 0,
+        "I": 0
+      },
+      "nape": {
+        "E": 0,
+        "I": 0
+      },
+      "sleeve": {
+        "E": 0,
+        "I": 0
+      }
+    },
+    {
+      "sample": "RefuelC-64",
+      "upper_sleeve_intersections": {
+        "E": 382,
+        "I": 0
+      },
+      "collar": {
+        "E": 0,
+        "I": 0
+      },
+      "nape": {
+        "E": 0,
+        "I": 0
+      },
+      "sleeve": {
+        "E": 0,
+        "I": 0
+      }
+    },
+    {
+      "sample": "RefuelC-96",
+      "upper_sleeve_intersections": {
+        "E": 380,
+        "I": 0
+      },
+      "collar": {
+        "E": 0,
+        "I": 0
+      },
+      "nape": {
+        "E": 0,
+        "I": 0
+      },
+      "sleeve": {
+        "E": 0,
+        "I": 0
+      }
+    },
+    {
+      "sample": "RefuelC-128",
+      "upper_sleeve_intersections": {
+        "E": 370,
+        "I": 0
+      },
+      "collar": {
+        "E": 0,
+        "I": 0
+      },
+      "nape": {
+        "E": 0,
+        "I": 0
+      },
+      "sleeve": {
+        "E": 0,
+        "I": 0
+      }
+    },
+    {
+      "sample": "RadioC-0",
+      "upper_sleeve_intersections": {
+        "E": 353,
+        "I": 0
+      },
+      "collar": {
+        "E": 0,
+        "I": 0
+      },
+      "nape": {
+        "E": 0,
+        "I": 0
+      },
+      "sleeve": {
+        "E": 0,
+        "I": 0
+      }
+    },
+    {
+      "sample": "RadioC-6",
+      "upper_sleeve_intersections": {
+        "E": 354,
+        "I": 0
+      },
+      "collar": {
+        "E": 0,
+        "I": 0
+      },
+      "nape": {
+        "E": 0,
+        "I": 0
+      },
+      "sleeve": {
+        "E": 0,
+        "I": 0
+      }
+    },
+    {
+      "sample": "RadioC-9",
+      "upper_sleeve_intersections": {
+        "E": 357,
+        "I": 0
+      },
+      "collar": {
+        "E": 0,
+        "I": 0
+      },
+      "nape": {
+        "E": 0,
+        "I": 0
+      },
+      "sleeve": {
+        "E": 0,
+        "I": 0
+      }
+    },
+    {
+      "sample": "RadioC-12",
+      "upper_sleeve_intersections": {
+        "E": 347,
+        "I": 0
+      },
+      "collar": {
+        "E": 0,
+        "I": 0
+      },
+      "nape": {
+        "E": 0,
+        "I": 0
+      },
+      "sleeve": {
+        "E": 0,
+        "I": 0
+      }
+    },
+    {
+      "sample": "WashC-0",
+      "upper_sleeve_intersections": {
+        "E": 387,
+        "I": 0
+      },
+      "collar": {
+        "E": 0,
+        "I": 0
+      },
+      "nape": {
+        "E": 0,
+        "I": 0
+      },
+      "sleeve": {
+        "E": 0,
+        "I": 0
+      }
+    },
+    {
+      "sample": "WashC-18",
+      "upper_sleeve_intersections": {
+        "E": 371,
+        "I": 0
+      },
+      "collar": {
+        "E": 0,
+        "I": 0
+      },
+      "nape": {
+        "E": 0,
+        "I": 0
+      },
+      "sleeve": {
+        "E": 0,
+        "I": 0
+      }
+    },
+    {
+      "sample": "WashC-27",
+      "upper_sleeve_intersections": {
+        "E": 340,
+        "I": 0
+      },
+      "collar": {
+        "E": 0,
+        "I": 0
+      },
+      "nape": {
+        "E": 0,
+        "I": 0
+      },
+      "sleeve": {
+        "E": 0,
+        "I": 0
+      }
+    },
+    {
+      "sample": "WashC-36",
+      "upper_sleeve_intersections": {
+        "E": 340,
+        "I": 0
+      },
+      "collar": {
+        "E": 0,
+        "I": 0
+      },
+      "nape": {
+        "E": 0,
+        "I": 0
+      },
+      "sleeve": {
+        "E": 0,
+        "I": 0
+      }
+    },
+    {
+      "sample": "DriverC-0",
+      "upper_sleeve_intersections": {
+        "E": 346,
+        "I": 0
+      },
+      "collar": {
+        "E": 0,
+        "I": 0
+      },
+      "nape": {
+        "E": 0,
+        "I": 0
+      },
+      "sleeve": {
+        "E": 0,
+        "I": 0
+      }
+    },
+    {
+      "sample": "DriverC-20",
+      "upper_sleeve_intersections": {
+        "E": 353,
+        "I": 0
+      },
+      "collar": {
+        "E": 0,
+        "I": 0
+      },
+      "nape": {
+        "E": 0,
+        "I": 0
+      },
+      "sleeve": {
+        "E": 0,
+        "I": 0
+      }
+    },
+    {
+      "sample": "DriverC-30",
+      "upper_sleeve_intersections": {
+        "E": 353,
+        "I": 0
+      },
+      "collar": {
+        "E": 0,
+        "I": 0
+      },
+      "nape": {
+        "E": 0,
+        "I": 0
+      },
+      "sleeve": {
+        "E": 0,
+        "I": 0
+      }
+    },
+    {
+      "sample": "DriverC-40",
+      "upper_sleeve_intersections": {
+        "E": 365,
+        "I": 0
+      },
+      "collar": {
+        "E": 0,
+        "I": 0
+      },
+      "nape": {
+        "E": 0,
+        "I": 0
+      },
+      "sleeve": {
+        "E": 0,
+        "I": 0
+      }
+    },
+    {
+      "sample": "BenchC-0",
+      "upper_sleeve_intersections": {
+        "E": 373,
+        "I": 0
+      },
+      "collar": {
+        "E": 0,
+        "I": 0
+      },
+      "nape": {
+        "E": 0,
+        "I": 0
+      },
+      "sleeve": {
+        "E": 0,
+        "I": 0
+      }
+    },
+    {
+      "sample": "BenchC-10",
+      "upper_sleeve_intersections": {
+        "E": 356,
+        "I": 0
+      },
+      "collar": {
+        "E": 0,
+        "I": 0
+      },
+      "nape": {
+        "E": 0,
+        "I": 0
+      },
+      "sleeve": {
+        "E": 0,
+        "I": 0
+      }
+    },
+    {
+      "sample": "BenchC-15",
+      "upper_sleeve_intersections": {
+        "E": 349,
+        "I": 0
+      },
+      "collar": {
+        "E": 0,
+        "I": 0
+      },
+      "nape": {
+        "E": 0,
+        "I": 0
+      },
+      "sleeve": {
+        "E": 0,
+        "I": 0
+      }
+    },
+    {
+      "sample": "BenchC-20",
+      "upper_sleeve_intersections": {
+        "E": 354,
+        "I": 0
+      },
+      "collar": {
+        "E": 0,
+        "I": 0
+      },
+      "nape": {
+        "E": 0,
+        "I": 0
+      },
+      "sleeve": {
+        "E": 0,
+        "I": 0
+      }
+    },
+    {
+      "sample": "GiveC-0",
+      "upper_sleeve_intersections": {
+        "E": 368,
+        "I": 0
+      },
+      "collar": {
+        "E": 0,
+        "I": 0
+      },
+      "nape": {
+        "E": 0,
+        "I": 0
+      },
+      "sleeve": {
+        "E": 0,
+        "I": 0
+      }
+    },
+    {
+      "sample": "GiveC-9",
+      "upper_sleeve_intersections": {
+        "E": 369,
+        "I": 0
+      },
+      "collar": {
+        "E": 0,
+        "I": 0
+      },
+      "nape": {
+        "E": 0,
+        "I": 0
+      },
+      "sleeve": {
+        "E": 0,
+        "I": 0
+      }
+    },
+    {
+      "sample": "GiveC-13",
+      "upper_sleeve_intersections": {
+        "E": 371,
+        "I": 0
+      },
+      "collar": {
+        "E": 0,
+        "I": 0
+      },
+      "nape": {
+        "E": 0,
+        "I": 0
+      },
+      "sleeve": {
+        "E": 0,
+        "I": 0
+      }
+    },
+    {
+      "sample": "GiveC-18",
+      "upper_sleeve_intersections": {
+        "E": 371,
+        "I": 0
+      },
+      "collar": {
+        "E": 0,
+        "I": 0
+      },
+      "nape": {
+        "E": 0,
+        "I": 0
+      },
+      "sleeve": {
+        "E": 0,
+        "I": 0
+      }
+    },
+    {
+      "sample": "VaultC-0",
+      "upper_sleeve_intersections": {
+        "E": 383,
+        "I": 0
+      },
+      "collar": {
+        "E": 0,
+        "I": 0
+      },
+      "nape": {
+        "E": 0,
+        "I": 0
+      },
+      "sleeve": {
+        "E": 0,
+        "I": 0
+      }
+    },
+    {
+      "sample": "VaultC-10",
+      "upper_sleeve_intersections": {
+        "E": 373,
+        "I": 0
+      },
+      "collar": {
+        "E": 0,
+        "I": 0
+      },
+      "nape": {
+        "E": 0,
+        "I": 0
+      },
+      "sleeve": {
+        "E": 0,
+        "I": 0
+      }
+    },
+    {
+      "sample": "VaultC-15",
+      "upper_sleeve_intersections": {
+        "E": 368,
+        "I": 0
+      },
+      "collar": {
+        "E": 0,
+        "I": 0
+      },
+      "nape": {
+        "E": 0,
+        "I": 0
+      },
+      "sleeve": {
+        "E": 0,
+        "I": 0
+      }
+    },
+    {
+      "sample": "VaultC-20",
+      "upper_sleeve_intersections": {
+        "E": 354,
+        "I": 0
+      },
+      "collar": {
+        "E": 0,
+        "I": 0
+      },
+      "nape": {
+        "E": 0,
+        "I": 0
+      },
+      "sleeve": {
+        "E": 0,
+        "I": 0
+      }
+    },
+    {
+      "sample": "SofaC-0",
+      "upper_sleeve_intersections": {
+        "E": 373,
+        "I": 0
+      },
+      "collar": {
+        "E": 0,
+        "I": 0
+      },
+      "nape": {
+        "E": 0,
+        "I": 0
+      },
+      "sleeve": {
+        "E": 0,
+        "I": 0
+      }
+    },
+    {
+      "sample": "SofaC-10",
+      "upper_sleeve_intersections": {
+        "E": 358,
+        "I": 0
+      },
+      "collar": {
+        "E": 0,
+        "I": 0
+      },
+      "nape": {
+        "E": 0,
+        "I": 0
+      },
+      "sleeve": {
+        "E": 0,
+        "I": 0
+      }
+    },
+    {
+      "sample": "SofaC-15",
+      "upper_sleeve_intersections": {
+        "E": 348,
+        "I": 0
+      },
+      "collar": {
+        "E": 0,
+        "I": 0
+      },
+      "nape": {
+        "E": 0,
+        "I": 0
+      },
+      "sleeve": {
+        "E": 0,
+        "I": 0
+      }
+    },
+    {
+      "sample": "SofaC-20",
+      "upper_sleeve_intersections": {
+        "E": 348,
+        "I": 0
+      },
+      "collar": {
+        "E": 0,
+        "I": 0
+      },
+      "nape": {
+        "E": 0,
+        "I": 0
+      },
+      "sleeve": {
+        "E": 0,
+        "I": 0
+      }
+    },
+    {
+      "sample": "JumpC-0",
+      "upper_sleeve_intersections": {
+        "E": 373,
+        "I": 0
+      },
+      "collar": {
+        "E": 0,
+        "I": 0
+      },
+      "nape": {
+        "E": 0,
+        "I": 0
+      },
+      "sleeve": {
+        "E": 0,
+        "I": 0
+      }
+    },
+    {
+      "sample": "JumpC-4",
+      "upper_sleeve_intersections": {
+        "E": 369,
+        "I": 0
+      },
+      "collar": {
+        "E": 0,
+        "I": 0
+      },
+      "nape": {
+        "E": 0,
+        "I": 0
+      },
+      "sleeve": {
+        "E": 0,
+        "I": 0
+      }
+    },
+    {
+      "sample": "JumpC-6",
+      "upper_sleeve_intersections": {
+        "E": 355,
+        "I": 0
+      },
+      "collar": {
+        "E": 0,
+        "I": 0
+      },
+      "nape": {
+        "E": 0,
+        "I": 0
+      },
+      "sleeve": {
+        "E": 0,
+        "I": 0
+      }
+    },
+    {
+      "sample": "JumpC-8",
+      "upper_sleeve_intersections": {
+        "E": 344,
+        "I": 0
+      },
+      "collar": {
+        "E": 0,
+        "I": 0
+      },
+      "nape": {
+        "E": 0,
+        "I": 0
+      },
+      "sleeve": {
+        "E": 0,
+        "I": 0
+      }
+    },
+    {
+      "sample": "FallC-0",
+      "upper_sleeve_intersections": {
+        "E": 350,
+        "I": 0
+      },
+      "collar": {
+        "E": 0,
+        "I": 0
+      },
+      "nape": {
+        "E": 0,
+        "I": 0
+      },
+      "sleeve": {
+        "E": 0,
+        "I": 0
+      }
+    },
+    {
+      "sample": "FallC-4",
+      "upper_sleeve_intersections": {
+        "E": 355,
+        "I": 0
+      },
+      "collar": {
+        "E": 0,
+        "I": 0
+      },
+      "nape": {
+        "E": 0,
+        "I": 0
+      },
+      "sleeve": {
+        "E": 0,
+        "I": 0
+      }
+    },
+    {
+      "sample": "FallC-6",
+      "upper_sleeve_intersections": {
+        "E": 356,
+        "I": 0
+      },
+      "collar": {
+        "E": 0,
+        "I": 0
+      },
+      "nape": {
+        "E": 0,
+        "I": 0
+      },
+      "sleeve": {
+        "E": 0,
+        "I": 0
+      }
+    },
+    {
+      "sample": "FallC-8",
+      "upper_sleeve_intersections": {
+        "E": 372,
+        "I": 0
+      },
+      "collar": {
+        "E": 0,
+        "I": 0
+      },
+      "nape": {
+        "E": 0,
+        "I": 0
+      },
+      "sleeve": {
+        "E": 0,
+        "I": 0
+      }
+    },
+    {
+      "sample": "LandC-0",
+      "upper_sleeve_intersections": {
+        "E": 368,
+        "I": 0
+      },
+      "collar": {
+        "E": 0,
+        "I": 0
+      },
+      "nape": {
+        "E": 0,
+        "I": 0
+      },
+      "sleeve": {
+        "E": 0,
+        "I": 0
+      }
+    },
+    {
+      "sample": "LandC-3",
+      "upper_sleeve_intersections": {
+        "E": 361,
+        "I": 0
+      },
+      "collar": {
+        "E": 0,
+        "I": 0
+      },
+      "nape": {
+        "E": 0,
+        "I": 0
+      },
+      "sleeve": {
+        "E": 0,
+        "I": 0
+      }
+    },
+    {
+      "sample": "LandC-5",
+      "upper_sleeve_intersections": {
+        "E": 368,
+        "I": 0
+      },
+      "collar": {
+        "E": 0,
+        "I": 0
+      },
+      "nape": {
+        "E": 0,
+        "I": 0
+      },
+      "sleeve": {
+        "E": 0,
+        "I": 0
+      }
+    },
+    {
+      "sample": "LandC-6",
+      "upper_sleeve_intersections": {
+        "E": 376,
+        "I": 0
+      },
+      "collar": {
+        "E": 0,
+        "I": 0
+      },
+      "nape": {
+        "E": 0,
+        "I": 0
+      },
+      "sleeve": {
+        "E": 0,
+        "I": 0
+      }
+    },
+    {
+      "sample": "CrouchC-0",
+      "upper_sleeve_intersections": {
+        "E": 369,
+        "I": 0
+      },
+      "collar": {
+        "E": 0,
+        "I": 0
+      },
+      "nape": {
+        "E": 0,
+        "I": 0
+      },
+      "sleeve": {
+        "E": 0,
+        "I": 0
+      }
+    },
+    {
+      "sample": "CrouchC-30",
+      "upper_sleeve_intersections": {
+        "E": 374,
+        "I": 0
+      },
+      "collar": {
+        "E": 0,
+        "I": 0
+      },
+      "nape": {
+        "E": 0,
+        "I": 0
+      },
+      "sleeve": {
+        "E": 0,
+        "I": 0
+      }
+    },
+    {
+      "sample": "CrouchC-45",
+      "upper_sleeve_intersections": {
+        "E": 371,
+        "I": 0
+      },
+      "collar": {
+        "E": 0,
+        "I": 0
+      },
+      "nape": {
+        "E": 0,
+        "I": 0
+      },
+      "sleeve": {
+        "E": 0,
+        "I": 0
+      }
+    },
+    {
+      "sample": "CrouchC-60",
+      "upper_sleeve_intersections": {
+        "E": 371,
+        "I": 0
+      },
+      "collar": {
+        "E": 0,
+        "I": 0
+      },
+      "nape": {
+        "E": 0,
+        "I": 0
+      },
+      "sleeve": {
+        "E": 0,
+        "I": 0
+      }
+    },
+    {
+      "sample": "CrouchWalkC-0",
+      "upper_sleeve_intersections": {
+        "E": 370,
+        "I": 0
+      },
+      "collar": {
+        "E": 0,
+        "I": 0
+      },
+      "nape": {
+        "E": 0,
+        "I": 0
+      },
+      "sleeve": {
+        "E": 0,
+        "I": 0
+      }
+    },
+    {
+      "sample": "CrouchWalkC-10",
+      "upper_sleeve_intersections": {
+        "E": 371,
+        "I": 0
+      },
+      "collar": {
+        "E": 0,
+        "I": 0
+      },
+      "nape": {
+        "E": 0,
+        "I": 0
+      },
+      "sleeve": {
+        "E": 0,
+        "I": 0
+      }
+    },
+    {
+      "sample": "CrouchWalkC-15",
+      "upper_sleeve_intersections": {
+        "E": 370,
+        "I": 0
+      },
+      "collar": {
+        "E": 0,
+        "I": 0
+      },
+      "nape": {
+        "E": 0,
+        "I": 0
+      },
+      "sleeve": {
+        "E": 0,
+        "I": 0
+      }
+    },
+    {
+      "sample": "CrouchWalkC-20",
+      "upper_sleeve_intersections": {
+        "E": 374,
+        "I": 0
+      },
+      "collar": {
+        "E": 0,
+        "I": 0
+      },
+      "nape": {
+        "E": 0,
+        "I": 0
+      },
+      "sleeve": {
+        "E": 0,
+        "I": 0
+      }
+    },
+    {
+      "sample": "BoardC-0",
+      "upper_sleeve_intersections": {
+        "E": 383,
+        "I": 0
+      },
+      "collar": {
+        "E": 0,
+        "I": 0
+      },
+      "nape": {
+        "E": 0,
+        "I": 0
+      },
+      "sleeve": {
+        "E": 0,
+        "I": 0
+      }
+    },
+    {
+      "sample": "BoardC-20",
+      "upper_sleeve_intersections": {
+        "E": 379,
+        "I": 0
+      },
+      "collar": {
+        "E": 0,
+        "I": 0
+      },
+      "nape": {
+        "E": 0,
+        "I": 0
+      },
+      "sleeve": {
+        "E": 0,
+        "I": 0
+      }
+    },
+    {
+      "sample": "BoardC-30",
+      "upper_sleeve_intersections": {
+        "E": 349,
+        "I": 0
+      },
+      "collar": {
+        "E": 0,
+        "I": 0
+      },
+      "nape": {
+        "E": 0,
+        "I": 0
+      },
+      "sleeve": {
+        "E": 0,
+        "I": 0
+      }
+    },
+    {
+      "sample": "BoardC-40",
+      "upper_sleeve_intersections": {
+        "E": 365,
+        "I": 0
+      },
+      "collar": {
+        "E": 0,
+        "I": 0
+      },
+      "nape": {
+        "E": 0,
+        "I": 0
+      },
+      "sleeve": {
+        "E": 0,
+        "I": 0
+      }
+    },
+    {
+      "sample": "BoardRC-0",
+      "upper_sleeve_intersections": {
+        "E": 383,
+        "I": 0
+      },
+      "collar": {
+        "E": 0,
+        "I": 0
+      },
+      "nape": {
+        "E": 0,
+        "I": 0
+      },
+      "sleeve": {
+        "E": 0,
+        "I": 0
+      }
+    },
+    {
+      "sample": "BoardRC-20",
+      "upper_sleeve_intersections": {
+        "E": 368,
+        "I": 0
+      },
+      "collar": {
+        "E": 0,
+        "I": 0
+      },
+      "nape": {
+        "E": 0,
+        "I": 0
+      },
+      "sleeve": {
+        "E": 0,
+        "I": 0
+      }
+    },
+    {
+      "sample": "BoardRC-30",
+      "upper_sleeve_intersections": {
+        "E": 347,
+        "I": 0
+      },
+      "collar": {
+        "E": 0,
+        "I": 0
+      },
+      "nape": {
+        "E": 0,
+        "I": 0
+      },
+      "sleeve": {
+        "E": 0,
+        "I": 0
+      }
+    },
+    {
+      "sample": "BoardRC-40",
+      "upper_sleeve_intersections": {
+        "E": 369,
+        "I": 0
+      },
+      "collar": {
+        "E": 0,
+        "I": 0
+      },
+      "nape": {
+        "E": 0,
+        "I": 0
+      },
+      "sleeve": {
+        "E": 0,
+        "I": 0
+      }
+    },
+    {
+      "sample": "BuyC-0",
+      "upper_sleeve_intersections": {
+        "E": 390,
+        "I": 0
+      },
+      "collar": {
+        "E": 0,
+        "I": 0
+      },
+      "nape": {
+        "E": 0,
+        "I": 0
+      },
+      "sleeve": {
+        "E": 0,
+        "I": 0
+      }
+    },
+    {
+      "sample": "BuyC-9",
+      "upper_sleeve_intersections": {
+        "E": 355,
+        "I": 0
+      },
+      "collar": {
+        "E": 0,
+        "I": 0
+      },
+      "nape": {
+        "E": 0,
+        "I": 0
+      },
+      "sleeve": {
+        "E": 0,
+        "I": 0
+      }
+    },
+    {
+      "sample": "BuyC-13",
+      "upper_sleeve_intersections": {
+        "E": 361,
+        "I": 0
+      },
+      "collar": {
+        "E": 0,
+        "I": 0
+      },
+      "nape": {
+        "E": 0,
+        "I": 0
+      },
+      "sleeve": {
+        "E": 0,
+        "I": 0
+      }
+    },
+    {
+      "sample": "BuyC-18",
+      "upper_sleeve_intersections": {
+        "E": 383,
+        "I": 0
+      },
+      "collar": {
+        "E": 0,
+        "I": 0
+      },
+      "nape": {
+        "E": 0,
+        "I": 0
+      },
+      "sleeve": {
+        "E": 0,
+        "I": 0
+      }
+    },
+    {
+      "sample": "ReturnC-0",
+      "upper_sleeve_intersections": {
+        "E": 368,
+        "I": 0
+      },
+      "collar": {
+        "E": 0,
+        "I": 0
+      },
+      "nape": {
+        "E": 0,
+        "I": 0
+      },
+      "sleeve": {
+        "E": 0,
+        "I": 0
+      }
+    },
+    {
+      "sample": "ReturnC-9",
+      "upper_sleeve_intersections": {
+        "E": 361,
+        "I": 0
+      },
+      "collar": {
+        "E": 0,
+        "I": 0
+      },
+      "nape": {
+        "E": 0,
+        "I": 0
+      },
+      "sleeve": {
+        "E": 0,
+        "I": 0
+      }
+    },
+    {
+      "sample": "ReturnC-13",
+      "upper_sleeve_intersections": {
+        "E": 355,
+        "I": 0
+      },
+      "collar": {
+        "E": 0,
+        "I": 0
+      },
+      "nape": {
+        "E": 0,
+        "I": 0
+      },
+      "sleeve": {
+        "E": 0,
+        "I": 0
+      }
+    },
+    {
+      "sample": "ReturnC-18",
+      "upper_sleeve_intersections": {
+        "E": 375,
+        "I": 0
+      },
+      "collar": {
+        "E": 0,
+        "I": 0
+      },
+      "nape": {
+        "E": 0,
+        "I": 0
+      },
+      "sleeve": {
+        "E": 0,
+        "I": 0
+      }
+    },
+    {
+      "sample": "TakeC-0",
+      "upper_sleeve_intersections": {
+        "E": 390,
+        "I": 0
+      },
+      "collar": {
+        "E": 0,
+        "I": 0
+      },
+      "nape": {
+        "E": 0,
+        "I": 0
+      },
+      "sleeve": {
+        "E": 0,
+        "I": 0
+      }
+    },
+    {
+      "sample": "TakeC-20",
+      "upper_sleeve_intersections": {
+        "E": 383,
+        "I": 0
+      },
+      "collar": {
+        "E": 0,
+        "I": 0
+      },
+      "nape": {
+        "E": 0,
+        "I": 0
+      },
+      "sleeve": {
+        "E": 0,
+        "I": 0
+      }
+    },
+    {
+      "sample": "TakeC-30",
+      "upper_sleeve_intersections": {
+        "E": 377,
+        "I": 0
+      },
+      "collar": {
+        "E": 0,
+        "I": 0
+      },
+      "nape": {
+        "E": 0,
+        "I": 0
+      },
+      "sleeve": {
+        "E": 0,
+        "I": 0
+      }
+    },
+    {
+      "sample": "TakeC-40",
+      "upper_sleeve_intersections": {
+        "E": 370,
+        "I": 0
+      },
+      "collar": {
+        "E": 0,
+        "I": 0
+      },
+      "nape": {
+        "E": 0,
+        "I": 0
+      },
+      "sleeve": {
+        "E": 0,
+        "I": 0
+      }
+    }
+  ]
+}
