@@ -1,0 +1,47 @@
+{
+  "previous": "Split136_Apartment11_4_2749956b",
+  "key": "SinkShelf17I",
+  "layers": [
+    [
+      "Wood",
+      360,
+      540
+    ],
+    [
+      "Nickel",
+      6082,
+      24720
+    ],
+    [
+      "Iron",
+      3000,
+      10836
+    ],
+    [
+      "Drape",
+      495,
+      2688
+    ],
+    [
+      "Tracksuit",
+      1663,
+      7248
+    ],
+    [
+      "Porcelain",
+      9855,
+      46764
+    ],
+    [
+      "Sole",
+      1520,
+      4344
+    ],
+    [
+      "Linen",
+      17670,
+      70284
+    ]
+  ],
+  "hash": "113e19a3f455c9e8204b008fdcb545d08428bcc1fed857feffa75fa6c86f5f3f"
+}
