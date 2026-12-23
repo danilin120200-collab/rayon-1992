@@ -1,0 +1,32 @@
+{
+  "e1Apple17C": {
+    "firstFrame": 0,
+    "frames": 51,
+    "offset": 0.0,
+    "duration": 1.7
+  },
+  "e1Wash134": {
+    "firstFrame": 0,
+    "frames": 149,
+    "offset": 1.7,
+    "duration": 4.966666666666667
+  },
+  "e1Cockpit": {
+    "firstFrame": 0,
+    "frames": 212,
+    "offset": 6.666666666666667,
+    "duration": 7.066666666666666
+  },
+  "e1Pump14": {
+    "firstFrame": 65,
+    "frames": 193,
+    "offset": 13.733333333333333,
+    "duration": 6.433333333333334
+  },
+  "e1Climb135": {
+    "firstFrame": 0,
+    "frames": 48,
+    "offset": 20.166666666666668,
+    "duration": 1.6
+  }
+}

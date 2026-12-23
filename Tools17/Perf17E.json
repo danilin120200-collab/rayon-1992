@@ -1,0 +1,266 @@
+[
+  {
+    "key": "benchCheckE",
+    "count": 2652,
+    "duration": 28.601,
+    "fps": 92.72,
+    "low1": 34.94,
+    "pct70": 87.56,
+    "p99": 19.09,
+    "max": 104.596,
+    "VRAMmax": 1596.18,
+    "systemVramMax": 2643,
+    "FrameTime": 10.785,
+    "GameThreadTime": 3.258,
+    "RenderThreadTime": 6.312,
+    "RHIThreadTime": 3.081,
+    "GPUTime": 10.793,
+    "GPUMem/LocalUsedMB": 1533.176,
+    "RHI/DrawCalls": 979.737,
+    "passes": [
+      [
+        2.541,
+        "Lights"
+      ],
+      [
+        1.357,
+        "ShadowDepths"
+      ],
+      [
+        0.986,
+        "Basepass"
+      ],
+      [
+        0.65,
+        "ShadowProjection"
+      ],
+      [
+        0.606,
+        "SSAO"
+      ],
+      [
+        0.588,
+        "ReflectionEnvironment"
+      ],
+      [
+        0.477,
+        "FXAA"
+      ],
+      [
+        0.408,
+        "SubsurfaceScattering"
+      ],
+      [
+        0.4,
+        "Translucency"
+      ],
+      [
+        0.39,
+        "Postprocessing"
+      ],
+      [
+        0.374,
+        "SubmitBufferUploads"
+      ],
+      [
+        0.309,
+        "TAA"
+      ],
+      [
+        0.258,
+        "ScreenSpaceReflections"
+      ],
+      [
+        0.257,
+        "Prepass"
+      ],
+      [
+        0.193,
+        "Unaccounted"
+      ],
+      [
+        0.183,
+        "RenderDeferredLighting"
+      ],
+      [
+        0.148,
+        "RenderVelocities"
+      ],
+      [
+        0.118,
+        "SSAOSmooth"
+      ]
+    ],
+    "over33ms": 6,
+    "over50ms": 3,
+    "worst": [
+      {
+        "timeSec": 5.771,
+        "frameMs": 104.596,
+        "gameThreadMs": 3.374,
+        "renderThreadMs": 13.679,
+        "gpuMs": 158.819
+      },
+      {
+        "timeSec": 1.556,
+        "frameMs": 63.201,
+        "gameThreadMs": 3.732,
+        "renderThreadMs": 5.75,
+        "gpuMs": 14.956
+      },
+      {
+        "timeSec": 5.712,
+        "frameMs": 59.377,
+        "gameThreadMs": 3.973,
+        "renderThreadMs": 96.627,
+        "gpuMs": 9.774
+      },
+      {
+        "timeSec": 0.278,
+        "frameMs": 40.16,
+        "gameThreadMs": 10.21,
+        "renderThreadMs": 37.831,
+        "gpuMs": 38.352
+      },
+      {
+        "timeSec": 0.239,
+        "frameMs": 38.418,
+        "gameThreadMs": 9.529,
+        "renderThreadMs": 39.975,
+        "gpuMs": 47.409
+      }
+    ]
+  },
+  {
+    "key": "benchCheckE2",
+    "count": 2651,
+    "duration": 28.616,
+    "fps": 92.64,
+    "low1": 35.54,
+    "pct70": 89.36,
+    "p99": 19.705,
+    "max": 100.367,
+    "VRAMmax": 1596.3,
+    "systemVramMax": 2639,
+    "FrameTime": 10.794,
+    "GameThreadTime": 3.261,
+    "RenderThreadTime": 6.408,
+    "RHIThreadTime": 3.109,
+    "GPUTime": 10.8,
+    "GPUMem/LocalUsedMB": 1535.381,
+    "RHI/DrawCalls": 979.272,
+    "passes": [
+      [
+        2.558,
+        "Lights"
+      ],
+      [
+        1.365,
+        "ShadowDepths"
+      ],
+      [
+        0.983,
+        "Basepass"
+      ],
+      [
+        0.652,
+        "ShadowProjection"
+      ],
+      [
+        0.608,
+        "SSAO"
+      ],
+      [
+        0.588,
+        "ReflectionEnvironment"
+      ],
+      [
+        0.48,
+        "FXAA"
+      ],
+      [
+        0.402,
+        "SubsurfaceScattering"
+      ],
+      [
+        0.396,
+        "Translucency"
+      ],
+      [
+        0.391,
+        "Postprocessing"
+      ],
+      [
+        0.368,
+        "SubmitBufferUploads"
+      ],
+      [
+        0.308,
+        "TAA"
+      ],
+      [
+        0.258,
+        "ScreenSpaceReflections"
+      ],
+      [
+        0.256,
+        "Prepass"
+      ],
+      [
+        0.195,
+        "Unaccounted"
+      ],
+      [
+        0.184,
+        "RenderDeferredLighting"
+      ],
+      [
+        0.149,
+        "RenderVelocities"
+      ],
+      [
+        0.117,
+        "SSAOSmooth"
+      ]
+    ],
+    "over33ms": 5,
+    "over50ms": 3,
+    "worst": [
+      {
+        "timeSec": 5.752,
+        "frameMs": 100.367,
+        "gameThreadMs": 3.729,
+        "renderThreadMs": 7.202,
+        "gpuMs": 147.575
+      },
+      {
+        "timeSec": 1.552,
+        "frameMs": 54.447,
+        "gameThreadMs": 3.819,
+        "renderThreadMs": 5.691,
+        "gpuMs": 15.067
+      },
+      {
+        "timeSec": 5.699,
+        "frameMs": 52.925,
+        "gameThreadMs": 3.644,
+        "renderThreadMs": 91.622,
+        "gpuMs": 9.787
+      },
+      {
+        "timeSec": 0.139,
+        "frameMs": 36.752,
+        "gameThreadMs": 8.657,
+        "renderThreadMs": 29.921,
+        "gpuMs": 17.192
+      },
+      {
+        "timeSec": 0.206,
+        "frameMs": 36.339,
+        "gameThreadMs": 10.863,
+        "renderThreadMs": 23.56,
+        "gpuMs": 39.49
+      }
+    ]
+  }
+]

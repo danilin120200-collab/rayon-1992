@@ -20,10 +20,13 @@ for key in runs:
     trace=(w/('run17_'+key+'.log')).read_text('utf8',errors='ignore')
     assert '-RayonContactFilm' in trace and 'LogExit: Exiting' in trace,key
     assert 'LogScript: Warning' not in trace,key
+    # Keep one boarding sequence. Pump14 repeats the same approach and entry.
+    first=65 if key=='e1Pump14' else 0
+    files=files[first:]
     s=seq.new_image(key,str(files[0]),channel=1,frame_start=start)
     for p in files[1:]:s.elements.append(p.name)
     s.frame_final_duration=len(files)
-    report[key]={'frames':len(files),'offset':(start-1)/fps,'duration':len(files)/fps}
+    report[key]={'firstFrame':first,'frames':len(files),'offset':(start-1)/fps,'duration':len(files)/fps}
     start+=len(files)
 sc.frame_start=1;sc.frame_end=start-1
 sc.view_settings.view_transform='Standard'

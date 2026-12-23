@@ -1,0 +1,1796 @@
+{
+  "diameter_cm": {
+    "D": {
+      "l20": 12.066,
+      "l24": 11.519,
+      "l8": 11.266,
+      "l17": 9.647,
+      "r20": 11.817,
+      "r24": 11.435,
+      "r8": 11.238,
+      "r17": 9.572
+    },
+    "E": {
+      "l20": 12.12,
+      "l24": 11.737,
+      "l8": 11.351,
+      "l17": 9.648,
+      "r20": 11.867,
+      "r24": 11.708,
+      "r8": 11.353,
+      "r17": 9.573
+    }
+  },
+  "poses": [
+    {
+      "sample": "rest",
+      "collar": {
+        "D": 0,
+        "E": 0
+      },
+      "nape": {
+        "D": 0,
+        "E": 0
+      },
+      "sleeve": {
+        "D": 0,
+        "E": 0
+      }
+    },
+    {
+      "sample": "Gasp_Rest-0",
+      "collar": {
+        "D": 0,
+        "E": 0
+      },
+      "nape": {
+        "D": 0,
+        "E": 0
+      },
+      "sleeve": {
+        "D": 0,
+        "E": 0
+      }
+    },
+    {
+      "sample": "Gasp_Rest-100",
+      "collar": {
+        "D": 0,
+        "E": 0
+      },
+      "nape": {
+        "D": 0,
+        "E": 0
+      },
+      "sleeve": {
+        "D": 0,
+        "E": 0
+      }
+    },
+    {
+      "sample": "Gasp_Rest-200",
+      "collar": {
+        "D": 0,
+        "E": 0
+      },
+      "nape": {
+        "D": 0,
+        "E": 0
+      },
+      "sleeve": {
+        "D": 0,
+        "E": 0
+      }
+    },
+    {
+      "sample": "Gasp_Walk-0",
+      "collar": {
+        "D": 0,
+        "E": 0
+      },
+      "nape": {
+        "D": 0,
+        "E": 0
+      },
+      "sleeve": {
+        "D": 0,
+        "E": 0
+      }
+    },
+    {
+      "sample": "Gasp_Walk-40",
+      "collar": {
+        "D": 0,
+        "E": 0
+      },
+      "nape": {
+        "D": 0,
+        "E": 0
+      },
+      "sleeve": {
+        "D": 0,
+        "E": 0
+      }
+    },
+    {
+      "sample": "Gasp_Walk-80",
+      "collar": {
+        "D": 0,
+        "E": 0
+      },
+      "nape": {
+        "D": 0,
+        "E": 0
+      },
+      "sleeve": {
+        "D": 0,
+        "E": 0
+      }
+    },
+    {
+      "sample": "Gasp_Run-0",
+      "collar": {
+        "D": 0,
+        "E": 0
+      },
+      "nape": {
+        "D": 0,
+        "E": 0
+      },
+      "sleeve": {
+        "D": 0,
+        "E": 0
+      }
+    },
+    {
+      "sample": "Gasp_Run-25",
+      "collar": {
+        "D": 0,
+        "E": 0
+      },
+      "nape": {
+        "D": 0,
+        "E": 0
+      },
+      "sleeve": {
+        "D": 0,
+        "E": 0
+      }
+    },
+    {
+      "sample": "Gasp_Run-50",
+      "collar": {
+        "D": 0,
+        "E": 0
+      },
+      "nape": {
+        "D": 0,
+        "E": 0
+      },
+      "sleeve": {
+        "D": 0,
+        "E": 0
+      }
+    },
+    {
+      "sample": "Gasp_TurnL-0",
+      "collar": {
+        "D": 0,
+        "E": 0
+      },
+      "nape": {
+        "D": 0,
+        "E": 0
+      },
+      "sleeve": {
+        "D": 0,
+        "E": 0
+      }
+    },
+    {
+      "sample": "Gasp_TurnL-20",
+      "collar": {
+        "D": 0,
+        "E": 0
+      },
+      "nape": {
+        "D": 0,
+        "E": 0
+      },
+      "sleeve": {
+        "D": 0,
+        "E": 0
+      }
+    },
+    {
+      "sample": "Gasp_TurnL-40",
+      "collar": {
+        "D": 0,
+        "E": 0
+      },
+      "nape": {
+        "D": 0,
+        "E": 0
+      },
+      "sleeve": {
+        "D": 0,
+        "E": 0
+      }
+    },
+    {
+      "sample": "Crouch-0",
+      "collar": {
+        "D": 0,
+        "E": 0
+      },
+      "nape": {
+        "D": 0,
+        "E": 0
+      },
+      "sleeve": {
+        "D": 0,
+        "E": 0
+      }
+    },
+    {
+      "sample": "Crouch-30",
+      "collar": {
+        "D": 0,
+        "E": 0
+      },
+      "nape": {
+        "D": 0,
+        "E": 0
+      },
+      "sleeve": {
+        "D": 0,
+        "E": 0
+      }
+    },
+    {
+      "sample": "Crouch-60",
+      "collar": {
+        "D": 0,
+        "E": 0
+      },
+      "nape": {
+        "D": 0,
+        "E": 0
+      },
+      "sleeve": {
+        "D": 0,
+        "E": 0
+      }
+    },
+    {
+      "sample": "Jump-0",
+      "collar": {
+        "D": 0,
+        "E": 0
+      },
+      "nape": {
+        "D": 0,
+        "E": 0
+      },
+      "sleeve": {
+        "D": 0,
+        "E": 0
+      }
+    },
+    {
+      "sample": "Jump-8",
+      "collar": {
+        "D": 0,
+        "E": 0
+      },
+      "nape": {
+        "D": 0,
+        "E": 0
+      },
+      "sleeve": {
+        "D": 0,
+        "E": 0
+      }
+    },
+    {
+      "sample": "Jump-16",
+      "collar": {
+        "D": 0,
+        "E": 0
+      },
+      "nape": {
+        "D": 0,
+        "E": 0
+      },
+      "sleeve": {
+        "D": 0,
+        "E": 0
+      }
+    },
+    {
+      "sample": "StairsUp-0",
+      "collar": {
+        "D": 0,
+        "E": 0
+      },
+      "nape": {
+        "D": 0,
+        "E": 0
+      },
+      "sleeve": {
+        "D": 0,
+        "E": 0
+      }
+    },
+    {
+      "sample": "StairsUp-10",
+      "collar": {
+        "D": 0,
+        "E": 0
+      },
+      "nape": {
+        "D": 0,
+        "E": 0
+      },
+      "sleeve": {
+        "D": 0,
+        "E": 0
+      }
+    },
+    {
+      "sample": "StairsUp-20",
+      "collar": {
+        "D": 0,
+        "E": 0
+      },
+      "nape": {
+        "D": 0,
+        "E": 0
+      },
+      "sleeve": {
+        "D": 0,
+        "E": 0
+      }
+    },
+    {
+      "sample": "Box-0",
+      "collar": {
+        "D": 0,
+        "E": 0
+      },
+      "nape": {
+        "D": 0,
+        "E": 0
+      },
+      "sleeve": {
+        "D": 0,
+        "E": 0
+      }
+    },
+    {
+      "sample": "Box-20",
+      "collar": {
+        "D": 0,
+        "E": 0
+      },
+      "nape": {
+        "D": 0,
+        "E": 0
+      },
+      "sleeve": {
+        "D": 0,
+        "E": 0
+      }
+    },
+    {
+      "sample": "Box-40",
+      "collar": {
+        "D": 0,
+        "E": 0
+      },
+      "nape": {
+        "D": 0,
+        "E": 0
+      },
+      "sleeve": {
+        "D": 0,
+        "E": 0
+      }
+    },
+    {
+      "sample": "Driver-0",
+      "collar": {
+        "D": 0,
+        "E": 0
+      },
+      "nape": {
+        "D": 0,
+        "E": 0
+      },
+      "sleeve": {
+        "D": 0,
+        "E": 0
+      }
+    },
+    {
+      "sample": "Driver-30",
+      "collar": {
+        "D": 0,
+        "E": 0
+      },
+      "nape": {
+        "D": 0,
+        "E": 0
+      },
+      "sleeve": {
+        "D": 0,
+        "E": 0
+      }
+    },
+    {
+      "sample": "Driver-60",
+      "collar": {
+        "D": 0,
+        "E": 0
+      },
+      "nape": {
+        "D": 0,
+        "E": 0
+      },
+      "sleeve": {
+        "D": 0,
+        "E": 0
+      }
+    },
+    {
+      "sample": "Greet-0",
+      "collar": {
+        "D": 0,
+        "E": 0
+      },
+      "nape": {
+        "D": 0,
+        "E": 0
+      },
+      "sleeve": {
+        "D": 0,
+        "E": 0
+      }
+    },
+    {
+      "sample": "Greet-22",
+      "collar": {
+        "D": 0,
+        "E": 0
+      },
+      "nape": {
+        "D": 0,
+        "E": 0
+      },
+      "sleeve": {
+        "D": 0,
+        "E": 0
+      }
+    },
+    {
+      "sample": "Greet-44",
+      "collar": {
+        "D": 0,
+        "E": 0
+      },
+      "nape": {
+        "D": 0,
+        "E": 0
+      },
+      "sleeve": {
+        "D": 0,
+        "E": 0
+      }
+    },
+    {
+      "sample": "Take-0",
+      "collar": {
+        "D": 0,
+        "E": 0
+      },
+      "nape": {
+        "D": 0,
+        "E": 0
+      },
+      "sleeve": {
+        "D": 0,
+        "E": 0
+      }
+    },
+    {
+      "sample": "Take-20",
+      "collar": {
+        "D": 0,
+        "E": 0
+      },
+      "nape": {
+        "D": 0,
+        "E": 0
+      },
+      "sleeve": {
+        "D": 0,
+        "E": 0
+      }
+    },
+    {
+      "sample": "Take-40",
+      "collar": {
+        "D": 0,
+        "E": 0
+      },
+      "nape": {
+        "D": 0,
+        "E": 0
+      },
+      "sleeve": {
+        "D": 0,
+        "E": 0
+      }
+    },
+    {
+      "sample": "Bench-0",
+      "collar": {
+        "D": 0,
+        "E": 0
+      },
+      "nape": {
+        "D": 0,
+        "E": 0
+      },
+      "sleeve": {
+        "D": 0,
+        "E": 0
+      }
+    },
+    {
+      "sample": "Bench-30",
+      "collar": {
+        "D": 0,
+        "E": 0
+      },
+      "nape": {
+        "D": 0,
+        "E": 0
+      },
+      "sleeve": {
+        "D": 0,
+        "E": 0
+      }
+    },
+    {
+      "sample": "Bench-60",
+      "collar": {
+        "D": 0,
+        "E": 0
+      },
+      "nape": {
+        "D": 0,
+        "E": 0
+      },
+      "sleeve": {
+        "D": 0,
+        "E": 0
+      }
+    },
+    {
+      "sample": "ClimbC-0",
+      "collar": {
+        "D": 0,
+        "E": 0
+      },
+      "nape": {
+        "D": 0,
+        "E": 0
+      },
+      "sleeve": {
+        "D": 0,
+        "E": 0
+      }
+    },
+    {
+      "sample": "ClimbC-10",
+      "collar": {
+        "D": 0,
+        "E": 0
+      },
+      "nape": {
+        "D": 0,
+        "E": 0
+      },
+      "sleeve": {
+        "D": 0,
+        "E": 0
+      }
+    },
+    {
+      "sample": "ClimbC-15",
+      "collar": {
+        "D": 0,
+        "E": 0
+      },
+      "nape": {
+        "D": 0,
+        "E": 0
+      },
+      "sleeve": {
+        "D": 0,
+        "E": 0
+      }
+    },
+    {
+      "sample": "ClimbC-20",
+      "collar": {
+        "D": 0,
+        "E": 0
+      },
+      "nape": {
+        "D": 0,
+        "E": 0
+      },
+      "sleeve": {
+        "D": 0,
+        "E": 0
+      }
+    },
+    {
+      "sample": "BrushC-0",
+      "collar": {
+        "D": 0,
+        "E": 0
+      },
+      "nape": {
+        "D": 0,
+        "E": 0
+      },
+      "sleeve": {
+        "D": 0,
+        "E": 0
+      }
+    },
+    {
+      "sample": "BrushC-29",
+      "collar": {
+        "D": 0,
+        "E": 0
+      },
+      "nape": {
+        "D": 0,
+        "E": 0
+      },
+      "sleeve": {
+        "D": 0,
+        "E": 0
+      }
+    },
+    {
+      "sample": "BrushC-32",
+      "collar": {
+        "D": 0,
+        "E": 0
+      },
+      "nape": {
+        "D": 0,
+        "E": 0
+      },
+      "sleeve": {
+        "D": 0,
+        "E": 0
+      }
+    },
+    {
+      "sample": "BrushC-43",
+      "collar": {
+        "D": 0,
+        "E": 0
+      },
+      "nape": {
+        "D": 0,
+        "E": 0
+      },
+      "sleeve": {
+        "D": 0,
+        "E": 0
+      }
+    },
+    {
+      "sample": "BrushC-58",
+      "collar": {
+        "D": 0,
+        "E": 0
+      },
+      "nape": {
+        "D": 0,
+        "E": 0
+      },
+      "sleeve": {
+        "D": 0,
+        "E": 0
+      }
+    },
+    {
+      "sample": "RefuelC-0",
+      "collar": {
+        "D": 0,
+        "E": 0
+      },
+      "nape": {
+        "D": 0,
+        "E": 0
+      },
+      "sleeve": {
+        "D": 0,
+        "E": 0
+      }
+    },
+    {
+      "sample": "RefuelC-64",
+      "collar": {
+        "D": 0,
+        "E": 0
+      },
+      "nape": {
+        "D": 0,
+        "E": 0
+      },
+      "sleeve": {
+        "D": 0,
+        "E": 0
+      }
+    },
+    {
+      "sample": "RefuelC-96",
+      "collar": {
+        "D": 0,
+        "E": 0
+      },
+      "nape": {
+        "D": 0,
+        "E": 0
+      },
+      "sleeve": {
+        "D": 0,
+        "E": 0
+      }
+    },
+    {
+      "sample": "RefuelC-128",
+      "collar": {
+        "D": 0,
+        "E": 0
+      },
+      "nape": {
+        "D": 0,
+        "E": 0
+      },
+      "sleeve": {
+        "D": 0,
+        "E": 0
+      }
+    },
+    {
+      "sample": "RadioC-0",
+      "collar": {
+        "D": 0,
+        "E": 0
+      },
+      "nape": {
+        "D": 0,
+        "E": 0
+      },
+      "sleeve": {
+        "D": 0,
+        "E": 0
+      }
+    },
+    {
+      "sample": "RadioC-6",
+      "collar": {
+        "D": 0,
+        "E": 0
+      },
+      "nape": {
+        "D": 0,
+        "E": 0
+      },
+      "sleeve": {
+        "D": 0,
+        "E": 0
+      }
+    },
+    {
+      "sample": "RadioC-9",
+      "collar": {
+        "D": 0,
+        "E": 0
+      },
+      "nape": {
+        "D": 0,
+        "E": 0
+      },
+      "sleeve": {
+        "D": 0,
+        "E": 0
+      }
+    },
+    {
+      "sample": "RadioC-12",
+      "collar": {
+        "D": 0,
+        "E": 0
+      },
+      "nape": {
+        "D": 0,
+        "E": 0
+      },
+      "sleeve": {
+        "D": 0,
+        "E": 0
+      }
+    },
+    {
+      "sample": "WashC-0",
+      "collar": {
+        "D": 0,
+        "E": 0
+      },
+      "nape": {
+        "D": 0,
+        "E": 0
+      },
+      "sleeve": {
+        "D": 0,
+        "E": 0
+      }
+    },
+    {
+      "sample": "WashC-18",
+      "collar": {
+        "D": 0,
+        "E": 0
+      },
+      "nape": {
+        "D": 0,
+        "E": 0
+      },
+      "sleeve": {
+        "D": 0,
+        "E": 0
+      }
+    },
+    {
+      "sample": "WashC-27",
+      "collar": {
+        "D": 0,
+        "E": 0
+      },
+      "nape": {
+        "D": 0,
+        "E": 0
+      },
+      "sleeve": {
+        "D": 0,
+        "E": 0
+      }
+    },
+    {
+      "sample": "WashC-36",
+      "collar": {
+        "D": 0,
+        "E": 0
+      },
+      "nape": {
+        "D": 0,
+        "E": 0
+      },
+      "sleeve": {
+        "D": 0,
+        "E": 0
+      }
+    },
+    {
+      "sample": "DriverC-0",
+      "collar": {
+        "D": 0,
+        "E": 0
+      },
+      "nape": {
+        "D": 0,
+        "E": 0
+      },
+      "sleeve": {
+        "D": 0,
+        "E": 0
+      }
+    },
+    {
+      "sample": "DriverC-20",
+      "collar": {
+        "D": 0,
+        "E": 0
+      },
+      "nape": {
+        "D": 0,
+        "E": 0
+      },
+      "sleeve": {
+        "D": 0,
+        "E": 0
+      }
+    },
+    {
+      "sample": "DriverC-30",
+      "collar": {
+        "D": 0,
+        "E": 0
+      },
+      "nape": {
+        "D": 0,
+        "E": 0
+      },
+      "sleeve": {
+        "D": 0,
+        "E": 0
+      }
+    },
+    {
+      "sample": "DriverC-40",
+      "collar": {
+        "D": 0,
+        "E": 0
+      },
+      "nape": {
+        "D": 0,
+        "E": 0
+      },
+      "sleeve": {
+        "D": 0,
+        "E": 0
+      }
+    },
+    {
+      "sample": "BenchC-0",
+      "collar": {
+        "D": 0,
+        "E": 0
+      },
+      "nape": {
+        "D": 0,
+        "E": 0
+      },
+      "sleeve": {
+        "D": 0,
+        "E": 0
+      }
+    },
+    {
+      "sample": "BenchC-10",
+      "collar": {
+        "D": 0,
+        "E": 0
+      },
+      "nape": {
+        "D": 0,
+        "E": 0
+      },
+      "sleeve": {
+        "D": 0,
+        "E": 0
+      }
+    },
+    {
+      "sample": "BenchC-15",
+      "collar": {
+        "D": 0,
+        "E": 0
+      },
+      "nape": {
+        "D": 0,
+        "E": 0
+      },
+      "sleeve": {
+        "D": 0,
+        "E": 0
+      }
+    },
+    {
+      "sample": "BenchC-20",
+      "collar": {
+        "D": 0,
+        "E": 0
+      },
+      "nape": {
+        "D": 0,
+        "E": 0
+      },
+      "sleeve": {
+        "D": 0,
+        "E": 0
+      }
+    },
+    {
+      "sample": "GiveC-0",
+      "collar": {
+        "D": 0,
+        "E": 0
+      },
+      "nape": {
+        "D": 0,
+        "E": 0
+      },
+      "sleeve": {
+        "D": 0,
+        "E": 0
+      }
+    },
+    {
+      "sample": "GiveC-9",
+      "collar": {
+        "D": 0,
+        "E": 0
+      },
+      "nape": {
+        "D": 0,
+        "E": 0
+      },
+      "sleeve": {
+        "D": 0,
+        "E": 0
+      }
+    },
+    {
+      "sample": "GiveC-13",
+      "collar": {
+        "D": 0,
+        "E": 0
+      },
+      "nape": {
+        "D": 0,
+        "E": 0
+      },
+      "sleeve": {
+        "D": 0,
+        "E": 0
+      }
+    },
+    {
+      "sample": "GiveC-18",
+      "collar": {
+        "D": 0,
+        "E": 0
+      },
+      "nape": {
+        "D": 0,
+        "E": 0
+      },
+      "sleeve": {
+        "D": 0,
+        "E": 0
+      }
+    },
+    {
+      "sample": "VaultC-0",
+      "collar": {
+        "D": 0,
+        "E": 0
+      },
+      "nape": {
+        "D": 0,
+        "E": 0
+      },
+      "sleeve": {
+        "D": 0,
+        "E": 0
+      }
+    },
+    {
+      "sample": "VaultC-10",
+      "collar": {
+        "D": 0,
+        "E": 0
+      },
+      "nape": {
+        "D": 0,
+        "E": 0
+      },
+      "sleeve": {
+        "D": 0,
+        "E": 0
+      }
+    },
+    {
+      "sample": "VaultC-15",
+      "collar": {
+        "D": 0,
+        "E": 0
+      },
+      "nape": {
+        "D": 0,
+        "E": 0
+      },
+      "sleeve": {
+        "D": 0,
+        "E": 0
+      }
+    },
+    {
+      "sample": "VaultC-20",
+      "collar": {
+        "D": 0,
+        "E": 0
+      },
+      "nape": {
+        "D": 0,
+        "E": 0
+      },
+      "sleeve": {
+        "D": 0,
+        "E": 0
+      }
+    },
+    {
+      "sample": "SofaC-0",
+      "collar": {
+        "D": 0,
+        "E": 0
+      },
+      "nape": {
+        "D": 0,
+        "E": 0
+      },
+      "sleeve": {
+        "D": 0,
+        "E": 0
+      }
+    },
+    {
+      "sample": "SofaC-10",
+      "collar": {
+        "D": 0,
+        "E": 0
+      },
+      "nape": {
+        "D": 0,
+        "E": 0
+      },
+      "sleeve": {
+        "D": 0,
+        "E": 0
+      }
+    },
+    {
+      "sample": "SofaC-15",
+      "collar": {
+        "D": 0,
+        "E": 0
+      },
+      "nape": {
+        "D": 0,
+        "E": 0
+      },
+      "sleeve": {
+        "D": 0,
+        "E": 0
+      }
+    },
+    {
+      "sample": "SofaC-20",
+      "collar": {
+        "D": 0,
+        "E": 0
+      },
+      "nape": {
+        "D": 0,
+        "E": 0
+      },
+      "sleeve": {
+        "D": 0,
+        "E": 0
+      }
+    },
+    {
+      "sample": "JumpC-0",
+      "collar": {
+        "D": 0,
+        "E": 0
+      },
+      "nape": {
+        "D": 0,
+        "E": 0
+      },
+      "sleeve": {
+        "D": 0,
+        "E": 0
+      }
+    },
+    {
+      "sample": "JumpC-4",
+      "collar": {
+        "D": 0,
+        "E": 0
+      },
+      "nape": {
+        "D": 0,
+        "E": 0
+      },
+      "sleeve": {
+        "D": 0,
+        "E": 0
+      }
+    },
+    {
+      "sample": "JumpC-6",
+      "collar": {
+        "D": 0,
+        "E": 0
+      },
+      "nape": {
+        "D": 0,
+        "E": 0
+      },
+      "sleeve": {
+        "D": 0,
+        "E": 0
+      }
+    },
+    {
+      "sample": "JumpC-8",
+      "collar": {
+        "D": 0,
+        "E": 0
+      },
+      "nape": {
+        "D": 0,
+        "E": 0
+      },
+      "sleeve": {
+        "D": 0,
+        "E": 0
+      }
+    },
+    {
+      "sample": "FallC-0",
+      "collar": {
+        "D": 0,
+        "E": 0
+      },
+      "nape": {
+        "D": 0,
+        "E": 0
+      },
+      "sleeve": {
+        "D": 0,
+        "E": 0
+      }
+    },
+    {
+      "sample": "FallC-4",
+      "collar": {
+        "D": 0,
+        "E": 0
+      },
+      "nape": {
+        "D": 0,
+        "E": 0
+      },
+      "sleeve": {
+        "D": 0,
+        "E": 0
+      }
+    },
+    {
+      "sample": "FallC-6",
+      "collar": {
+        "D": 0,
+        "E": 0
+      },
+      "nape": {
+        "D": 0,
+        "E": 0
+      },
+      "sleeve": {
+        "D": 0,
+        "E": 0
+      }
+    },
+    {
+      "sample": "FallC-8",
+      "collar": {
+        "D": 0,
+        "E": 0
+      },
+      "nape": {
+        "D": 0,
+        "E": 0
+      },
+      "sleeve": {
+        "D": 0,
+        "E": 0
+      }
+    },
+    {
+      "sample": "LandC-0",
+      "collar": {
+        "D": 0,
+        "E": 0
+      },
+      "nape": {
+        "D": 0,
+        "E": 0
+      },
+      "sleeve": {
+        "D": 0,
+        "E": 0
+      }
+    },
+    {
+      "sample": "LandC-3",
+      "collar": {
+        "D": 0,
+        "E": 0
+      },
+      "nape": {
+        "D": 0,
+        "E": 0
+      },
+      "sleeve": {
+        "D": 0,
+        "E": 0
+      }
+    },
+    {
+      "sample": "LandC-5",
+      "collar": {
+        "D": 0,
+        "E": 0
+      },
+      "nape": {
+        "D": 0,
+        "E": 0
+      },
+      "sleeve": {
+        "D": 0,
+        "E": 0
+      }
+    },
+    {
+      "sample": "LandC-6",
+      "collar": {
+        "D": 0,
+        "E": 0
+      },
+      "nape": {
+        "D": 0,
+        "E": 0
+      },
+      "sleeve": {
+        "D": 0,
+        "E": 0
+      }
+    },
+    {
+      "sample": "CrouchC-0",
+      "collar": {
+        "D": 0,
+        "E": 0
+      },
+      "nape": {
+        "D": 0,
+        "E": 0
+      },
+      "sleeve": {
+        "D": 0,
+        "E": 0
+      }
+    },
+    {
+      "sample": "CrouchC-30",
+      "collar": {
+        "D": 0,
+        "E": 0
+      },
+      "nape": {
+        "D": 0,
+        "E": 0
+      },
+      "sleeve": {
+        "D": 0,
+        "E": 0
+      }
+    },
+    {
+      "sample": "CrouchC-45",
+      "collar": {
+        "D": 0,
+        "E": 0
+      },
+      "nape": {
+        "D": 0,
+        "E": 0
+      },
+      "sleeve": {
+        "D": 0,
+        "E": 0
+      }
+    },
+    {
+      "sample": "CrouchC-60",
+      "collar": {
+        "D": 0,
+        "E": 0
+      },
+      "nape": {
+        "D": 0,
+        "E": 0
+      },
+      "sleeve": {
+        "D": 0,
+        "E": 0
+      }
+    },
+    {
+      "sample": "CrouchWalkC-0",
+      "collar": {
+        "D": 0,
+        "E": 0
+      },
+      "nape": {
+        "D": 0,
+        "E": 0
+      },
+      "sleeve": {
+        "D": 0,
+        "E": 0
+      }
+    },
+    {
+      "sample": "CrouchWalkC-10",
+      "collar": {
+        "D": 0,
+        "E": 0
+      },
+      "nape": {
+        "D": 0,
+        "E": 0
+      },
+      "sleeve": {
+        "D": 0,
+        "E": 0
+      }
+    },
+    {
+      "sample": "CrouchWalkC-15",
+      "collar": {
+        "D": 0,
+        "E": 0
+      },
+      "nape": {
+        "D": 0,
+        "E": 0
+      },
+      "sleeve": {
+        "D": 0,
+        "E": 0
+      }
+    },
+    {
+      "sample": "CrouchWalkC-20",
+      "collar": {
+        "D": 0,
+        "E": 0
+      },
+      "nape": {
+        "D": 0,
+        "E": 0
+      },
+      "sleeve": {
+        "D": 0,
+        "E": 0
+      }
+    },
+    {
+      "sample": "BoardC-0",
+      "collar": {
+        "D": 0,
+        "E": 0
+      },
+      "nape": {
+        "D": 0,
+        "E": 0
+      },
+      "sleeve": {
+        "D": 0,
+        "E": 0
+      }
+    },
+    {
+      "sample": "BoardC-20",
+      "collar": {
+        "D": 0,
+        "E": 0
+      },
+      "nape": {
+        "D": 0,
+        "E": 0
+      },
+      "sleeve": {
+        "D": 0,
+        "E": 0
+      }
+    },
+    {
+      "sample": "BoardC-30",
+      "collar": {
+        "D": 0,
+        "E": 0
+      },
+      "nape": {
+        "D": 0,
+        "E": 0
+      },
+      "sleeve": {
+        "D": 0,
+        "E": 0
+      }
+    },
+    {
+      "sample": "BoardC-40",
+      "collar": {
+        "D": 0,
+        "E": 0
+      },
+      "nape": {
+        "D": 0,
+        "E": 0
+      },
+      "sleeve": {
+        "D": 0,
+        "E": 0
+      }
+    },
+    {
+      "sample": "BoardRC-0",
+      "collar": {
+        "D": 0,
+        "E": 0
+      },
+      "nape": {
+        "D": 0,
+        "E": 0
+      },
+      "sleeve": {
+        "D": 0,
+        "E": 0
+      }
+    },
+    {
+      "sample": "BoardRC-20",
+      "collar": {
+        "D": 0,
+        "E": 0
+      },
+      "nape": {
+        "D": 0,
+        "E": 0
+      },
+      "sleeve": {
+        "D": 0,
+        "E": 0
+      }
+    },
+    {
+      "sample": "BoardRC-30",
+      "collar": {
+        "D": 0,
+        "E": 0
+      },
+      "nape": {
+        "D": 0,
+        "E": 0
+      },
+      "sleeve": {
+        "D": 0,
+        "E": 0
+      }
+    },
+    {
+      "sample": "BoardRC-40",
+      "collar": {
+        "D": 0,
+        "E": 0
+      },
+      "nape": {
+        "D": 0,
+        "E": 0
+      },
+      "sleeve": {
+        "D": 0,
+        "E": 0
+      }
+    },
+    {
+      "sample": "BuyC-0",
+      "collar": {
+        "D": 0,
+        "E": 0
+      },
+      "nape": {
+        "D": 0,
+        "E": 0
+      },
+      "sleeve": {
+        "D": 0,
+        "E": 0
+      }
+    },
+    {
+      "sample": "BuyC-9",
+      "collar": {
+        "D": 0,
+        "E": 0
+      },
+      "nape": {
+        "D": 0,
+        "E": 0
+      },
+      "sleeve": {
+        "D": 0,
+        "E": 0
+      }
+    },
+    {
+      "sample": "BuyC-13",
+      "collar": {
+        "D": 0,
+        "E": 0
+      },
+      "nape": {
+        "D": 0,
+        "E": 0
+      },
+      "sleeve": {
+        "D": 0,
+        "E": 0
+      }
+    },
+    {
+      "sample": "BuyC-18",
+      "collar": {
+        "D": 0,
+        "E": 0
+      },
+      "nape": {
+        "D": 0,
+        "E": 0
+      },
+      "sleeve": {
+        "D": 0,
+        "E": 0
+      }
+    },
+    {
+      "sample": "ReturnC-0",
+      "collar": {
+        "D": 0,
+        "E": 0
+      },
+      "nape": {
+        "D": 0,
+        "E": 0
+      },
+      "sleeve": {
+        "D": 0,
+        "E": 0
+      }
+    },
+    {
+      "sample": "ReturnC-9",
+      "collar": {
+        "D": 0,
+        "E": 0
+      },
+      "nape": {
+        "D": 0,
+        "E": 0
+      },
+      "sleeve": {
+        "D": 0,
+        "E": 0
+      }
+    },
+    {
+      "sample": "ReturnC-13",
+      "collar": {
+        "D": 0,
+        "E": 0
+      },
+      "nape": {
+        "D": 0,
+        "E": 0
+      },
+      "sleeve": {
+        "D": 0,
+        "E": 0
+      }
+    },
+    {
+      "sample": "ReturnC-18",
+      "collar": {
+        "D": 0,
+        "E": 0
+      },
+      "nape": {
+        "D": 0,
+        "E": 0
+      },
+      "sleeve": {
+        "D": 0,
+        "E": 0
+      }
+    },
+    {
+      "sample": "TakeC-0",
+      "collar": {
+        "D": 0,
+        "E": 0
+      },
+      "nape": {
+        "D": 0,
+        "E": 0
+      },
+      "sleeve": {
+        "D": 0,
+        "E": 0
+      }
+    },
+    {
+      "sample": "TakeC-20",
+      "collar": {
+        "D": 0,
+        "E": 0
+      },
+      "nape": {
+        "D": 0,
+        "E": 0
+      },
+      "sleeve": {
+        "D": 0,
+        "E": 0
+      }
+    },
+    {
+      "sample": "TakeC-30",
+      "collar": {
+        "D": 0,
+        "E": 0
+      },
+      "nape": {
+        "D": 0,
+        "E": 0
+      },
+      "sleeve": {
+        "D": 0,
+        "E": 0
+      }
+    },
+    {
+      "sample": "TakeC-40",
+      "collar": {
+        "D": 0,
+        "E": 0
+      },
+      "nape": {
+        "D": 0,
+        "E": 0
+      },
+      "sleeve": {
+        "D": 0,
+        "E": 0
+      }
+    }
+  ]
+}
