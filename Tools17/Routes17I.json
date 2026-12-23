@@ -1,0 +1,404 @@
+{
+  "Wash134": {
+    "run": "run17_i1Wash134",
+    "captures": 46,
+    "baseline": "ih",
+    "baselineCaptures": 46,
+    "missingMarkers": [],
+    "npcBindings": 12,
+    "attachments": 24,
+    "markers": [
+      "Hero17.Anim.A17_BrushC",
+      "Hero17.Anim.A17_WashC",
+      "Hero17.Anim.BS_Sample17",
+      "Test.Wash134",
+      "Wash134.Basin",
+      "Wash134.BathClosed",
+      "Wash134.BathOpened",
+      "Wash134.DoorsClear",
+      "Wash134.End",
+      "Wash134.Face",
+      "Wash134.FlatClosed",
+      "Wash134.FlatOpened",
+      "Wash134.PlumeA",
+      "Wash134.PlumeB",
+      "Wash134.Recovered",
+      "Wash134.Start",
+      "Wash134.Teeth",
+      "Wash134.Water",
+      "Wash134.WcClosed",
+      "Wash134.WcOpened"
+    ]
+  },
+  "Move134": {
+    "run": "run17_i1Move134",
+    "captures": 42,
+    "baseline": "ih",
+    "baselineCaptures": 42,
+    "missingMarkers": [],
+    "npcBindings": 12,
+    "attachments": 24,
+    "markers": [
+      "Hero17.Anim.A17_CrouchC",
+      "Hero17.Anim.A17_CrouchWalkC",
+      "Hero17.Anim.BS_Sample17",
+      "Move134.Ceiling",
+      "Move134.Down",
+      "Move134.Stand",
+      "Test.Move134"
+    ]
+  },
+  "Trees16": {
+    "run": "run17_i1Trees16",
+    "captures": 11,
+    "baseline": "h1",
+    "baselineCaptures": 11,
+    "missingMarkers": [],
+    "npcBindings": 12,
+    "attachments": 24,
+    "markers": [
+      "Hero17.Anim.BS_Sample17",
+      "Test16.Trees16"
+    ]
+  },
+  "Works14": {
+    "run": "run17_i1Works14",
+    "captures": 9,
+    "baseline": "h1",
+    "baselineCaptures": 9,
+    "missingMarkers": [],
+    "npcBindings": 12,
+    "attachments": 24,
+    "markers": [
+      "Hero17.Anim.BS_Sample17",
+      "Test.Works14"
+    ]
+  },
+  "ForgeF": {
+    "run": "run17_i1ForgeF",
+    "captures": 226,
+    "baseline": "h1",
+    "baselineCaptures": 226,
+    "missingMarkers": [],
+    "npcBindings": 12,
+    "attachments": 24,
+    "markers": [
+      "Hero17.Anim.BS_Sample17"
+    ]
+  },
+  "Cockpit": {
+    "run": "run17_i1Cockpit",
+    "captures": 59,
+    "baseline": "ih",
+    "baselineCaptures": 59,
+    "missingMarkers": [],
+    "npcBindings": 12,
+    "attachments": 24,
+    "markers": [
+      "Hero17.Anim.A17_BoardC",
+      "Hero17.Anim.A17_DriverC",
+      "Hero17.Anim.A17_RadioC",
+      "Hero17.Anim.BS_Sample17",
+      "Test.Rim"
+    ]
+  },
+  "Pump14": {
+    "run": "run17_i1Pump14",
+    "captures": 68,
+    "baseline": "ih",
+    "baselineCaptures": 68,
+    "missingMarkers": [],
+    "npcBindings": 12,
+    "attachments": 24,
+    "markers": [
+      "Hero17.Anim.A17_BoardC",
+      "Hero17.Anim.A17_DriverC",
+      "Hero17.Anim.A17_RefuelC",
+      "Hero17.Anim.BS_Sample17"
+    ]
+  },
+  "Stair16": {
+    "run": "run17_i1Stair16",
+    "captures": 156,
+    "baseline": "ih",
+    "baselineCaptures": 156,
+    "missingMarkers": [],
+    "npcBindings": 12,
+    "attachments": 24,
+    "markers": [
+      "Hero17.Anim.A17_StairsUp",
+      "Hero17.Anim.BS_Sample17",
+      "Test16.Stair16"
+    ]
+  },
+  "Climb135": {
+    "run": "run17_i1Climb135",
+    "captures": 48,
+    "baseline": "h1",
+    "baselineCaptures": 48,
+    "missingMarkers": [],
+    "npcBindings": 12,
+    "attachments": 24,
+    "markers": [
+      "Hero17.Anim.A17_ClimbC",
+      "Hero17.Anim.BS_Sample17",
+      "Test.Climb135"
+    ]
+  },
+  "ClubF": {
+    "run": "run17_i1ClubF",
+    "captures": 226,
+    "baseline": "h1",
+    "baselineCaptures": 226,
+    "missingMarkers": [],
+    "npcBindings": 12,
+    "attachments": 24,
+    "markers": [
+      "Hero17.Anim.BS_Sample17"
+    ]
+  },
+  "Route": {
+    "run": "run17_i1Route",
+    "captures": 5,
+    "baseline": "ih",
+    "baselineCaptures": 5,
+    "missingMarkers": [],
+    "npcBindings": 12,
+    "attachments": 24,
+    "markers": [
+      "Hero17.Anim.A17_BoardC",
+      "Hero17.Anim.A17_DriverC",
+      "Hero17.Anim.BS_Sample17",
+      "Temp.Arrive",
+      "Temp.First",
+      "Temp.From",
+      "Temp.Parked",
+      "Temp.Second",
+      "Test.Route"
+    ]
+  },
+  "Street": {
+    "run": "run17_i1Street",
+    "captures": 12,
+    "baseline": "h1",
+    "baselineCaptures": 12,
+    "missingMarkers": [],
+    "npcBindings": 12,
+    "attachments": 24,
+    "markers": [
+      "Hero17.Anim.A17_ClimbC",
+      "Hero17.Anim.A17_FallC",
+      "Hero17.Anim.A17_JumpC",
+      "Hero17.Anim.A17_LandC",
+      "Hero17.Anim.A17_VaultC",
+      "Hero17.Anim.BS_Sample17",
+      "Test.Bath",
+      "Test.Canopy",
+      "Test.CarFoot",
+      "Test.RailFoot",
+      "Test.Stair",
+      "Test.Street",
+      "Test.Wall"
+    ]
+  },
+  "City15": {
+    "run": "run17_i1City15",
+    "captures": 5,
+    "baseline": "h1",
+    "baselineCaptures": 5,
+    "missingMarkers": [],
+    "npcBindings": 12,
+    "attachments": 24,
+    "markers": [
+      "Hero17.Anim.BS_Sample17"
+    ]
+  },
+  "Gym132": {
+    "run": "run17_i1Gym132",
+    "captures": 8,
+    "baseline": "h1",
+    "baselineCaptures": 8,
+    "missingMarkers": [],
+    "npcBindings": 12,
+    "attachments": 24,
+    "markers": [
+      "Hero17.Anim.BS_Sample17",
+      "Temp.ChangeFirst",
+      "Temp.ExitStreet",
+      "Temp.Open",
+      "Temp.SecureDoor",
+      "Temp.StayInKit",
+      "Test.Gym132"
+    ]
+  },
+  "Stride133": {
+    "run": "run17_i1Stride133",
+    "captures": 55,
+    "baseline": "ih",
+    "baselineCaptures": 55,
+    "missingMarkers": [],
+    "npcBindings": 12,
+    "attachments": 24,
+    "markers": [
+      "Hero17.Anim.A17_BenchC",
+      "Hero17.Anim.A17_SofaC",
+      "Hero17.Anim.A17_StairsDown",
+      "Hero17.Anim.A17_StairsUp",
+      "Hero17.Anim.BS_Sample17",
+      "Test.Stride133"
+    ]
+  },
+  "Shop": {
+    "run": "run17_i1Shop",
+    "captures": 3,
+    "baseline": "ih",
+    "baselineCaptures": 3,
+    "missingMarkers": [],
+    "npcBindings": 12,
+    "attachments": 24,
+    "markers": [
+      "Hero17.Anim.BS_Sample17"
+    ]
+  },
+  "Parkour132": {
+    "run": "run17_i1Parkour132",
+    "captures": 48,
+    "baseline": "ih",
+    "baselineCaptures": 48,
+    "missingMarkers": [],
+    "npcBindings": 12,
+    "attachments": 24,
+    "markers": [
+      "Hero17.Anim.A17_BenchC",
+      "Hero17.Anim.A17_ClimbC",
+      "Hero17.Anim.BS_Sample17",
+      "Test.Parkour132"
+    ]
+  },
+  "Board": {
+    "run": "run17_i1Board",
+    "captures": 16,
+    "baseline": "ih",
+    "baselineCaptures": 16,
+    "missingMarkers": [],
+    "npcBindings": 12,
+    "attachments": 24,
+    "markers": [
+      "Hero17.Anim.A17_BoardC",
+      "Hero17.Anim.A17_BoardRC",
+      "Hero17.Anim.A17_DriverC",
+      "Hero17.Anim.BS_Sample17",
+      "Test.Board"
+    ]
+  },
+  "Demo": {
+    "run": "run17_i1Demo",
+    "captures": 11,
+    "baseline": "ih",
+    "baselineCaptures": 11,
+    "missingMarkers": [],
+    "npcBindings": 12,
+    "attachments": 24,
+    "markers": [
+      "Hero17.Anim.A17_BenchC",
+      "Hero17.Anim.A17_BoardC",
+      "Hero17.Anim.A17_DriverC",
+      "Hero17.Anim.A17_StairsUp",
+      "Hero17.Anim.BS_Sample17",
+      "Test.Complete",
+      "Test.Corner",
+      "Test.End",
+      "Test.Gas",
+      "Test.Hall",
+      "Test.Landing",
+      "Test.Living",
+      "Test.Rose",
+      "Test.Start",
+      "Test.Stop"
+    ]
+  },
+  "Plant134": {
+    "run": "run17_i1Plant134",
+    "captures": 16,
+    "baseline": null,
+    "baselineCaptures": null,
+    "missingMarkers": [],
+    "npcBindings": 12,
+    "attachments": 24,
+    "markers": [
+      "Hero17.Anim.BS_Sample17",
+      "Test.Plant134"
+    ]
+  },
+  "Train": {
+    "run": "run17_i1Train",
+    "captures": 12,
+    "baseline": null,
+    "baselineCaptures": null,
+    "missingMarkers": [],
+    "npcBindings": 12,
+    "attachments": 24,
+    "markers": [
+      "Hero17.Anim.A17_StairsUp",
+      "Hero17.Anim.BS_Sample17",
+      "Temp.Aisle",
+      "Temp.Apron",
+      "Temp.Changing",
+      "Temp.Entrance",
+      "Temp.Lockers",
+      "Temp.Open",
+      "Temp.Passage",
+      "Temp.Punch",
+      "Temp.Push.HeavyBag",
+      "Temp.Ring",
+      "Temp.Sauna",
+      "Temp.Showers",
+      "Test.Train"
+    ]
+  },
+  "Fleet15": {
+    "run": "run17_i1Fleet15",
+    "captures": 8,
+    "baseline": "ih",
+    "baselineCaptures": 8,
+    "missingMarkers": [],
+    "npcBindings": 12,
+    "attachments": 24,
+    "markers": [
+      "Hero17.Anim.A17_BoardC",
+      "Hero17.Anim.A17_DriverC",
+      "Hero17.Anim.BS_Sample17",
+      "Test.Fleet15"
+    ]
+  },
+  "Grass16": {
+    "run": "run17_i1Grass16",
+    "captures": 140,
+    "baseline": "ih",
+    "baselineCaptures": 140,
+    "missingMarkers": [],
+    "npcBindings": 12,
+    "attachments": 24,
+    "markers": [
+      "Hero17.Anim.BS_Sample17",
+      "Test16.Grass16"
+    ]
+  },
+  "Balcony134": {
+    "run": "run17_i1Balcony134",
+    "captures": 9,
+    "baseline": "h1",
+    "baselineCaptures": 9,
+    "missingMarkers": [],
+    "npcBindings": 12,
+    "attachments": 24,
+    "markers": [
+      "Hero17.Anim.A17_ClimbC",
+      "Hero17.Anim.A17_FallC",
+      "Hero17.Anim.A17_JumpC",
+      "Hero17.Anim.A17_LandC",
+      "Hero17.Anim.BS_Sample17",
+      "Test.Balcony134"
+    ]
+  }
+}

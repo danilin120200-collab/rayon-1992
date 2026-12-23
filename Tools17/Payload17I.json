@@ -1,0 +1,156 @@
+{
+  "pak": "5c5fd5b676cd215a6ec80c292f6147fd36993d82254ba04c3e3eb8b50929f224",
+  "length": 742786047,
+  "changed": [
+    {
+      "asset": "Content/Cast/Wardrobe17/SK_Training17I.uasset",
+      "sha256": "b6d3c392040cea5c0dfc3411f73bb65fa3b2f1e75a36fa5e8cc9a279b0043ab2",
+      "cookedHeader": 13947
+    },
+    {
+      "asset": "Content/Courtyard/SM_Canopy17IAspenTimber_96ed10e61.uasset",
+      "sha256": "9f7b92392b7eb2619695648a01b6e9c845d5c640ceb400bc8b3fdadb48f885fe",
+      "cookedHeader": 2766
+    },
+    {
+      "asset": "Content/Courtyard/SM_Canopy17IBetulaTimber_18cad41ab.uasset",
+      "sha256": "96699b080fb1fa4424dccef1389b4eff21735c5c568cae57474293dcdeac3f7a",
+      "cookedHeader": 2775
+    },
+    {
+      "asset": "Content/Courtyard/SM_Canopy17ILindenForkTimber_9ac23d019.uasset",
+      "sha256": "10a3cfffdb0ca79b3fcba64cef0fd971832c75783ec121d04f0354abc3539f19",
+      "cookedHeader": 2781
+    },
+    {
+      "asset": "Content/Courtyard/SM_Canopy17ILindenTimber_22308bfe3.uasset",
+      "sha256": "6849d06d77b870076b5db465e43e5051326e90dae6f14eb7a7e572f17b4bb491",
+      "cookedHeader": 2769
+    },
+    {
+      "asset": "Content/Courtyard/SM_Canopy17INorwayGreenTimber_4e372dd40.uasset",
+      "sha256": "1ff4b50a1231075131de95de3e79eb465aa9fe55306bffa3d85430b9c3928b03",
+      "cookedHeader": 2784
+    },
+    {
+      "asset": "Content/Courtyard/SM_Canopy17INorwayTimber_ffa537a2d.uasset",
+      "sha256": "985221b4f46dbef5f273c6ddb3c3ede080f83e3e86af2fadefa2051808f62f7e",
+      "cookedHeader": 2769
+    },
+    {
+      "asset": "Content/Courtyard/SM_Canopy17IPyramidTimber_f7cbd8caa.uasset",
+      "sha256": "7db34ba4f7f498da98f54bcf31a169217076796bd3a4849cc50484bfbe00bae5",
+      "cookedHeader": 2772
+    },
+    {
+      "asset": "Content/Courtyard/SM_Canopy17IRimeTimber_3402f5ec4.uasset",
+      "sha256": "e6ba220f6d5c78ade61aef85ef8387f690563b7f1a779450114300244f27f33f",
+      "cookedHeader": 2769
+    },
+    {
+      "asset": "Content/Courtyard/SM_LandingGuard17I.uasset",
+      "sha256": "2cf1fba27716b64e0ead311c7cc4195e7bb59c55a9acc029aba54a723bdc7bf7",
+      "cookedHeader": 2814
+    },
+    {
+      "asset": "Content/Courtyard/SM_Lathe17I.uasset",
+      "sha256": "b6fa79390a3b53e14f29fa08dff2a916e23ddc77d50ad64eb148676ea49bb241",
+      "cookedHeader": 3564
+    },
+    {
+      "asset": "Content/Courtyard/SM_SinkShelf17I.uasset",
+      "sha256": "d07b58c62e845347b963d2fce26c105fb7e9d43d5a98f62c21c0d354b897efa1",
+      "cookedHeader": 3834
+    },
+    {
+      "asset": "Content/Courtyard/SM_SteamReturn17I.uasset",
+      "sha256": "45c8577dfe10f0b19cfabfc37248d2630048dbb27feeac1d1ca5db501e3bccb0",
+      "cookedHeader": 3099
+    },
+    {
+      "asset": "Content/Courtyard/SM_Sward17I1_950310f84.uasset",
+      "sha256": "981036aa17d4109b02245c15dd96944fc4dcf4beeaef84ca8cac6c96ea5c0a65",
+      "cookedHeader": 3231
+    },
+    {
+      "asset": "Content/Courtyard/SM_Sward17I2_b223974cd.uasset",
+      "sha256": "f9dcda06b07163d2a7ad1f42e140a54cb3fe3b88ac9b40aed142fa30cf808921",
+      "cookedHeader": 3231
+    },
+    {
+      "asset": "Content/Courtyard/SM_Sward17I3_a366f702a.uasset",
+      "sha256": "9fac1df555ccab64e81a38bbf8a5e81d2b376ffc6decb1aa2c465ad0688b8f72",
+      "cookedHeader": 3231
+    },
+    {
+      "asset": "Content/Courtyard/SM_Sward17I4_c2a56a2e2.uasset",
+      "sha256": "7256401e4c17e6d3df5c768999c072bd721a2ec7ddbcefd236a46c63509a2457",
+      "cookedHeader": 3231
+    },
+    {
+      "asset": "Content/Courtyard/SM_Sward17I5_7249ca808.uasset",
+      "sha256": "76639e4aa29e632869b9eea944a0e720b4946ebe4030237f135816be00c8530f",
+      "cookedHeader": 3231
+    },
+    {
+      "asset": "Content/Courtyard/SM_Sward17I6_c5fd30544.uasset",
+      "sha256": "078c9b60b36bf251bd2a81e0f734cb20a643969f8780ee10f0b484595adc7559",
+      "cookedHeader": 3231
+    },
+    {
+      "asset": "Content/Courtyard/SM_Sward17I7_366e226e1.uasset",
+      "sha256": "c42113ff02c22190f0cf9d8ec5d8b870d1a09452a9a3f4d93843852556f2f2f5",
+      "cookedHeader": 3231
+    },
+    {
+      "asset": "Content/Courtyard/SM_Sward17I8_83bcb753f.uasset",
+      "sha256": "479a23f6138f485bd65f1063ba24ff7a6b3551c3b1db39da9d2230bee89d3b79",
+      "cookedHeader": 3231
+    },
+    {
+      "asset": "Content/Courtyard/SM_Sward17I9_d9b857e53.uasset",
+      "sha256": "c39132b44b4710ea5816789b876317bb394c10d852d41e18e882fab97dee77bf",
+      "cookedHeader": 3231
+    },
+    {
+      "asset": "Content/Courtyard/SM_Workshops17I.uasset",
+      "sha256": "d593c1f66b46e5cfbe4efe77c0732bf31e3cc435666c629f1580830bf1bbaa01",
+      "cookedHeader": 4107
+    },
+    {
+      "asset": "Content/Logic/BP_YardDriver17.uasset",
+      "sha256": "25d6650278451a7e9fc4d4582272d04e0219cad30944f06909398953c0fdd225",
+      "cookedHeader": 27350
+    },
+    {
+      "asset": "Content/Motion17/A17_BoardC.uasset",
+      "sha256": "32300a13872c443278fb145a793051c51a385623ca6d0b6084ac8765c74520a0",
+      "cookedHeader": 1868
+    },
+    {
+      "asset": "Content/Motion17/A17_BoardRC.uasset",
+      "sha256": "993d3fc580bd86c76a72adc79de4436f7772011d5f50884ba2f1e2a72d5f5d55",
+      "cookedHeader": 1871
+    },
+    {
+      "asset": "Content/Motion17/A17_DriverC.uasset",
+      "sha256": "8363af3e6113e317f696fe74343e391b76b5bfaead77a98c0d0994791bdcf38e",
+      "cookedHeader": 1871
+    },
+    {
+      "asset": "Content/Motion17/A17_RadioC.uasset",
+      "sha256": "3cc73b9d3a38ec98d1407b2349885ca413b900b65427e53714d637d2e0abb3be",
+      "cookedHeader": 1868
+    },
+    {
+      "asset": "Content/Motion17/A17_RefuelC.uasset",
+      "sha256": "c2b574950c7e8961bf8648e891ae2e73a7022c3f90b8b068b25b64afdb592109",
+      "cookedHeader": 1871
+    },
+    {
+      "asset": "Content/Street/Block.umap",
+      "sha256": "c63d580a34b7ce6e2375fc31ac678a36ea1dc7c55598ff87bfa676add9e1a1be",
+      "cookedHeader": 708509
+    }
+  ]
+}
