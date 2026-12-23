@@ -1,0 +1,142 @@
+[
+  {
+    "title": "Шкафчик",
+    "description": "Первое открытие. Правая рука Дениса идёт к ручке. Раньше в этом ракурсе видимая модель не повторяла движение.",
+    "pair": [
+      {
+        "id": "mn0Locker133/ScreenShot00001.png",
+        "hash": "3ee144e80d08bc87b19358b41d511d9d87e11271a6cc3f0d917a76f726d783c7"
+      },
+      {
+        "id": "n1Locker133/ScreenShot00001.png",
+        "hash": "de5ac016457935e6b13ffa4db3a8c9f0c56be2aa62fd131bdaaa7549a8f15f37"
+      }
+    ]
+  },
+  {
+    "title": "Форма",
+    "description": "После затемнения видны футболка и открытые предплечья. Полное переодевание по предметам не показано.",
+    "pair": [
+      {
+        "id": "mn0Locker133/ScreenShot00005.png",
+        "hash": "af28237288b51dddfa5a4d72967d6aacb69bc9f09103289e4ac49cc7956ccae9"
+      },
+      {
+        "id": "n1Locker133/ScreenShot00005.png",
+        "hash": "2549fa918e0c931877f9f41c067ab87ca8cd2d32e3ace4b7d73323583fb13f0b"
+      }
+    ]
+  },
+  {
+    "title": "Возврат к куртке",
+    "description": "После тренировки герой убирает перчатки и снова надевает костюм с двумя полосами.",
+    "pair": [
+      {
+        "id": "mn0Locker133/ScreenShot00012.png",
+        "hash": "9943ba20ff9d5521d9c119f5de4f4405bd96bed5773980ff127a049ea19c717d"
+      },
+      {
+        "id": "n1Locker133/ScreenShot00012.png",
+        "hash": "59a5f417ab41d46eae1d4ee2a3a95ef1f8b81cf4e9677664fb62212aab5be7e5"
+      }
+    ]
+  },
+  {
+    "title": "Груша",
+    "description": "Положение двух рук, плеча, опорной ноги и снаряда во время удара.",
+    "pair": [
+      {
+        "id": "mn0Duel/ScreenShot00003.png",
+        "hash": "683220e2765bcffffa2d8122605be5c2a3b71858117c626f1cd9238344fd1cb2"
+      },
+      {
+        "id": "n1Duel/ScreenShot00003.png",
+        "hash": "966afe8f12d5e40c9c1161f7ec3e06588160905d98245e6a146ed0664d712bb4"
+      }
+    ]
+  },
+  {
+    "title": "Через канаты",
+    "description": "Денис наклоняет корпус и переносит ведущую ногу. Сравнение снято у южной стороны ринга.",
+    "pair": [
+      {
+        "id": "mn0Ropes/ScreenShot00001.png",
+        "hash": "d144097562d53148a599a59aecc51b86c4525f7d4c19e6e50260f23ef02ba42e"
+      },
+      {
+        "id": "n1Ropes/ScreenShot00001.png",
+        "hash": "f6eb5bb01d66b4a5cdfa33913c3d7552dfc606c672be05b517f490d2ae458622"
+      }
+    ]
+  },
+  {
+    "title": "Вторая нога",
+    "description": "Вторая фаза шага между канатами. Камера охватывает стопу, перчатки и верхний канат.",
+    "pair": [
+      {
+        "id": "mn0Ropes/ScreenShot00003.png",
+        "hash": "2216818724a850ac55fc5548e4d8fa3e68edb6b6a5878615fda9dc48d05bbf82"
+      },
+      {
+        "id": "n1Ropes/ScreenShot00003.png",
+        "hash": "f0d9abe0a13580619847592dcdc6d328c48b665b36d82cd22ae0c145b34dce13"
+      }
+    ]
+  },
+  {
+    "title": "Стойка",
+    "description": "Стойка на настиле. Сравните контур обуви с линией пола и положение кистей в красных перчатках.",
+    "pair": [
+      {
+        "id": "mn0Duel/ScreenShot00005.png",
+        "hash": "c807d064130e8e53818e192f9a723a8a32f021680369453cde513b85e105f968"
+      },
+      {
+        "id": "n1Duel/ScreenShot00005.png",
+        "hash": "7831bc73e6f2a3bfe426458f67f91c84c8f8bc6ca35aac9ff73a6d548f5d71f3"
+      }
+    ]
+  },
+  {
+    "title": "Спарринг",
+    "description": "Удар партнёра в защиту. Положение перчаток, локтей и стоп при переносе веса.",
+    "pair": [
+      {
+        "id": "mn0Duel/ScreenShot00007.png",
+        "hash": "5b0e639382f211bc56f2b4c3d54da2e70c135e11fc7186c182ed78d21a845cc1"
+      },
+      {
+        "id": "n1Duel/ScreenShot00007.png",
+        "hash": "beec230b3ba432ac39a17da8d3b269a29b74c8411f134256ebf7ea558ed55de6"
+      }
+    ]
+  },
+  {
+    "title": "Приборы",
+    "description": "Обычный взгляд водителя. Сравните просвет между кожухом рулевой колонки и циферблатами.",
+    "pair": [
+      {
+        "id": "mn0Cockpit/ScreenShot00023.png",
+        "hash": "a225a8da86a16b61cc8a6af0985390a9fb762b1ecfab86bec5083fedccf87a6b"
+      },
+      {
+        "id": "n1Cockpit/ScreenShot00023.png",
+        "hash": "af8e7e867e73f0fac1a197ba5d303bf2c465742835db0885990cf2b353c1df01"
+      }
+    ]
+  },
+  {
+    "title": "Магнитола",
+    "description": "В этой фазе теста рука тянется к магнитоле. Тайминг переключения и угол руля могут отличаться.",
+    "pair": [
+      {
+        "id": "mn0Cockpit/ScreenShot00029.png",
+        "hash": "982cc98863f856644c29e3ad91b30af6d72438c52f8b7a42798d0ed5213e8f6c"
+      },
+      {
+        "id": "n1Cockpit/ScreenShot00029.png",
+        "hash": "d50e8521ecae66686f63656b0b0ca5ddaabca79dc9de9419f953e03538d4e8d3"
+      }
+    ]
+  }
+]

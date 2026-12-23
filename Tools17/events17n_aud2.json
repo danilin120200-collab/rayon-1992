@@ -1,0 +1,25 @@
+[
+ {
+  "case": "Cockpit",
+  "tag": "aud2",
+  "audio": true,
+  "sha256": "60029bb81f96d1eeb26f303763d0b4be6ae5dd473d55e1ed89a9dd9659bacc07",
+  "frames": 6,
+  "clips": [
+   "A17_BoardC",
+   "A17_DriverC",
+   "BS_Sample17"
+  ],
+  "sequence": [
+   "17N.Glove17N_L.Bound",
+   "17N.Glove17N_R.Bound",
+   "17N.Horn.On",
+   "17N.Horn.Release",
+   "17N.Horn.On",
+   "17N.Horn.Release",
+   "Test.Rim"
+  ],
+  "tracked": {},
+  "issues": []
+ }
+]
