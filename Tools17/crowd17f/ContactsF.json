@@ -17,7 +17,7 @@
     ],
     "foot_l": [
       0.0,
-      242
+      192
     ],
     "n": 291,
     "contactMaxCm": {
@@ -39,7 +39,7 @@
     ],
     "foot_r": [
       0.0,
-      285
+      133
     ],
     "foot_l": [
       0.0,
@@ -57,7 +57,7 @@
     "frame": 339,
     "hand_r": [
       0.19,
-      160
+      94
     ],
     "hand_l": [
       0.56,
@@ -65,11 +65,11 @@
     ],
     "foot_r": [
       0.0,
-      392
+      368
     ],
     "foot_l": [
       0.0,
-      298
+      522
     ],
     "n": 528,
     "contactMaxCm": {
@@ -91,11 +91,11 @@
     ],
     "foot_r": [
       0.0,
-      164
+      209
     ],
     "foot_l": [
       0.0,
-      84
+      52
     ],
     "n": 251,
     "contactMaxCm": {
@@ -104,16 +104,16 @@
     }
   },
   "BorisF": {
-    "deltaDeg": 26.158,
+    "deltaDeg": 25.948,
     "track": "hand_r",
     "frame": 36,
     "hand_r": [
-      9.33,
+      9.1,
       35
     ],
     "hand_l": [
-      8.75,
-      119
+      8.52,
+      118
     ],
     "foot_r": [
       0.83,
@@ -121,7 +121,7 @@
     ],
     "foot_l": [
       0.0,
-      75
+      41
     ],
     "n": 180,
     "contactMaxCm": {
@@ -130,15 +130,15 @@
     }
   },
   "OlegF": {
-    "deltaDeg": 23.991,
-    "track": "hand_l",
-    "frame": 65,
+    "deltaDeg": 23.851,
+    "track": "hand_r",
+    "frame": 74,
     "hand_r": [
-      9.16,
+      8.92,
       75
     ],
     "hand_l": [
-      7.98,
+      7.75,
       64
     ],
     "foot_r": [
@@ -147,7 +147,7 @@
     ],
     "foot_l": [
       0.0,
-      104
+      112
     ],
     "n": 180,
     "contactMaxCm": {
@@ -156,15 +156,15 @@
     }
   },
   "SashaF": {
-    "deltaDeg": 30.954,
+    "deltaDeg": 30.536,
     "track": "hand_l",
     "frame": 21,
     "hand_r": [
-      8.3,
+      8.19,
       58
     ],
     "hand_l": [
-      7.6,
+      7.5,
       22
     ],
     "foot_r": [
@@ -182,15 +182,15 @@
     }
   },
   "MishaF": {
-    "deltaDeg": 4.385,
+    "deltaDeg": 4.456,
     "track": "hand_l",
-    "frame": 15,
+    "frame": 14,
     "hand_r": [
-      1.68,
+      1.59,
       60
     ],
     "hand_l": [
-      1.52,
+      1.45,
       1
     ],
     "foot_r": [
@@ -199,7 +199,7 @@
     ],
     "foot_l": [
       0.0,
-      4
+      56
     ],
     "n": 60,
     "contactMaxCm": {
@@ -208,15 +208,15 @@
     }
   },
   "GlebF": {
-    "deltaDeg": 25.175,
+    "deltaDeg": 24.928,
     "track": "hand_l",
     "frame": 19,
     "hand_r": [
-      10.82,
+      10.54,
       28
     ],
     "hand_l": [
-      10.57,
+      10.27,
       123
     ],
     "foot_r": [
@@ -234,15 +234,15 @@
     }
   },
   "IgorF": {
-    "deltaDeg": 26.43,
+    "deltaDeg": 26.222,
     "track": "hand_l",
     "frame": 72,
     "hand_r": [
-      9.29,
+      8.99,
       90
     ],
     "hand_l": [
-      8.38,
+      8.12,
       66
     ],
     "foot_r": [
@@ -251,7 +251,7 @@
     ],
     "foot_l": [
       0.0,
-      219
+      27
     ],
     "n": 225,
     "contactMaxCm": {
@@ -260,16 +260,16 @@
     }
   },
   "PetrF": {
-    "deltaDeg": 3.374,
+    "deltaDeg": 3.062,
     "track": "lowerarm_l",
-    "frame": 9,
+    "frame": 77,
     "hand_r": [
-      1.51,
-      31
+      1.33,
+      81
     ],
     "hand_l": [
-      1.51,
-      85
+      1.33,
+      27
     ],
     "foot_r": [
       0.0,

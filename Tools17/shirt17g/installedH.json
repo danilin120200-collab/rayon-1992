@@ -1,0 +1,107 @@
+{
+  "MH17F_Boris": {
+    "mesh": "/Game/Cast/Wardrobe17/SK_Courtyard17H.SK_Courtyard17H",
+    "materials": [
+      "MI_Boris_Top",
+      "MI_Boris_Leg",
+      "MI_Track_Ivory17",
+      "MI_Track_Rib17",
+      "MI_Track_Panel17",
+      "MI_Track_Shoe17",
+      "MI_Track_Rubber17",
+      "MI_Track_Midsole17"
+    ],
+    "bones": 342,
+    "leader": "BP_MH17 at runtime"
+  },
+  "MH17F_Oleg": {
+    "mesh": "/Game/Cast/Wardrobe17/SK_Courtyard17H.SK_Courtyard17H",
+    "materials": [
+      "MI_Oleg_Top",
+      "MI_Oleg_Leg",
+      "MI_Track_Ivory17",
+      "MI_Track_Rib17",
+      "MI_Track_Panel17",
+      "MI_Track_Shoe17",
+      "MI_Track_Rubber17",
+      "MI_Track_Midsole17"
+    ],
+    "bones": 342,
+    "leader": "BP_MH17 at runtime"
+  },
+  "MH17F_Sasha": {
+    "mesh": "/Game/Cast/Wardrobe17/SK_Courtyard17H.SK_Courtyard17H",
+    "materials": [
+      "MI_Sasha_Top",
+      "MI_Sasha_Leg",
+      "MI_Track_Ivory17",
+      "MI_Track_Rib17",
+      "MI_Track_Panel17",
+      "MI_Track_Shoe17",
+      "MI_Track_Rubber17",
+      "MI_Track_Midsole17"
+    ],
+    "bones": 342,
+    "leader": "BP_MH17 at runtime"
+  },
+  "MH17F_Misha": {
+    "mesh": "/Game/Cast/Wardrobe17/SK_Courtyard17H.SK_Courtyard17H",
+    "materials": [
+      "MI_Misha_Top",
+      "MI_Misha_Leg",
+      "MI_Track_Ivory17",
+      "MI_Track_Rib17",
+      "MI_Track_Panel17",
+      "MI_Track_Shoe17",
+      "MI_Track_Rubber17",
+      "MI_Track_Midsole17"
+    ],
+    "bones": 342,
+    "leader": "BP_MH17 at runtime"
+  },
+  "MH17F_Gleb": {
+    "mesh": "/Game/Cast/Wardrobe17/SK_Courtyard17H.SK_Courtyard17H",
+    "materials": [
+      "MI_Gleb_Top",
+      "MI_Gleb_Leg",
+      "MI_Track_Ivory17",
+      "MI_Track_Rib17",
+      "MI_Track_Panel17",
+      "MI_Track_Shoe17",
+      "MI_Track_Rubber17",
+      "MI_Track_Midsole17"
+    ],
+    "bones": 342,
+    "leader": "BP_MH17 at runtime"
+  },
+  "MH17F_Igor": {
+    "mesh": "/Game/Cast/Wardrobe17/SK_Courtyard17H.SK_Courtyard17H",
+    "materials": [
+      "MI_Igor_Top",
+      "MI_Igor_Leg",
+      "MI_Track_Ivory17",
+      "MI_Track_Rib17",
+      "MI_Track_Panel17",
+      "MI_Track_Shoe17",
+      "MI_Track_Rubber17",
+      "MI_Track_Midsole17"
+    ],
+    "bones": 342,
+    "leader": "BP_MH17 at runtime"
+  },
+  "MH17F_Petr": {
+    "mesh": "/Game/Cast/Wardrobe17/SK_Courtyard17H.SK_Courtyard17H",
+    "materials": [
+      "MI_Petr_Top",
+      "MI_Petr_Leg",
+      "MI_Track_Ivory17",
+      "MI_Track_Rib17",
+      "MI_Track_Panel17",
+      "MI_Track_Shoe17",
+      "MI_Track_Rubber17",
+      "MI_Track_Midsole17"
+    ],
+    "bones": 342,
+    "leader": "BP_MH17 at runtime"
+  }
+}

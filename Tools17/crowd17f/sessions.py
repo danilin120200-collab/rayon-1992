@@ -54,9 +54,9 @@ def gym(i,p):
   f=stand(h=92+.27*cos(p*T),tilt=1.6+1.2*sin(p*T),roll=-1.1*cos(T*p),nod=3+3*cos(T*p))
   for s,d in sides:
    amt=.5-.5*d*cos(T*p)
-   g=[d*23,9+23*sin(amt*2.35),82+60*amt]
-   q=handq(d,[0,cos(-1.22+2.52*amt),sin(-1.22+2.52*amt)],[0,-sin(-1.22+2.52*amt),cos(-1.22+2.52*amt)])
-   arm(f,s,d,g,q,[d*.24,-1,-.54],label=name+s)
+   g=[d*28,8+27*cos(-1.12+2.35*amt),116+27*sin(-1.12+2.35*amt)]
+   q=handq(d,[0,cos(-1.12+2.35*amt),sin(-1.12+2.35*amt)],[0,-sin(-1.12+2.35*amt),cos(-1.12+2.35*amt)])
+   arm(f,s,d,g,q,[d*.95,-.5,-1],label=name+s)
    digits(f,s,'brush')
   return f
  if i==3:
@@ -76,8 +76,8 @@ def gym(i,p):
   foot(f,s,[d*13.8,d*21.6,9+(1-d)*2.1*r],-9 if d==1 else 28,-14*r if d==-1 else 0,[d*.28,1,0])
   ext=l if d==1 else r
   low=1 if (d<0 and i in (0,5)) else 0
-  stop=(69 if i==2 else 75 if i==3 else 78.6)
-  guard=[d*(14-4*pressure)+2.4*pulse,31+3.1*d-4*pressure,142.8+3*pulse-1.6*d-1.8*pressure]
+  stop=(71 if i==2 else 75 if i==3 else 80.3)
+  guard=[d*(16-4*pressure)+2.4*pulse,34.8+3.1*d-1.6*pressure,142.8+3*pulse-1.6*d-1.8*pressure]
   hit=[d*(6 if i==2 else 10)/w,stop/h,((146 if d==1 else 140) if i==2 else 149-19*low)/h]
   g=lerp(guard,hit,ext)
   g[0]+=d*4*sin(pi*ext)

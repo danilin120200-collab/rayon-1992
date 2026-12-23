@@ -1,0 +1,242 @@
+{
+  "Borisl": {
+    "src": "Boris09GuardL_183",
+    "bone": "hand_l",
+    "slots": [
+      1,
+      2
+    ],
+    "layers": [
+      [
+        "FighterLeather09",
+        2078,
+        8580
+      ],
+      [
+        "FighterCotton09",
+        100,
+        432
+      ]
+    ]
+  },
+  "Borisr": {
+    "src": "Boris09GuardR_188",
+    "bone": "hand_r",
+    "slots": [
+      1,
+      2
+    ],
+    "layers": [
+      [
+        "FighterLeather09",
+        2078,
+        8580
+      ],
+      [
+        "FighterCotton09",
+        100,
+        432
+      ]
+    ]
+  },
+  "Olegl": {
+    "src": "Oleg09GuardL_195",
+    "bone": "hand_l",
+    "slots": [
+      1,
+      2
+    ],
+    "layers": [
+      [
+        "FighterLeather09",
+        2078,
+        8580
+      ],
+      [
+        "FighterCotton09",
+        100,
+        432
+      ]
+    ]
+  },
+  "Olegr": {
+    "src": "Oleg09GuardR_200",
+    "bone": "hand_r",
+    "slots": [
+      1,
+      2
+    ],
+    "layers": [
+      [
+        "FighterLeather09",
+        2078,
+        8580
+      ],
+      [
+        "FighterCotton09",
+        100,
+        432
+      ]
+    ]
+  },
+  "Sashal": {
+    "src": "Sasha09GuardL_207",
+    "bone": "hand_l",
+    "slots": [
+      1,
+      2
+    ],
+    "layers": [
+      [
+        "FighterLeather09",
+        2078,
+        8580
+      ],
+      [
+        "FighterCotton09",
+        100,
+        432
+      ]
+    ]
+  },
+  "Sashar": {
+    "src": "Sasha09GuardR_212",
+    "bone": "hand_r",
+    "slots": [
+      1,
+      2
+    ],
+    "layers": [
+      [
+        "FighterLeather09",
+        2078,
+        8580
+      ],
+      [
+        "FighterCotton09",
+        100,
+        432
+      ]
+    ]
+  },
+  "Mishal": {
+    "src": "Misha11GuardL",
+    "bone": "hand_l",
+    "slots": [
+      1,
+      2
+    ],
+    "layers": [
+      [
+        "FighterLeather09",
+        2078,
+        8580
+      ],
+      [
+        "FighterCotton09",
+        100,
+        432
+      ]
+    ]
+  },
+  "Mishar": {
+    "src": "Misha11GuardR",
+    "bone": "hand_r",
+    "slots": [
+      1,
+      2
+    ],
+    "layers": [
+      [
+        "FighterLeather09",
+        2078,
+        8580
+      ],
+      [
+        "FighterCotton09",
+        100,
+        432
+      ]
+    ]
+  },
+  "Glebl": {
+    "src": "FloorGlebGuardL",
+    "bone": "hand_l",
+    "slots": [
+      1,
+      2
+    ],
+    "layers": [
+      [
+        "FighterLeather09",
+        2078,
+        8580
+      ],
+      [
+        "FighterCotton09",
+        100,
+        432
+      ]
+    ]
+  },
+  "Glebr": {
+    "src": "FloorGlebGuardR",
+    "bone": "hand_r",
+    "slots": [
+      1,
+      2
+    ],
+    "layers": [
+      [
+        "FighterLeather09",
+        2078,
+        8580
+      ],
+      [
+        "FighterCotton09",
+        100,
+        432
+      ]
+    ]
+  },
+  "Igorl": {
+    "src": "FloorIgorGuardL",
+    "bone": "hand_l",
+    "slots": [
+      1,
+      2
+    ],
+    "layers": [
+      [
+        "FighterLeather09",
+        2078,
+        8580
+      ],
+      [
+        "FighterCotton09",
+        100,
+        432
+      ]
+    ]
+  },
+  "Igorr": {
+    "src": "FloorIgorGuardR",
+    "bone": "hand_r",
+    "slots": [
+      1,
+      2
+    ],
+    "layers": [
+      [
+        "FighterLeather09",
+        2078,
+        8580
+      ],
+      [
+        "FighterCotton09",
+        100,
+        432
+      ]
+    ]
+  }
+}

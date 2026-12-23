@@ -1,0 +1,79 @@
+{
+  "Gleb": {
+    "samples": 226,
+    "beforeAfter": [
+      60809,
+      0
+    ],
+    "peak": [
+      281,
+      0
+    ]
+  },
+  "Igor": {
+    "samples": 226,
+    "beforeAfter": [
+      60850,
+      0
+    ],
+    "peak": [
+      281,
+      0
+    ]
+  },
+  "Boris": {
+    "samples": 181,
+    "beforeAfter": [
+      48788,
+      0
+    ],
+    "peak": [
+      281,
+      0
+    ]
+  },
+  "Oleg": {
+    "samples": 181,
+    "beforeAfter": [
+      48741,
+      0
+    ],
+    "peak": [
+      279,
+      0
+    ]
+  },
+  "Petr": {
+    "samples": 108,
+    "beforeAfter": [
+      29032,
+      0
+    ],
+    "peak": [
+      276,
+      0
+    ]
+  },
+  "Misha": {
+    "samples": 61,
+    "beforeAfter": [
+      16683,
+      0
+    ],
+    "peak": [
+      279,
+      0
+    ]
+  },
+  "Sasha": {
+    "samples": 73,
+    "beforeAfter": [
+      19702,
+      0
+    ],
+    "peak": [
+      282,
+      0
+    ]
+  }
+}
