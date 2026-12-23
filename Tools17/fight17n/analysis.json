@@ -1,0 +1,77 @@
+{
+  "GloveRoundN": {
+    "deltaDeg": 107.779,
+    "track": "lowerarm_l",
+    "frame": 61,
+    "hand_r": [
+      69.8,
+      61
+    ],
+    "hand_l": [
+      51.73,
+      61
+    ],
+    "foot_r": [
+      3.68,
+      61
+    ],
+    "foot_l": [
+      9.35,
+      61
+    ],
+    "n": 359,
+    "contactMaxCm": {
+      "mitt": 0.0
+    }
+  },
+  "GloveRopesN": {
+    "deltaDeg": 22.255,
+    "track": "foot_r",
+    "frame": 38,
+    "hand_r": [
+      6.74,
+      44
+    ],
+    "hand_l": [
+      5.44,
+      47
+    ],
+    "foot_r": [
+      10.72,
+      39
+    ],
+    "foot_l": [
+      10.38,
+      29
+    ],
+    "n": 74,
+    "contactMaxCm": {
+      "mitt": 0.0
+    }
+  },
+  "GlovePartnerN": {
+    "deltaDeg": 69.01,
+    "track": "upperarm_r",
+    "frame": 61,
+    "hand_r": [
+      38.88,
+      61
+    ],
+    "hand_l": [
+      36.63,
+      122
+    ],
+    "foot_r": [
+      4.86,
+      61
+    ],
+    "foot_l": [
+      3.74,
+      48
+    ],
+    "n": 243,
+    "contactMaxCm": {
+      "mitt": 0.0
+    }
+  }
+}

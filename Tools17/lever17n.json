@@ -1,0 +1,25 @@
+{
+  "deltaDeg": 27.066,
+  "track": "pinky_02_r",
+  "frame": 96,
+  "hand_r": [
+    12.39,
+    95
+  ],
+  "hand_l": [
+    0.91,
+    5
+  ],
+  "foot_r": [
+    0.0,
+    22
+  ],
+  "foot_l": [
+    0.0,
+    1
+  ],
+  "n": 119,
+  "contactMaxCm": {
+    "door": 0.0
+  }
+}

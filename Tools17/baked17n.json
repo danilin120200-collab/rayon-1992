@@ -1,0 +1,93 @@
+{
+  "LockerN": {
+    "asset": "/Game/Motion17/A17_LockerN",
+    "rate": 30,
+    "frames": 78,
+    "seconds": 2.6,
+    "rotationDeltaMaxDeg": {
+      "0": 0.0001,
+      "26": 0.0001,
+      "39": 0.0001,
+      "77": 0.0001,
+      "78": 0.0001
+    }
+  },
+  "LeverN": {
+    "asset": "/Game/Motion17/A17_LeverN",
+    "rate": 30,
+    "frames": 119,
+    "seconds": 3.96667,
+    "rotationDeltaMaxDeg": {
+      "0": 0.0001,
+      "39": 0.0001,
+      "59": 0.0001,
+      "118": 0.0001,
+      "119": 0.0001
+    }
+  },
+  "GloveRoundN": {
+    "asset": "/Game/Motion17/A17_GloveRoundN",
+    "rate": 30,
+    "frames": 359,
+    "seconds": 11.96667,
+    "rotationDeltaMaxDeg": {
+      "0": 0.0001,
+      "119": 0.0001,
+      "179": 0.0001,
+      "358": 0.0001,
+      "359": 0.0001
+    }
+  },
+  "GlovePartnerN": {
+    "asset": "/Game/Motion17/A17_GlovePartnerN",
+    "rate": 30,
+    "frames": 243,
+    "seconds": 8.1,
+    "rotationDeltaMaxDeg": {
+      "0": 0.0001,
+      "81": 0.0001,
+      "121": 0.0001,
+      "242": 0.0001,
+      "243": 0.0001
+    }
+  },
+  "GloveRopesN": {
+    "asset": "/Game/Motion17/A17_GloveRopesN",
+    "rate": 30,
+    "frames": 74,
+    "seconds": 2.46667,
+    "rotationDeltaMaxDeg": {
+      "0": 0.0001,
+      "24": 0.0001,
+      "37": 0.0001,
+      "73": 0.0001,
+      "74": 0.0001
+    }
+  },
+  "ServiceLN": {
+    "asset": "/Game/Motion17/A17_ServiceLN",
+    "rate": 30,
+    "frames": 904,
+    "seconds": 30.13333,
+    "rotationDeltaMaxDeg": {
+      "0": 0.0001,
+      "301": 0.0001,
+      "452": 0.0001,
+      "903": 0.0001,
+      "904": 0.0001
+    }
+  },
+  "ServiceRN": {
+    "asset": "/Game/Motion17/A17_ServiceRN",
+    "rate": 30,
+    "frames": 904,
+    "seconds": 30.13333,
+    "rotationDeltaMaxDeg": {
+      "0": 0.0001,
+      "301": 0.0001,
+      "452": 0.0001,
+      "903": 0.0001,
+      "904": 0.0001
+    }
+  }
+}

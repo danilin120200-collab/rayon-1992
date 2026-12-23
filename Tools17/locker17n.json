@@ -1,0 +1,27 @@
+{
+  "deltaDeg": 15.845,
+  "track": "lowerarm_l",
+  "frame": 32,
+  "hand_r": [
+    8.84,
+    72
+  ],
+  "hand_l": [
+    6.52,
+    34
+  ],
+  "foot_r": [
+    0.0,
+    32
+  ],
+  "foot_l": [
+    1.07,
+    73
+  ],
+  "n": 78,
+  "contactMaxCm": {
+    "handle": 0.075
+  },
+  "maxErrorCm": 0.07453187188057815,
+  "samples": 49
+}

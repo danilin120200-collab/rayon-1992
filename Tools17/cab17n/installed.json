@@ -1,0 +1,31 @@
+{
+  "SprungShell131": {
+    "mesh": "/Game/Courtyard/SM_Shell17N.SM_Shell17N",
+    "input": "f0c88cf984cf0bfa188d17071a5e59b7db7a30478e68cb13a9b17e7805b6428e",
+    "collision": "NoCollision",
+    "slots": [
+      "M_Press134_Seven0",
+      "M_Rubber13",
+      "M_Press134_Iron",
+      "M_DriverGlaze131",
+      "M_Press134_FrontTrim13",
+      "M_Press134_DriverEnamel131",
+      "M_Press134_Bead13",
+      "M_Press134_Linen",
+      "M_Press134_Vinyl92",
+      "M_Press134_Dials92",
+      "M_Press134_Lamp",
+      "M_MirrorGlass",
+      "M_AmbientTyre"
+    ]
+  },
+  "UnderDash14": {
+    "mesh": "/Game/Courtyard/SM_Column17N.SM_Column17N",
+    "input": "cf17e36523dc0c6cf749d31f05172f6f069e844708b0048843771a0fc90666eb",
+    "collision": "NoCollision",
+    "slots": [
+      "M_Vinyl92",
+      "M_Iron"
+    ]
+  }
+}

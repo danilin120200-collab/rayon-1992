@@ -1,0 +1,42 @@
+{
+  "body": "/Game/MetaHumans/VictorEpic132/Body/SKM_VictorEpic132_BodyMesh.SKM_VictorEpic132_BodyMesh",
+  "street": "/Game/Cast/Wardrobe17/SK_Training17I.SK_Training17I",
+  "gym": "/Game/Cast/Wardrobe17/SK_Courtyard17H.SK_Courtyard17H",
+  "bones": 342,
+  "gloves": {
+    "Glove17N_L": {
+      "mesh": "/Game/Courtyard/SM_Kit17GBorisl.SM_Kit17GBorisl",
+      "materials": [
+        "/Game/Surface/M_FighterLeather09.M_FighterLeather09",
+        "/Game/Surface/M_FighterCotton09.M_FighterCotton09"
+      ],
+      "bone": "hand_l"
+    },
+    "Glove17N_R": {
+      "mesh": "/Game/Courtyard/SM_Kit17GBorisr.SM_Kit17GBorisr",
+      "materials": [
+        "/Game/Surface/M_FighterLeather09.M_FighterLeather09",
+        "/Game/Surface/M_FighterCotton09.M_FighterCotton09"
+      ],
+      "bone": "hand_r"
+    }
+  },
+  "cloth": [
+    [
+      "/Game/Cast/Wardrobe17/MI_Denis17N_Top.MI_Denis17N_Top",
+      [
+        0.414,
+        0.399,
+        0.318
+      ]
+    ],
+    [
+      "/Game/Cast/Wardrobe17/MI_Denis17N_Leg.MI_Denis17N_Leg",
+      [
+        0.141,
+        0.019,
+        0.016
+      ]
+    ]
+  ]
+}
