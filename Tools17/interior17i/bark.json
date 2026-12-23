@@ -1,0 +1,278 @@
+{
+  "Canopy16RimeTimber": {
+    "previous": "Canopy17FRimeTimber_d280dddb38",
+    "key": "Canopy17IRimeTimber_3402f5ec4",
+    "parts": [
+      [
+        "Canopy17FRimeTimber",
+        "aaf86f5957ace427a8152132ac429c75d43f9575a73c06cc7b1d9052a0bbfbdd",
+        [
+          [
+            "Flora16Silver",
+            8821,
+            33786
+          ]
+        ]
+      ],
+      [
+        "Canopy17FRimeFarTimber",
+        "3c46ee55fe2c9dd1e92c607d4bf7a927c4a6dc30102d42b146108b70f50eda5b",
+        [
+          [
+            "Flora16Silver",
+            1011,
+            3762
+          ]
+        ]
+      ]
+    ],
+    "screen": 0.385,
+    "labels": [
+      "Tree137_BirchNear_11_Bark",
+      "Tree137_BirchNear_38_Bark",
+      "Tree137_BirchNear_60_Bark"
+    ]
+  },
+  "Canopy16LindenForkTimber": {
+    "previous": "Canopy17FLindenForkTimber_344c66ac51",
+    "key": "Canopy17ILindenForkTimber_9ac23d019",
+    "parts": [
+      [
+        "Canopy17FLindenForkTimber",
+        "1b70113e0b95f33bef7adb62ff0173f678568664fb16b8f5857658499450147d",
+        [
+          [
+            "Flora16Bole",
+            8301,
+            32166
+          ]
+        ]
+      ],
+      [
+        "Canopy17FLindenForkFarTimber",
+        "4d283f6cc310c0015da4c3fb8043c3430d9b83948e0fddcc516a79f34c69b281",
+        [
+          [
+            "Flora16Bole",
+            963,
+            3600
+          ]
+        ]
+      ]
+    ],
+    "screen": 0.385,
+    "labels": [
+      "Tree137_OakNear_14_Bark",
+      "Tree137_OakNear_148_Bark",
+      "Tree137_OakNear_161_Bark"
+    ]
+  },
+  "Canopy16NorwayTimber": {
+    "previous": "Canopy17FNorwayTimber_f0ebf0f329",
+    "key": "Canopy17INorwayTimber_ffa537a2d",
+    "parts": [
+      [
+        "Canopy17FNorwayTimber",
+        "2811897149c86c488397d898fa167f09c142de600bf70ea23f217e563f01ae6f",
+        [
+          [
+            "Flora16Bole",
+            8693,
+            33498
+          ]
+        ]
+      ],
+      [
+        "Canopy17FNorwayFarTimber",
+        "46fecd4f463839ab994cbdd6ba8a1c6221537a62d2164154d9776f2f842bb8a9",
+        [
+          [
+            "Flora16Bole",
+            1011,
+            3762
+          ]
+        ]
+      ]
+    ],
+    "screen": 0.385,
+    "labels": [
+      "Tree137_OchreNear_17_Bark",
+      "Tree137_OchreNear_63_Bark"
+    ]
+  },
+  "Canopy16BetulaTimber": {
+    "previous": "Canopy17FBetulaTimber_8a8bceb60f",
+    "key": "Canopy17IBetulaTimber_18cad41ab",
+    "parts": [
+      [
+        "Canopy17FBetulaTimber",
+        "a331e8cbb6cbae4090a534983092d6c2c88bc374ecfd7413b1849b31df7d64df",
+        [
+          [
+            "Flora16Silver",
+            9213,
+            35118
+          ]
+        ]
+      ],
+      [
+        "Canopy17FBetulaFarTimber",
+        "075f7c0b9147a5977ee48f01fa663475d6b088447a0e9ce8eb83d7499a98ee83",
+        [
+          [
+            "Flora16Silver",
+            1059,
+            3924
+          ]
+        ]
+      ]
+    ],
+    "screen": 0.385,
+    "labels": [
+      "Tree137_BirchNear_20_Bark",
+      "Tree137_BirchNear_29_Bark",
+      "Tree137_BirchNear_48_Bark",
+      "Tree137_BirchNear_146_Bark",
+      "Tree137_BirchNear_149_Bark",
+      "Tree137_BirchNear_151_Bark",
+      "Tree137_BirchNear_154_Bark",
+      "Tree137_BirchNear_160_Bark"
+    ]
+  },
+  "Canopy16PyramidTimber": {
+    "previous": "Canopy17FPyramidTimber_cda08f1d04",
+    "key": "Canopy17IPyramidTimber_f7cbd8caa",
+    "parts": [
+      [
+        "Canopy17FPyramidTimber",
+        "f998f2bb0d41062d41d277209bf65e18263cdf5aedce251f0d4b62a4029ddb9c",
+        [
+          [
+            "Flora16Bole",
+            10261,
+            38826
+          ]
+        ]
+      ],
+      [
+        "Canopy17FPyramidFarTimber",
+        "58f7a09dfb8d3595cc088f6b8cac64caad1bb5c95d4380dfb04c99bb507686b4",
+        [
+          [
+            "Flora16Bole",
+            1203,
+            4410
+          ]
+        ]
+      ]
+    ],
+    "screen": 0.385,
+    "labels": [
+      "Tree137_PoplarNear_23_Bark"
+    ]
+  },
+  "Canopy16LindenTimber": {
+    "previous": "Canopy17FLindenTimber_65a97dfbd3",
+    "key": "Canopy17ILindenTimber_22308bfe3",
+    "parts": [
+      [
+        "Canopy17FLindenTimber",
+        "d7ad5ff02067d1a74909c177e06d511117a23a2084f3c559589d37608b01fe45",
+        [
+          [
+            "Flora16Bole",
+            8693,
+            33498
+          ]
+        ]
+      ],
+      [
+        "Canopy17FLindenFarTimber",
+        "067889605ab2bd106baabf027cd50105af072309209823559240e9743cbf628d",
+        [
+          [
+            "Flora16Bole",
+            1011,
+            3762
+          ]
+        ]
+      ]
+    ],
+    "screen": 0.385,
+    "labels": [
+      "Tree137_OakNear_26_Bark",
+      "Tree137_OakNear_32_Bark",
+      "Tree137_OakNear_42_Bark",
+      "Tree137_OakNear_152_Bark"
+    ]
+  },
+  "Canopy16NorwayGreenTimber": {
+    "previous": "Canopy17FNorwayGreenTimber_a5a6e1e9db",
+    "key": "Canopy17INorwayGreenTimber_4e372dd40",
+    "parts": [
+      [
+        "Canopy17FNorwayGreenTimber",
+        "90405240a366ff28cc7c4c745b33e68aaae15f79a5a5c9042385b7eb7e1a58e7",
+        [
+          [
+            "Flora16Bole",
+            8301,
+            32166
+          ]
+        ]
+      ],
+      [
+        "Canopy17FNorwayGreenFarTimber",
+        "0215b7cb9ea5260da853752e7102ddf07fb2aa60f946a6e5280f8b7afbc55ed5",
+        [
+          [
+            "Flora16Bole",
+            963,
+            3600
+          ]
+        ]
+      ]
+    ],
+    "screen": 0.385,
+    "labels": [
+      "Tree137_OchreNear_35_Bark",
+      "Tree137_OchreNear_145_Bark",
+      "Tree137_OchreNear_155_Bark",
+      "Tree137_OchreNear_158_Bark"
+    ]
+  },
+  "Canopy16AspenTimber": {
+    "previous": "Canopy17FAspenTimber_1d97510ec1",
+    "key": "Canopy17IAspenTimber_96ed10e61",
+    "parts": [
+      [
+        "Canopy17FAspenTimber",
+        "e4f5ff281a7b5ab431e5dc203128a2823853c297815811ce3d704704e5d9bc5d",
+        [
+          [
+            "Flora16Bole",
+            9869,
+            37494
+          ]
+        ]
+      ],
+      [
+        "Canopy17FAspenFarTimber",
+        "5f9e19fbd05624c2d3be73cecb7c8863d54053dc018faed29d9b65e05c0d250e",
+        [
+          [
+            "Flora16Bole",
+            1155,
+            4248
+          ]
+        ]
+      ]
+    ],
+    "screen": 0.385,
+    "labels": [
+      "Tree137_PoplarNear_45_Bark",
+      "Tree137_PoplarNear_147_Bark",
+      "Tree137_PoplarNear_156_Bark"
+    ]
+  }
+}

@@ -1,0 +1,443 @@
+{
+  "Split136_Gardens_8_1": {
+    "previous": "Sward17F1_c5af64336a",
+    "key": "Sward17I1_950310f84",
+    "parts": [
+      [
+        "Sward17F1",
+        "f3f77db1a592ac96474b9e59805cba5c0598ca3765d6a2db4003b6b38bf6c75f",
+        [
+          [
+            "Flora16Short",
+            11010,
+            22020
+          ],
+          [
+            "Flora16Whisk",
+            6797,
+            11973
+          ],
+          [
+            "Flora16Under",
+            3294,
+            6588
+          ],
+          [
+            "Flora16Stone",
+            324,
+            810
+          ]
+        ]
+      ],
+      [
+        "Sward17F1Far",
+        "506a967d2e79f506156c1cc1b3c879335dddbe43e16720e9fdca35f632ce9f42",
+        [
+          [
+            "Flora16Short",
+            2512,
+            3768
+          ]
+        ]
+      ]
+    ],
+    "screen": 0.435,
+    "intersections": [
+      97,
+      47,
+      20
+    ]
+  },
+  "Split136_Gardens_8_2": {
+    "previous": "Sward17F2_65cf533ada",
+    "key": "Sward17I2_b223974cd",
+    "parts": [
+      [
+        "Sward17F2",
+        "2c4b29a4d13e2372c3678df14a58118b7f26d27655bb55a2ad8c174174d96334",
+        [
+          [
+            "Flora16Short",
+            7128,
+            14256
+          ],
+          [
+            "Flora16Whisk",
+            4527,
+            7923
+          ],
+          [
+            "Flora16Under",
+            1500,
+            3000
+          ],
+          [
+            "Flora16Stone",
+            588,
+            1470
+          ]
+        ]
+      ],
+      [
+        "Sward17F2Far",
+        "c6a0c72dd3fdc0bede451445eb4cf3941ab9c434e247cf05d9a36f9f824d5a33",
+        [
+          [
+            "Flora16Short",
+            1668,
+            2502
+          ]
+        ]
+      ]
+    ],
+    "screen": 0.435,
+    "intersections": [
+      85,
+      43,
+      37
+    ]
+  },
+  "Split136_Gardens_8_3": {
+    "previous": "Sward17F3_e1457769e8",
+    "key": "Sward17I3_a366f702a",
+    "parts": [
+      [
+        "Sward17F3",
+        "77deb041f6008d392355be1aa84706954db1862fb6d0db5dec808067123a14d0",
+        [
+          [
+            "Flora16Short",
+            10140,
+            20280
+          ],
+          [
+            "Flora16Whisk",
+            7568,
+            13308
+          ],
+          [
+            "Flora16Under",
+            2376,
+            4752
+          ],
+          [
+            "Flora16Stone",
+            180,
+            450
+          ]
+        ]
+      ],
+      [
+        "Sward17F3Far",
+        "873298c48f795bd7dbec9a7b981f23edeee8b3d242aae405ed10e0df0624feb5",
+        [
+          [
+            "Flora16Short",
+            2064,
+            3096
+          ]
+        ]
+      ]
+    ],
+    "screen": 0.435,
+    "intersections": [
+      146,
+      62,
+      51
+    ]
+  },
+  "Split136_Gardens_8_4": {
+    "previous": "Sward17F4_5acac888de",
+    "key": "Sward17I4_c2a56a2e2",
+    "parts": [
+      [
+        "Sward17F4",
+        "18c6ec6c3a9ab9126c2821ad7433491aa02192ee9737d57d1d96d5fd67541a66",
+        [
+          [
+            "Flora16Short",
+            12066,
+            24132
+          ],
+          [
+            "Flora16Whisk",
+            8032,
+            13920
+          ],
+          [
+            "Flora16Under",
+            3198,
+            6396
+          ],
+          [
+            "Flora16Stone",
+            198,
+            495
+          ]
+        ]
+      ],
+      [
+        "Sward17F4Far",
+        "957d643ac6fbdf0ac4edd5b1d4653f27c1693bd0af7429452ba92974a3e942b5",
+        [
+          [
+            "Flora16Short",
+            2752,
+            4128
+          ]
+        ]
+      ]
+    ],
+    "screen": 0.435,
+    "intersections": [
+      120,
+      59,
+      32
+    ]
+  },
+  "Split136_Gardens_8_5": {
+    "previous": "Sward17F5_37f8685100",
+    "key": "Sward17I5_7249ca808",
+    "parts": [
+      [
+        "Sward17F5",
+        "b20ab6cce89b70d1c532150b9568e681ef01e0d2293f44d5afb95343caaed4c2",
+        [
+          [
+            "Flora16Short",
+            17202,
+            34404
+          ],
+          [
+            "Flora16Whisk",
+            9979,
+            17103
+          ],
+          [
+            "Flora16Under",
+            4698,
+            9396
+          ],
+          [
+            "Flora16Stone",
+            258,
+            645
+          ]
+        ]
+      ],
+      [
+        "Sward17F5Far",
+        "c98650386f2b316835d11b86a800d4b132715d94dfb5f87dc5115984815b0723",
+        [
+          [
+            "Flora16Short",
+            4172,
+            6258
+          ]
+        ]
+      ]
+    ],
+    "screen": 0.435,
+    "intersections": [
+      77,
+      39,
+      24
+    ]
+  },
+  "Split136_Gardens_8_6": {
+    "previous": "Sward17F6_52b5b1fcad",
+    "key": "Sward17I6_c5fd30544",
+    "parts": [
+      [
+        "Sward17F6",
+        "90f1bf4e210ba18ae0c68d468c9bf8ef005a6d38371b2e9c45a4b669224d81b5",
+        [
+          [
+            "Flora16Short",
+            14586,
+            29172
+          ],
+          [
+            "Flora16Whisk",
+            8039,
+            13923
+          ],
+          [
+            "Flora16Under",
+            4260,
+            8520
+          ],
+          [
+            "Flora16Stone",
+            300,
+            750
+          ]
+        ]
+      ],
+      [
+        "Sward17F6Far",
+        "16e8af243fee6e1b67c29b4694bb2932001e14f8a02be76890b91ab235ef9d74",
+        [
+          [
+            "Flora16Short",
+            3584,
+            5376
+          ]
+        ]
+      ]
+    ],
+    "screen": 0.435,
+    "intersections": [
+      91,
+      32,
+      26
+    ]
+  },
+  "Split136_Gardens_8_7": {
+    "previous": "Sward17F7_84af5d95a6",
+    "key": "Sward17I7_366e226e1",
+    "parts": [
+      [
+        "Sward17F7",
+        "53a16ff49dece2111b47e2a71b5c7810160fb95347b572986bc6b5cef61558e0",
+        [
+          [
+            "Flora16Short",
+            20010,
+            40020
+          ],
+          [
+            "Flora16Whisk",
+            11916,
+            20652
+          ],
+          [
+            "Flora16Under",
+            5358,
+            10716
+          ],
+          [
+            "Flora16Stone",
+            318,
+            795
+          ]
+        ]
+      ],
+      [
+        "Sward17F7Far",
+        "15fd8abf1e8f14c082990b2fe9e5e8ff8d5ff71a5bae86c42f9b709b8f3f4417",
+        [
+          [
+            "Flora16Short",
+            4896,
+            7344
+          ]
+        ]
+      ]
+    ],
+    "screen": 0.435,
+    "intersections": [
+      77,
+      35,
+      10
+    ]
+  },
+  "Split136_Gardens_8_8": {
+    "previous": "Sward17F8_3e36ec31d9",
+    "key": "Sward17I8_83bcb753f",
+    "parts": [
+      [
+        "Sward17F8",
+        "3e60f971c9327c55e4395918dee8713652d3f940ca73bce47bdab0525a5dbfc7",
+        [
+          [
+            "Flora16Short",
+            23130,
+            46260
+          ],
+          [
+            "Flora16Whisk",
+            13301,
+            22899
+          ],
+          [
+            "Flora16Under",
+            5958,
+            11916
+          ],
+          [
+            "Flora16Stone",
+            312,
+            780
+          ]
+        ]
+      ],
+      [
+        "Sward17F8Far",
+        "e12d220440f339a8698d08929c224f5a34664b6c3bfc2aa355b2c8cacd62b12d",
+        [
+          [
+            "Flora16Short",
+            5612,
+            8418
+          ]
+        ]
+      ]
+    ],
+    "screen": 0.435,
+    "intersections": [
+      84,
+      45,
+      28
+    ]
+  },
+  "Split136_Gardens_8_9": {
+    "previous": "Sward17F9_feaf8b8116",
+    "key": "Sward17I9_d9b857e53",
+    "parts": [
+      [
+        "Sward17F9",
+        "c4fcabe3e3680869df56e35e5cfddd98bf164a77c0971c70fa4d4f4c499a8eaf",
+        [
+          [
+            "Flora16Short",
+            9294,
+            18588
+          ],
+          [
+            "Flora16Whisk",
+            6086,
+            10644
+          ],
+          [
+            "Flora16Under",
+            2418,
+            4836
+          ],
+          [
+            "Flora16Stone",
+            210,
+            525
+          ]
+        ]
+      ],
+      [
+        "Sward17F9Far",
+        "62411554b4d2d403c13198699675e39b3a94ac975f972e0efaf72b6cde9acdc8",
+        [
+          [
+            "Flora16Short",
+            2052,
+            3078
+          ]
+        ]
+      ]
+    ],
+    "screen": 0.435,
+    "intersections": [
+      124,
+      56,
+      32
+    ]
+  }
+}
