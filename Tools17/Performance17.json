@@ -1,0 +1,370 @@
+{
+  "packed16": {
+    "key": "packed",
+    "count": 2744,
+    "duration": 28.586,
+    "fps": 95.99,
+    "low1": 48.08,
+    "pct70": 89.72,
+    "p99": 18.213,
+    "max": 25.725,
+    "VRAMmax": 1064.68,
+    "systemVramMax": 2053,
+    "FrameTime": 10.417,
+    "GameThreadTime": 2.634,
+    "RenderThreadTime": 4.994,
+    "RHIThreadTime": 2.453,
+    "GPUTime": 10.422,
+    "GPUMem/LocalUsedMB": 1063.614,
+    "RHI/DrawCalls": 940.002,
+    "passes": [
+      [
+        2.546,
+        "Lights"
+      ],
+      [
+        1.557,
+        "ShadowDepths"
+      ],
+      [
+        1.04,
+        "Basepass"
+      ],
+      [
+        0.656,
+        "ShadowProjection"
+      ],
+      [
+        0.613,
+        "SSAO"
+      ],
+      [
+        0.597,
+        "ReflectionEnvironment"
+      ],
+      [
+        0.487,
+        "FXAA"
+      ],
+      [
+        0.394,
+        "Postprocessing"
+      ],
+      [
+        0.311,
+        "TAA"
+      ],
+      [
+        0.302,
+        "Translucency"
+      ],
+      [
+        0.299,
+        "SubmitBufferUploads"
+      ],
+      [
+        0.262,
+        "ScreenSpaceReflections"
+      ],
+      [
+        0.254,
+        "RenderVelocities"
+      ],
+      [
+        0.231,
+        "Prepass"
+      ],
+      [
+        0.188,
+        "RenderDeferredLighting"
+      ],
+      [
+        0.184,
+        "Unaccounted"
+      ],
+      [
+        0.119,
+        "SSAOSmooth"
+      ]
+    ]
+  },
+  "benchCheckA17": {
+    "key": "benchCheckA",
+    "count": 2525,
+    "duration": 28.587,
+    "fps": 88.33,
+    "low1": 34.81,
+    "pct70": 83.84,
+    "p99": 18.82,
+    "max": 96.892,
+    "VRAMmax": 1588.09,
+    "systemVramMax": 2718,
+    "FrameTime": 11.322,
+    "GameThreadTime": 3.44,
+    "RenderThreadTime": 6.824,
+    "RHIThreadTime": 3.355,
+    "GPUTime": 11.327,
+    "GPUMem/LocalUsedMB": 1526.031,
+    "RHI/DrawCalls": 980.332,
+    "passes": [
+      [
+        2.675,
+        "Lights"
+      ],
+      [
+        1.463,
+        "ShadowDepths"
+      ],
+      [
+        0.988,
+        "Basepass"
+      ],
+      [
+        0.68,
+        "ShadowProjection"
+      ],
+      [
+        0.631,
+        "SSAO"
+      ],
+      [
+        0.619,
+        "ReflectionEnvironment"
+      ],
+      [
+        0.5,
+        "FXAA"
+      ],
+      [
+        0.438,
+        "SubsurfaceScattering"
+      ],
+      [
+        0.416,
+        "Translucency"
+      ],
+      [
+        0.408,
+        "Postprocessing"
+      ],
+      [
+        0.392,
+        "SubmitBufferUploads"
+      ],
+      [
+        0.326,
+        "TAA"
+      ],
+      [
+        0.272,
+        "ScreenSpaceReflections"
+      ],
+      [
+        0.269,
+        "Prepass"
+      ],
+      [
+        0.213,
+        "Unaccounted"
+      ],
+      [
+        0.194,
+        "RenderDeferredLighting"
+      ],
+      [
+        0.155,
+        "RenderVelocities"
+      ],
+      [
+        0.121,
+        "SSAOSmooth"
+      ]
+    ]
+  },
+  "repeatCheckA17": {
+    "key": "repeatCheckA",
+    "count": 2550,
+    "duration": 28.559,
+    "fps": 89.29,
+    "low1": 31.73,
+    "pct70": 86.24,
+    "p99": 20.061,
+    "max": 98.83,
+    "VRAMmax": 1588.59,
+    "systemVramMax": 2693,
+    "FrameTime": 11.2,
+    "GameThreadTime": 3.245,
+    "RenderThreadTime": 6.391,
+    "RHIThreadTime": 3.126,
+    "GPUTime": 11.229,
+    "GPUMem/LocalUsedMB": 1525.499,
+    "RHI/DrawCalls": 980.907,
+    "passes": [
+      [
+        2.646,
+        "Lights"
+      ],
+      [
+        1.395,
+        "ShadowDepths"
+      ],
+      [
+        1.015,
+        "Basepass"
+      ],
+      [
+        0.668,
+        "ShadowProjection"
+      ],
+      [
+        0.627,
+        "SSAO"
+      ],
+      [
+        0.608,
+        "ReflectionEnvironment"
+      ],
+      [
+        0.495,
+        "FXAA"
+      ],
+      [
+        0.434,
+        "SubsurfaceScattering"
+      ],
+      [
+        0.411,
+        "Translucency"
+      ],
+      [
+        0.404,
+        "Postprocessing"
+      ],
+      [
+        0.385,
+        "SubmitBufferUploads"
+      ],
+      [
+        0.319,
+        "TAA"
+      ],
+      [
+        0.266,
+        "ScreenSpaceReflections"
+      ],
+      [
+        0.266,
+        "Prepass"
+      ],
+      [
+        0.223,
+        "Unaccounted"
+      ],
+      [
+        0.196,
+        "RenderDeferredLighting"
+      ],
+      [
+        0.156,
+        "RenderVelocities"
+      ],
+      [
+        0.121,
+        "SSAOSmooth"
+      ]
+    ]
+  },
+  "testCopy1717": {
+    "key": "testCopy17",
+    "count": 2566,
+    "duration": 28.612,
+    "fps": 89.68,
+    "low1": 36.85,
+    "pct70": 86.13,
+    "p99": 19.609,
+    "max": 121.291,
+    "VRAMmax": 1588.09,
+    "systemVramMax": 2685,
+    "FrameTime": 11.15,
+    "GameThreadTime": 3.236,
+    "RenderThreadTime": 6.308,
+    "RHIThreadTime": 3.052,
+    "GPUTime": 11.159,
+    "GPUMem/LocalUsedMB": 1523.214,
+    "RHI/DrawCalls": 983.359,
+    "passes": [
+      [
+        2.652,
+        "Lights"
+      ],
+      [
+        1.396,
+        "ShadowDepths"
+      ],
+      [
+        1.022,
+        "Basepass"
+      ],
+      [
+        0.671,
+        "ShadowProjection"
+      ],
+      [
+        0.631,
+        "SSAO"
+      ],
+      [
+        0.613,
+        "ReflectionEnvironment"
+      ],
+      [
+        0.497,
+        "FXAA"
+      ],
+      [
+        0.429,
+        "SubsurfaceScattering"
+      ],
+      [
+        0.409,
+        "Translucency"
+      ],
+      [
+        0.407,
+        "Postprocessing"
+      ],
+      [
+        0.375,
+        "SubmitBufferUploads"
+      ],
+      [
+        0.321,
+        "TAA"
+      ],
+      [
+        0.267,
+        "ScreenSpaceReflections"
+      ],
+      [
+        0.266,
+        "Prepass"
+      ],
+      [
+        0.192,
+        "RenderDeferredLighting"
+      ],
+      [
+        0.186,
+        "Unaccounted"
+      ],
+      [
+        0.159,
+        "RenderVelocities"
+      ],
+      [
+        0.122,
+        "SSAOSmooth"
+      ]
+    ]
+  }
+}
