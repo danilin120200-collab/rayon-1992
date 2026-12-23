@@ -1,0 +1,165 @@
+{
+  "Joinery17G_0_cc8c8fa97": {
+    "oldZ": [
+      3.1389999389648438,
+      3.375
+    ],
+    "newZ": [
+      14.317999839782715,
+      14.553999900817871
+    ],
+    "clearance": 0.19299983978271484,
+    "actors": [
+      "Joinery17F_Split136_NoSeven_0_0"
+    ]
+  },
+  "Joinery17G_1_e439d1cc7": {
+    "oldZ": [
+      3.1389999389648438,
+      3.375
+    ],
+    "newZ": [
+      14.317999839782715,
+      14.553999900817871
+    ],
+    "clearance": 0.19299983978271484,
+    "actors": [
+      "Joinery17F_WestHomes134_0",
+      "Joinery17F_Split136_Block2_2_0",
+      "Joinery17F_Split136_Block2_5_0",
+      "Joinery17F_Split136_Block2_141_0"
+    ]
+  },
+  "Joinery17G_2_47d89da3d": {
+    "oldZ": [
+      3.1389999389648438,
+      3.375
+    ],
+    "newZ": [
+      14.317999839782715,
+      14.553999900817871
+    ],
+    "clearance": 0.19299983978271484,
+    "actors": [
+      "Joinery17F_WestHomes134_2",
+      "Joinery17F_Split136_BlockSouth_3_0",
+      "Joinery17F_Split136_BlockSouth_6_0",
+      "Joinery17F_Split136_BlockSouth_140_0"
+    ]
+  },
+  "Joinery17G_3_0eac7c3e6": {
+    "oldZ": [
+      3.1389999389648438,
+      3.375
+    ],
+    "newZ": [
+      14.317999839782715,
+      14.553999900817871
+    ],
+    "clearance": 0.19299983978271484,
+    "actors": [
+      "Joinery17F_WestHomes134_1",
+      "Joinery17F_Split136_BlockWest_1_0",
+      "Joinery17F_Split136_BlockWest_4_0",
+      "Joinery17F_Split136_BlockWest_139_0"
+    ]
+  },
+  "Joinery17G_4_6ddc337b2": {
+    "oldZ": [
+      3.007999897003174,
+      3.24399995803833
+    ],
+    "newZ": [
+      11.628000259399414,
+      11.86400032043457
+    ],
+    "clearance": 0.24800025939941506,
+    "actors": [
+      "Joinery17F_Zavodskaya15_1"
+    ]
+  },
+  "Joinery17G_5_94d8417fe": {
+    "oldZ": [
+      3.007999897003174,
+      3.24399995803833
+    ],
+    "newZ": [
+      25.827999114990234,
+      26.06399917602539
+    ],
+    "clearance": 0.24799911499023608,
+    "actors": [
+      "Joinery17F_Zavodskaya15_2"
+    ]
+  },
+  "Joinery17G_6_dfaf878ed": {
+    "oldZ": [
+      3.007999897003174,
+      3.24399995803833
+    ],
+    "newZ": [
+      14.468000411987305,
+      14.704000473022461
+    ],
+    "clearance": 0.24800041198730582,
+    "actors": [
+      "Joinery17F_Zavodskaya15_3"
+    ]
+  },
+  "Joinery17G_7_a54675629": {
+    "oldZ": [
+      3.007999897003174,
+      3.24399995803833
+    ],
+    "newZ": [
+      20.148000717163086,
+      20.384000778198242
+    ],
+    "clearance": 0.24800071716308736,
+    "actors": [
+      "Joinery17F_Zavodskaya15_4"
+    ]
+  },
+  "Joinery17G_8_b9437ead3": {
+    "oldZ": [
+      3.007999897003174,
+      3.24399995803833
+    ],
+    "newZ": [
+      8.788000106811523,
+      9.02400016784668
+    ],
+    "clearance": 0.2480001068115243,
+    "actors": [
+      "Joinery17F_Zavodskaya15_5"
+    ]
+  },
+  "Joinery17G_9_00ea49306": {
+    "oldZ": [
+      3.007999897003174,
+      3.24399995803833
+    ],
+    "newZ": [
+      17.308000564575195,
+      17.54400062561035
+    ],
+    "clearance": 0.2480005645751966,
+    "actors": [
+      "Joinery17F_Zavodskaya15_6"
+    ]
+  },
+  "Joinery17G_10_8c8649404": {
+    "oldZ": [
+      3.007999897003174,
+      3.24399995803833
+    ],
+    "newZ": [
+      22.988000869750977,
+      23.224000930786133
+    ],
+    "clearance": 0.24800086975097813,
+    "actors": [
+      "Joinery17F_Zavodskaya15_7"
+    ]
+  }
+}
