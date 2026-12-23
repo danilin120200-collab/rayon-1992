@@ -1,0 +1,101 @@
+// Exterior ray-box room, SI dimensions. Surface UVs are pre-existing, mirrored
+// 4 x 4 cells. Keep the existing trim, physical curtains and window recesses.
+float2 u17=WindowUV17.xy*4.;
+float2 dx17=ddx(u17),dy17=ddy(u17);
+float flip17=(dx17.x*dy17.y-dx17.y*dy17.x)<0.?-1.:1.;
+float2 c17=floor(u17);
+float2 pos17=(frac(u17)-.5)*float2(flip17*1.14,1.08)+.5;
+// Permute the original 16 atlas cells bijectively. The choice cannot change
+// from one side of the pane to the other, at different LODs, or with exposure.
+float k17=fmod(dot(c17,float2(5.,4.)),16.);
+float3 eye17=View17.xyz;
+float3 out17=normalize(float3(Face17.xy,.0001));
+float3 right17=cross(out17,float3(0.,0.,1.));
+float3 direction17=float3(-dot(eye17,right17),eye17.z,max(.0002,dot(eye17,out17)));
+float3 start17=float3(float2(.97,.314)+pos17*float2(1.59,1.502),0.);
+float3 size17=float3(3.53,2.644,2.743+frac(k17*.736)*1.56);
+// First hit at one of four returns or far wall. Avoid division by zero for
+// straight-on camera shots and compute separate intersections with two cards.
+float3 far17=lerp(start17,size17-start17,step(0.,direction17))/max(abs(direction17),.0001);
+float t17=min(far17.z,min(far17.x,far17.y));
+float3 hit17=start17+direction17*t17;
+float3 q17=saturate(hit17/size17);
+float wall17=step(min(far17.x,far17.z),far17.y);
+float rear17=step(far17.z,min(far17.x,far17.y));
+float2 paper17=float2(lerp(hit17.z,hit17.x,rear17),hit17.y);
+float3 wallcol17=lerp(float3(.278,.179,.102),float3(.248,.261,.195),frac(k17*.491));
+float2 stamp17=abs(frac(paper17*float2(5.,4.))-.5);
+float fade17=saturate(1.34-max(fwidth(hit17.x),fwidth(hit17.y))*10.);
+float pattern17=.90+fade17*(.076*cos(paper17.x*78.54)+.08*step(stamp17.x+stamp17.y,.233));
+float3 room17=wallcol17*pattern17;
+room17*=lerp(.59,1.,rear17);
+float corners17=min(min(hit17.y,size17.y-hit17.y),lerp(min(hit17.z,size17.z-hit17.z),min(hit17.x,size17.x-hit17.x),rear17));
+room17*=.53+.47*smoothstep(.0,.39,corners17);
+room17=lerp(room17,float3(.074,.042,.029),step(2.521,hit17.y));
+room17=lerp(room17,float3(.42,.364,.266),step(hit17.y,.076));
+float3 ceiling17=float3(.382,.354,.301)*(.86+.14*q17.z);
+float3 floor17=float3(.097,.058,.031)*(.71+.19*step(.048,frac(hit17.x*7.)));
+room17=lerp(lerp(ceiling17,floor17,step(.5,q17.y)),room17,wall17);
+// Inset wooden wall unit or framed print on rear and side walls.
+float a17=lerp(q17.z,q17.x,rear17);
+float2 at17=float2(a17,q17.y);
+float side17=frac(k17*.72)>.5?.246:.754;
+float2 shelves17=abs(at17-float2(side17,.55));
+if(wall17>.5 && shelves17.x<.18 && shelves17.y<.424){
+  float2 books17=frac(at17*float2(83.,9.2));
+  float shade17=frac(sin(floor(a17*83.)*34.74+floor(q17.y*9.2)*9.03)*129.2);
+  float3 unit17=float3(.089,.043,.018);
+  if(shelves17.x<.168 && q17.y<.67 && q17.y>.15 && books17.y<.923){
+    unit17=float3(.012,.008,.007);
+    if(books17.y>.12+shade17*.19 && books17.x>.11)
+      unit17=lerp(float3(.123,.041,.018),float3(.043,.057,.046),shade17)*lerp(1.,1.92,step(.91,books17.y));
+  }
+  room17=lerp(float3(.062,.035,.021),unit17,fade17)*(.8+.16*rear17);
+}
+float2 frame17=abs(at17-float2(1.-side17,.362));
+if(wall17>.5 && frame17.x<.146 && frame17.y<.133){
+  room17=float3(.056,.026,.008);
+  if(frame17.x<.134 && frame17.y<.118){
+    float hills17=step(.351+.018*cos(a17*43.)+.012*sin(a17*96.),q17.y);
+    room17=lerp(float3(.246,.219,.162),float3(.075,.097,.046),hills17);
+  }
+}
+// A separate mid-distance plane in some flats. Depth-tested in room space
+// before the lamp and curtains. The cabinet and television stay aligned.
+float3 desk17=start17+direction17*(2.218/direction17.z);
+float2 rel17=desk17.xy-float2(1.506+frac(k17*.67)*.52,1.56);
+if(hit17.z>2.218 && fmod(k17,4.)<2.) {
+  if(abs(rel17.x)<.587 && rel17.y>.212 && rel17.y<.862)
+    room17=float3(.073,.035,.017)*(.82+.18*cos(rel17.x*3.1));
+  if(abs(rel17.x)<.643 && abs(rel17.y-.219)<.032)
+    room17=float3(.185,.103,.057);
+  if(abs(rel17.x)<.349 && abs(rel17.y)<.216) {
+    room17=float3(.051,.026,.008);
+    float2 crt17=abs((rel17+float2(.061,.0))/float2(.236,.177));
+    if(dot(crt17*crt17,crt17*crt17)<1.)
+      room17=lerp(float3(.061,.075,.069),float3(.243,.281,.304),frac(k17*.51))*(1.-.218*dot(crt17,crt17));
+    if(length(float2(rel17.x-.256,abs(rel17.y)-.068))<.037)
+      room17=float3(.171,.125,.089);
+  }
+}
+// An independent lampshade in the room and a pair of fluted drapes in front.
+float3 lamp17=start17+direction17*(1.491/direction17.z);
+float under17=abs(lamp17.x-(1.14+frac(k17*.38)*1.16));
+if(hit17.z>1.491 && lamp17.y>0. && lamp17.y<.601){
+  if(under17<.009)room17=float3(.065,.049,.028);
+  if(lamp17.y>.376 && under17<.098+(lamp17.y-.376)*.568)
+    room17=lerp(float3(.39,.27,.12),float3(.964,.72,.339),smoothstep(.385,.59,lamp17.y));
+}
+float3 drape17=start17+direction17*(.139/direction17.z);
+float edge17=min(drape17.x-.881,2.645-drape17.x);
+float opening17=.123+frac(.346*k17)*.32+.045*cos(drape17.y*3.79);
+float pleat17=cos(drape17.x*69.);
+if(hit17.z>.139 && edge17<opening17 && edge17>-.44 && drape17.y>.173){
+  room17=lerp(float3(.147,.063,.029),float3(.24,.207,.142),frac(k17*.412));
+  room17*=.72+fade17*(.214*pleat17+.063*sin(drape17.x*145.+drape17.y*1.4));
+}
+float lit17=frac(dot(c17,float2(.131,.418))+.107);
+float3 cast17=lerp(float3(.116,.127,.148),float3(.969,.722,.463),smoothstep(.46,.93,lit17));
+float3 result17=room17*cast17*lerp(.69,1.,Tone17.xyz);
+float rim17=pow(1.-saturate(direction17.z),4.);
+return result17*(1.-rim17*.67)+float3(.012,.016,.019)*(.61+rim17*2.);

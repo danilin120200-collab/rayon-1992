@@ -1,0 +1,224 @@
+{
+  "actors": [
+    {
+      "parent": "WestHomes134_0",
+      "name": "Joinery17F_WestHomes134_0",
+      "mesh": "/Game/Courtyard/SM_Joinery17F_1_f0a137a07.SM_Joinery17F_1_f0a137a07",
+      "room_slots": [
+        12,
+        13
+      ],
+      "location": "<Struct 'Vector' (0x0000028E44726F98) {x: -2600.000000, y: -5280.000000, z: 0.000000}>",
+      "rotation": "<Struct 'Rotator' (0x0000028E44726F98) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+      "scale": "<Struct 'Vector' (0x0000028E44726F98) {x: 1.000000, y: 0.765000, z: 1.000000}>"
+    },
+    {
+      "parent": "WestHomes134_1",
+      "name": "Joinery17F_WestHomes134_1",
+      "mesh": "/Game/Courtyard/SM_Joinery17F_3_a15b8184d.SM_Joinery17F_3_a15b8184d",
+      "room_slots": [
+        12,
+        13
+      ],
+      "location": "<Struct 'Vector' (0x0000028E275EC658) {x: -4700.000000, y: -4800.000000, z: 0.000000}>",
+      "rotation": "<Struct 'Rotator' (0x0000028E275EC658) {pitch: 0.000000, yaw: 180.000000, roll: -0.000000}>",
+      "scale": "<Struct 'Vector' (0x0000028E275EC658) {x: 1.000000, y: 1.000000, z: 1.000000}>"
+    },
+    {
+      "parent": "WestHomes134_2",
+      "name": "Joinery17F_WestHomes134_2",
+      "mesh": "/Game/Courtyard/SM_Joinery17F_2_880883cd5.SM_Joinery17F_2_880883cd5",
+      "room_slots": [
+        12,
+        13
+      ],
+      "location": "<Struct 'Vector' (0x0000028E275EDC38) {x: -4700.000000, y: -10400.000000, z: 0.000000}>",
+      "rotation": "<Struct 'Rotator' (0x0000028E275EDC38) {pitch: 0.000000, yaw: 180.000000, roll: -0.000000}>",
+      "scale": "<Struct 'Vector' (0x0000028E275EDC38) {x: 1.000000, y: 1.000000, z: 1.000000}>"
+    },
+    {
+      "parent": "Split136_NoSeven_0_0",
+      "name": "Joinery17F_Split136_NoSeven_0_0",
+      "mesh": "/Game/Courtyard/SM_Joinery17F_0_a230f6a5a.SM_Joinery17F_0_a230f6a5a",
+      "room_slots": [
+        20,
+        21
+      ],
+      "location": "<Struct 'Vector' (0x0000028E275ECEC8) {x: 1400.000000, y: 0.000000, z: 0.000000}>",
+      "rotation": "<Struct 'Rotator' (0x0000028E275ECEC8) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+      "scale": "<Struct 'Vector' (0x0000028E275ECEC8) {x: 1.000000, y: 1.000000, z: 1.000000}>"
+    },
+    {
+      "parent": "Split136_BlockWest_1_0",
+      "name": "Joinery17F_Split136_BlockWest_1_0",
+      "mesh": "/Game/Courtyard/SM_Joinery17F_3_a15b8184d.SM_Joinery17F_3_a15b8184d",
+      "room_slots": [
+        12,
+        13
+      ],
+      "location": "<Struct 'Vector' (0x0000028E275ED508) {x: -945.000000, y: -2300.000000, z: 0.000000}>",
+      "rotation": "<Struct 'Rotator' (0x0000028E275ED508) {pitch: 0.000000, yaw: -90.000000, roll: 0.000000}>",
+      "scale": "<Struct 'Vector' (0x0000028E275ED508) {x: 1.000000, y: 1.000000, z: 1.000000}>"
+    },
+    {
+      "parent": "Split136_Block2_2_0",
+      "name": "Joinery17F_Split136_Block2_2_0",
+      "mesh": "/Game/Courtyard/SM_Joinery17F_1_f0a137a07.SM_Joinery17F_1_f0a137a07",
+      "room_slots": [
+        12,
+        13
+      ],
+      "location": "<Struct 'Vector' (0x0000028E275DB3F8) {x: -945.000000, y: 2300.000000, z: 0.000000}>",
+      "rotation": "<Struct 'Rotator' (0x0000028E275DB3F8) {pitch: 0.000000, yaw: 90.000000, roll: -0.000000}>",
+      "scale": "<Struct 'Vector' (0x0000028E275DB3F8) {x: 1.000000, y: 1.000000, z: 1.000000}>"
+    },
+    {
+      "parent": "Split136_BlockSouth_3_0",
+      "name": "Joinery17F_Split136_BlockSouth_3_0",
+      "mesh": "/Game/Courtyard/SM_Joinery17F_2_880883cd5.SM_Joinery17F_2_880883cd5",
+      "room_slots": [
+        12,
+        13
+      ],
+      "location": "<Struct 'Vector' (0x0000028E275DA5E8) {x: -4200.000000, y: 0.000000, z: 0.000000}>",
+      "rotation": "<Struct 'Rotator' (0x0000028E275DA5E8) {pitch: 0.000000, yaw: 180.000000, roll: -0.000000}>",
+      "scale": "<Struct 'Vector' (0x0000028E275DA5E8) {x: 1.000000, y: 1.000000, z: 1.000000}>"
+    },
+    {
+      "parent": "Split136_BlockWest_4_0",
+      "name": "Joinery17F_Split136_BlockWest_4_0",
+      "mesh": "/Game/Courtyard/SM_Joinery17F_3_a15b8184d.SM_Joinery17F_3_a15b8184d",
+      "room_slots": [
+        12,
+        13
+      ],
+      "location": "<Struct 'Vector' (0x0000028E275D29F8) {x: 3600.000000, y: -2600.000000, z: 0.000000}>",
+      "rotation": "<Struct 'Rotator' (0x0000028E275D29F8) {pitch: 0.000000, yaw: 6.302536, roll: -0.000000}>",
+      "scale": "<Struct 'Vector' (0x0000028E275D29F8) {x: 1.000000, y: 1.000000, z: 1.000000}>"
+    },
+    {
+      "parent": "Split136_Block2_5_0",
+      "name": "Joinery17F_Split136_Block2_5_0",
+      "mesh": "/Game/Courtyard/SM_Joinery17F_1_f0a137a07.SM_Joinery17F_1_f0a137a07",
+      "room_slots": [
+        12,
+        13
+      ],
+      "location": "<Struct 'Vector' (0x0000028E275D3DA8) {x: 3200.000000, y: 2900.000000, z: 0.000000}>",
+      "rotation": "<Struct 'Rotator' (0x0000028E275D3DA8) {pitch: 0.000000, yaw: -8.021409, roll: 0.000000}>",
+      "scale": "<Struct 'Vector' (0x0000028E275D3DA8) {x: 1.000000, y: 1.000000, z: 1.000000}>"
+    },
+    {
+      "parent": "Split136_BlockSouth_6_0",
+      "name": "Joinery17F_Split136_BlockSouth_6_0",
+      "mesh": "/Game/Courtyard/SM_Joinery17F_2_880883cd5.SM_Joinery17F_2_880883cd5",
+      "room_slots": [
+        12,
+        13
+      ],
+      "location": "<Struct 'Vector' (0x0000028E275D3538) {x: 400.000000, y: 7500.000000, z: 0.000000}>",
+      "rotation": "<Struct 'Rotator' (0x0000028E275D3538) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+      "scale": "<Struct 'Vector' (0x0000028E275D3538) {x: 1.000000, y: 1.000000, z: 1.000000}>"
+    },
+    {
+      "parent": "Split136_BlockWest_139_0",
+      "name": "Joinery17F_Split136_BlockWest_139_0",
+      "mesh": "/Game/Courtyard/SM_Joinery17F_3_a15b8184d.SM_Joinery17F_3_a15b8184d",
+      "room_slots": [
+        12,
+        13
+      ],
+      "location": "<Struct 'Vector' (0x0000028E275D0B08) {x: -2600.000000, y: 7500.000000, z: 0.000000}>",
+      "rotation": "<Struct 'Rotator' (0x0000028E275D0B08) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+      "scale": "<Struct 'Vector' (0x0000028E275D0B08) {x: 1.000000, y: 1.000000, z: 1.000000}>"
+    },
+    {
+      "parent": "Split136_BlockSouth_140_0",
+      "name": "Joinery17F_Split136_BlockSouth_140_0",
+      "mesh": "/Game/Courtyard/SM_Joinery17F_2_880883cd5.SM_Joinery17F_2_880883cd5",
+      "room_slots": [
+        12,
+        13
+      ],
+      "location": "<Struct 'Vector' (0x0000028E275D10A8) {x: -4660.000000, y: 5400.000000, z: 0.000000}>",
+      "rotation": "<Struct 'Rotator' (0x0000028E275D10A8) {pitch: 0.000000, yaw: 180.000000, roll: -0.000000}>",
+      "scale": "<Struct 'Vector' (0x0000028E275D10A8) {x: 1.000000, y: 1.000000, z: 1.000000}>"
+    },
+    {
+      "parent": "Split136_Block2_141_0",
+      "name": "Joinery17F_Split136_Block2_141_0",
+      "mesh": "/Game/Courtyard/SM_Joinery17F_1_f0a137a07.SM_Joinery17F_1_f0a137a07",
+      "room_slots": [
+        12,
+        13
+      ],
+      "location": "<Struct 'Vector' (0x0000028E275D2868) {x: -4660.000000, y: 10900.000000, z: 0.000000}>",
+      "rotation": "<Struct 'Rotator' (0x0000028E275D2868) {pitch: 0.000000, yaw: 180.000000, roll: -0.000000}>",
+      "scale": "<Struct 'Vector' (0x0000028E275D2868) {x: 1.000000, y: 1.000000, z: 1.000000}>"
+    },
+    {
+      "parent": "Zavodskaya15_1",
+      "name": "Joinery17F_Zavodskaya15_1",
+      "mesh": "/Game/Courtyard/SM_Joinery17F_4_860df7d5e.SM_Joinery17F_4_860df7d5e",
+      "room_slots": [],
+      "location": "<Struct 'Vector' (0x0000028E275D2098) {x: -2325.000000, y: 17300.000000, z: 0.000000}>",
+      "rotation": "<Struct 'Rotator' (0x0000028E275D2098) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+      "scale": "<Struct 'Vector' (0x0000028E275D2098) {x: 1.000000, y: 1.000000, z: 1.000000}>"
+    },
+    {
+      "parent": "Zavodskaya15_2",
+      "name": "Joinery17F_Zavodskaya15_2",
+      "mesh": "/Game/Courtyard/SM_Joinery17F_5_fb5a502f8.SM_Joinery17F_5_fb5a502f8",
+      "room_slots": [],
+      "location": "<Struct 'Vector' (0x0000028E275D1C38) {x: -2300.000000, y: 20800.000000, z: 0.000000}>",
+      "rotation": "<Struct 'Rotator' (0x0000028E275D1C38) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+      "scale": "<Struct 'Vector' (0x0000028E275D1C38) {x: 1.000000, y: 1.000000, z: 1.000000}>"
+    },
+    {
+      "parent": "Zavodskaya15_3",
+      "name": "Joinery17F_Zavodskaya15_3",
+      "mesh": "/Game/Courtyard/SM_Joinery17F_6_d27b949c8.SM_Joinery17F_6_d27b949c8",
+      "room_slots": [],
+      "location": "<Struct 'Vector' (0x0000028E275D3AD8) {x: -2300.000000, y: 24500.000000, z: 0.000000}>",
+      "rotation": "<Struct 'Rotator' (0x0000028E275D3AD8) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+      "scale": "<Struct 'Vector' (0x0000028E275D3AD8) {x: 1.000000, y: 1.000000, z: 1.000000}>"
+    },
+    {
+      "parent": "Zavodskaya15_4",
+      "name": "Joinery17F_Zavodskaya15_4",
+      "mesh": "/Game/Courtyard/SM_Joinery17F_7_b5314e2c9.SM_Joinery17F_7_b5314e2c9",
+      "room_slots": [],
+      "location": "<Struct 'Vector' (0x0000028E275D14B8) {x: -2230.000000, y: 26709.000000, z: 0.000000}>",
+      "rotation": "<Struct 'Rotator' (0x0000028E275D14B8) {pitch: 0.000000, yaw: 0.000000, roll: 0.000000}>",
+      "scale": "<Struct 'Vector' (0x0000028E275D14B8) {x: 1.000000, y: 1.000000, z: 1.000000}>"
+    },
+    {
+      "parent": "Zavodskaya15_5",
+      "name": "Joinery17F_Zavodskaya15_5",
+      "mesh": "/Game/Courtyard/SM_Joinery17F_8_3132d62de.SM_Joinery17F_8_3132d62de",
+      "room_slots": [],
+      "location": "<Struct 'Vector' (0x0000028E275D1D28) {x: -4681.000000, y: 17300.000000, z: 0.000000}>",
+      "rotation": "<Struct 'Rotator' (0x0000028E275D1D28) {pitch: 0.000000, yaw: 180.000000, roll: -0.000000}>",
+      "scale": "<Struct 'Vector' (0x0000028E275D1D28) {x: 1.000000, y: 1.000000, z: 1.000000}>"
+    },
+    {
+      "parent": "Zavodskaya15_6",
+      "name": "Joinery17F_Zavodskaya15_6",
+      "mesh": "/Game/Courtyard/SM_Joinery17F_9_48189ff70.SM_Joinery17F_9_48189ff70",
+      "room_slots": [],
+      "location": "<Struct 'Vector' (0x0000028E275D01A8) {x: -4680.000000, y: 21180.000000, z: 0.000000}>",
+      "rotation": "<Struct 'Rotator' (0x0000028E275D01A8) {pitch: 0.000000, yaw: 180.000000, roll: -0.000000}>",
+      "scale": "<Struct 'Vector' (0x0000028E275D01A8) {x: 1.000000, y: 1.000000, z: 1.000000}>"
+    },
+    {
+      "parent": "Zavodskaya15_7",
+      "name": "Joinery17F_Zavodskaya15_7",
+      "mesh": "/Game/Courtyard/SM_Joinery17F_10_14e61a8ee.SM_Joinery17F_10_14e61a8ee",
+      "room_slots": [],
+      "location": "<Struct 'Vector' (0x0000028E275D2778) {x: -4680.000000, y: 26500.000000, z: 0.000000}>",
+      "rotation": "<Struct 'Rotator' (0x0000028E275D2778) {pitch: 0.000000, yaw: 180.000000, roll: -0.000000}>",
+      "scale": "<Struct 'Vector' (0x0000028E275D2778) {x: 1.000000, y: 1.000000, z: 1.000000}>"
+    }
+  ],
+  "room": "/Game/Surface/M_Room17F_40a3a34e8.M_Room17F_40a3a34e8"
+}
