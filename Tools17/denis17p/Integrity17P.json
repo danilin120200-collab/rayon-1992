@@ -1,0 +1,19 @@
+{
+  "minElbowOffsetl": [
+    16.92,
+    22.42
+  ],
+  "minElbowOffsetr": [
+    17.68,
+    22.89
+  ],
+  "maxAnkleDriftCm": 0.45903293171430815,
+  "hipDepthBeforeAfterCm": [
+    62.4,
+    46.91
+  ],
+  "brushPickupReturnOffsetCm": [
+    0.034560925719601725,
+    0.03200665235565769
+  ]
+}

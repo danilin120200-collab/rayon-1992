@@ -1,0 +1,337 @@
+{
+  "VektorOffice17P": {
+    "label": "WorksGate133",
+    "base": "SM_WorksGate15",
+    "layers": [
+      [
+        "Panel",
+        456,
+        684
+      ],
+      [
+        "Oxide",
+        624,
+        936
+      ],
+      [
+        "TempBrick09",
+        408,
+        612
+      ],
+      [
+        "Iron",
+        10372,
+        21312
+      ],
+      [
+        "VectorWorks133",
+        20,
+        30
+      ],
+      [
+        "Lamp",
+        120,
+        180
+      ],
+      [
+        "Wood",
+        544,
+        1080
+      ],
+      [
+        "Porcelain",
+        1146,
+        1836
+      ],
+      [
+        "Nickel",
+        392,
+        1044
+      ]
+    ],
+    "digest": "a15d5e42cd2d2a1a1067b019c118658f6c36bf1325074f3bd56444c661b978ec"
+  },
+  "Nina17P": {
+    "label": "Cashier15",
+    "base": "SM_Cast17C_Nina_Booth_b4e122d3c",
+    "layers": [
+      [
+        "TempBrick09",
+        168,
+        252
+      ],
+      [
+        "Panel",
+        72,
+        108
+      ],
+      [
+        "Oxide",
+        320,
+        636
+      ],
+      [
+        "Iron",
+        8378,
+        17544
+      ],
+      [
+        "Wood",
+        1360,
+        2352
+      ],
+      [
+        "RoomPaper11",
+        24,
+        36
+      ],
+      [
+        "RoomFit11",
+        24,
+        36
+      ],
+      [
+        "October",
+        4,
+        6
+      ],
+      [
+        "KioskKnit09",
+        11147,
+        63180
+      ],
+      [
+        "KioskHands09",
+        7224,
+        39072
+      ],
+      [
+        "Lamp",
+        72,
+        108
+      ],
+      [
+        "Smoke15",
+        4,
+        6
+      ],
+      [
+        "PorcelainSigns15",
+        12,
+        18
+      ]
+    ],
+    "digest": "4f1a9c15d5b7cbd26eb8089483e6558a8829279f0910c1f71fbf1a58f763dcfe"
+  },
+  "Meters17P": {
+    "label": "Forecourt15",
+    "base": "SM_Forecourt15",
+    "layers": [
+      [
+        "Oxide",
+        2860,
+        11316
+      ],
+      [
+        "Panel",
+        144,
+        216
+      ],
+      [
+        "Iron",
+        13912,
+        35256
+      ],
+      [
+        "Lamp",
+        192,
+        288
+      ],
+      [
+        "PorcelainSigns15",
+        56,
+        84
+      ],
+      [
+        "PantryPane",
+        16,
+        24
+      ]
+    ],
+    "digest": "d44d01cc40667d7b2714fae51e0f4521464a9abb9c8e721b305bdc6c0d5cfa48"
+  },
+  "Safety17P": {
+    "label": "PlantShell133",
+    "base": "SM_PlantShell15",
+    "layers": [
+      [
+        "Panel",
+        888,
+        1332
+      ],
+      [
+        "TempBrick09",
+        144,
+        216
+      ],
+      [
+        "Iron",
+        12104,
+        27672
+      ],
+      [
+        "Oxide",
+        1026,
+        2196
+      ],
+      [
+        "Lamp",
+        4608,
+        6912
+      ],
+      [
+        "VectorWorks133",
+        8,
+        12
+      ],
+      [
+        "Glass",
+        4176,
+        6264
+      ],
+      [
+        "Nickel",
+        738,
+        2052
+      ]
+    ],
+    "digest": "04e97712674a27d0fc05e2ecdfdb009c42219b96c4ad67264f9ef4ff9c2e44d1"
+  },
+  "Coats17P": {
+    "label": "Overalls",
+    "base": "SM_VectorClothes15",
+    "layers": [
+      [
+        "Oxide",
+        332,
+        744
+      ],
+      [
+        "Iron",
+        4992,
+        11952
+      ],
+      [
+        "Nickel",
+        4654,
+        11940
+      ],
+      [
+        "Wood",
+        832,
+        1956
+      ],
+      [
+        "VectorTwill15",
+        47538,
+        186240
+      ],
+      [
+        "VectorPrint15",
+        224,
+        336
+      ],
+      [
+        "FighterLeather09",
+        25768,
+        71856
+      ]
+    ],
+    "digest": "35867f2fff4fcab012989cef06a36243750c5e0bcdf0038766cef1d00f77cfa7"
+  },
+  "CapSergey17P": {
+    "label": "Kit17F_Sergeyhat",
+    "base": "SM_Kit17FSergeyhat",
+    "layers": [
+      [
+        "VectorTwill15",
+        3053,
+        10680
+      ],
+      [
+        "Nickel",
+        52,
+        132
+      ]
+    ],
+    "digest": "93485bfcd5b95c12df87d1114b1f64c02c8911fb0ff1e08d2cdd31573e88f0e9"
+  },
+  "CapAndrey17P": {
+    "label": "Kit17F_Andreyhat",
+    "base": "SM_Kit17FAndreyhat",
+    "layers": [
+      [
+        "VectorTwill15",
+        3053,
+        10680
+      ],
+      [
+        "Nickel",
+        52,
+        132
+      ]
+    ],
+    "digest": "0b241d6b23f7bfc64be1cd53c3fd1746b2b12a3570a09b0ecfd42147aab086af"
+  },
+  "CapYura17P": {
+    "label": "Kit17F_Yurahat",
+    "base": "SM_Kit17FYurahat",
+    "layers": [
+      [
+        "VectorTwill15",
+        3053,
+        10680
+      ],
+      [
+        "Nickel",
+        52,
+        132
+      ]
+    ],
+    "digest": "1e56ee9e34fb5f6b04b7f2430f112b40a8e1696082dc1924b29de784b2d1e461"
+  },
+  "CapGrigory17P": {
+    "label": "Kit17F_Grigoryhat",
+    "base": "SM_Kit17FGrigoryhat",
+    "layers": [
+      [
+        "VectorTwill15",
+        3053,
+        10680
+      ],
+      [
+        "Nickel",
+        52,
+        132
+      ]
+    ],
+    "digest": "8b32460d166869e79bf96a7747a96c4b60be6a8f2ccbfec03ea0fe8e458b2c05"
+  },
+  "CapNikolay17P": {
+    "label": "Kit17F_Nikolayhat",
+    "base": "SM_Kit17FNikolayhat",
+    "layers": [
+      [
+        "FighterCotton09",
+        2045,
+        8160
+      ],
+      [
+        "Nickel",
+        128,
+        336
+      ]
+    ],
+    "digest": "1e6766eb2957e105c31c0a044dbecf406750155c7e80136778e8512375bf6ed8"
+  }
+}

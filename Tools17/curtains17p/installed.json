@@ -1,0 +1,87 @@
+{
+  "EastWest09_164": {
+    "mesh": "/Game/Courtyard/SM_SplitWall17P.SM_SplitWall17P",
+    "removed": 212,
+    "profile": "NoCollision"
+  },
+  "Drape17P_Split136_Block2_141_0": {
+    "mesh": "/Game/Courtyard/SM_Curtains17P_00.SM_Curtains17P_00",
+    "windows": 8
+  },
+  "Drape17P_Split136_Block2_2_0": {
+    "mesh": "/Game/Courtyard/SM_Curtains17P_00.SM_Curtains17P_00",
+    "windows": 8
+  },
+  "Drape17P_Split136_Block2_5_0": {
+    "mesh": "/Game/Courtyard/SM_Curtains17P_00.SM_Curtains17P_00",
+    "windows": 8
+  },
+  "Drape17P_WestHomes134_0": {
+    "mesh": "/Game/Courtyard/SM_Curtains17P_01.SM_Curtains17P_01",
+    "windows": 23
+  },
+  "Drape17P_Split136_BlockSouth_140_0": {
+    "mesh": "/Game/Courtyard/SM_Curtains17P_02.SM_Curtains17P_02",
+    "windows": 8
+  },
+  "Drape17P_Split136_BlockSouth_3_0": {
+    "mesh": "/Game/Courtyard/SM_Curtains17P_02.SM_Curtains17P_02",
+    "windows": 8
+  },
+  "Drape17P_Split136_BlockSouth_6_0": {
+    "mesh": "/Game/Courtyard/SM_Curtains17P_02.SM_Curtains17P_02",
+    "windows": 8
+  },
+  "Drape17P_WestHomes134_2": {
+    "mesh": "/Game/Courtyard/SM_Curtains17P_02.SM_Curtains17P_02",
+    "windows": 8
+  },
+  "Drape17P_Split136_BlockWest_139_0": {
+    "mesh": "/Game/Courtyard/SM_Curtains17P_03.SM_Curtains17P_03",
+    "windows": 8
+  },
+  "Drape17P_Split136_BlockWest_1_0": {
+    "mesh": "/Game/Courtyard/SM_Curtains17P_03.SM_Curtains17P_03",
+    "windows": 8
+  },
+  "Drape17P_Split136_BlockWest_4_0": {
+    "mesh": "/Game/Courtyard/SM_Curtains17P_03.SM_Curtains17P_03",
+    "windows": 8
+  },
+  "Drape17P_WestHomes134_1": {
+    "mesh": "/Game/Courtyard/SM_Curtains17P_03.SM_Curtains17P_03",
+    "windows": 8
+  },
+  "Drape17P_Split136_NoSeven_0_0": {
+    "mesh": "/Game/Courtyard/SM_Curtains17P_04.SM_Curtains17P_04",
+    "windows": 8
+  },
+  "Drape17P_Zavodskaya15_1": {
+    "mesh": "/Game/Courtyard/SM_Curtains17P_05.SM_Curtains17P_05",
+    "windows": 2
+  },
+  "Drape17P_Zavodskaya15_2": {
+    "mesh": "/Game/Courtyard/SM_Curtains17P_06.SM_Curtains17P_06",
+    "windows": 2
+  },
+  "Drape17P_Zavodskaya15_3": {
+    "mesh": "/Game/Courtyard/SM_Curtains17P_07.SM_Curtains17P_07",
+    "windows": 2
+  },
+  "Drape17P_Zavodskaya15_4": {
+    "mesh": "/Game/Courtyard/SM_Curtains17P_08.SM_Curtains17P_08",
+    "windows": 2
+  },
+  "Drape17P_Zavodskaya15_5": {
+    "mesh": "/Game/Courtyard/SM_Curtains17P_09.SM_Curtains17P_09",
+    "windows": 2
+  },
+  "Drape17P_Zavodskaya15_6": {
+    "mesh": "/Game/Courtyard/SM_Curtains17P_10.SM_Curtains17P_10",
+    "windows": 2
+  },
+  "Drape17P_Zavodskaya15_7": {
+    "mesh": "/Game/Courtyard/SM_Curtains17P_11.SM_Curtains17P_11",
+    "windows": 2
+  }
+}

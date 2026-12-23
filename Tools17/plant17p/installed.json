@@ -1,0 +1,125 @@
+{
+  "WorksGate133": {
+    "mesh": "/Game/Courtyard/SM_VektorOffice17P.SM_VektorOffice17P",
+    "input": "a15d5e42cd2d2a1a1067b019c118658f6c36bf1325074f3bd56444c661b978ec",
+    "collision": "NoCollision",
+    "slots": [
+      "M_Panel",
+      "M_Oxide",
+      "M_TempBrick09",
+      "M_Iron",
+      "M_VectorWorks133",
+      "M_Lamp",
+      "M_Wood",
+      "M_Porcelain",
+      "M_Nickel"
+    ]
+  },
+  "Cashier15": {
+    "mesh": "/Game/Courtyard/SM_Nina17P.SM_Nina17P",
+    "input": "4f1a9c15d5b7cbd26eb8089483e6558a8829279f0910c1f71fbf1a58f763dcfe",
+    "collision": "NoCollision",
+    "slots": [
+      "M_TempBrick09",
+      "M_Yard13Paving",
+      "M_Oxide",
+      "M_Iron",
+      "M_Wood",
+      "M_RoomPaper11",
+      "M_RoomFit11",
+      "M_October",
+      "M_KioskKnit09",
+      "M_KioskHands09",
+      "M_Lamp",
+      "M_Smoke15",
+      "M_PorcelainSigns15"
+    ]
+  },
+  "Forecourt15": {
+    "mesh": "/Game/Courtyard/SM_Meters17P.SM_Meters17P",
+    "input": "d44d01cc40667d7b2714fae51e0f4521464a9abb9c8e721b305bdc6c0d5cfa48",
+    "collision": "NoCollision",
+    "slots": [
+      "M_Oxide",
+      "M_Yard13Paving",
+      "M_Iron",
+      "M_Lamp",
+      "M_PorcelainSigns15",
+      "M_PantryPane"
+    ]
+  },
+  "PlantShell133": {
+    "mesh": "/Game/Courtyard/SM_Safety17P.SM_Safety17P",
+    "input": "04e97712674a27d0fc05e2ecdfdb009c42219b96c4ad67264f9ef4ff9c2e44d1",
+    "collision": "NoCollision",
+    "slots": [
+      "M_Panel",
+      "M_TempBrick09",
+      "M_Iron",
+      "M_Oxide",
+      "M_Lamp",
+      "M_VectorWorks133",
+      "M_Glass",
+      "M_Nickel"
+    ]
+  },
+  "Overalls": {
+    "mesh": "/Game/Courtyard/SM_Coats17P.SM_Coats17P",
+    "input": "35867f2fff4fcab012989cef06a36243750c5e0bcdf0038766cef1d00f77cfa7",
+    "collision": "NoCollision",
+    "slots": [
+      "M_Oxide",
+      "M_Iron",
+      "M_Nickel",
+      "M_Wood",
+      "M_VectorTwill15",
+      "M_VectorPrint15",
+      "M_FighterLeather09"
+    ]
+  },
+  "Kit17F_Sergeyhat": {
+    "mesh": "/Game/Courtyard/SM_CapSergey17P.SM_CapSergey17P",
+    "input": "93485bfcd5b95c12df87d1114b1f64c02c8911fb0ff1e08d2cdd31573e88f0e9",
+    "collision": "NoCollision",
+    "slots": [
+      "M_VectorTwill15",
+      "M_Nickel"
+    ]
+  },
+  "Kit17F_Andreyhat": {
+    "mesh": "/Game/Courtyard/SM_CapAndrey17P.SM_CapAndrey17P",
+    "input": "0b241d6b23f7bfc64be1cd53c3fd1746b2b12a3570a09b0ecfd42147aab086af",
+    "collision": "NoCollision",
+    "slots": [
+      "M_VectorTwill15",
+      "M_Nickel"
+    ]
+  },
+  "Kit17F_Yurahat": {
+    "mesh": "/Game/Courtyard/SM_CapYura17P.SM_CapYura17P",
+    "input": "1e56ee9e34fb5f6b04b7f2430f112b40a8e1696082dc1924b29de784b2d1e461",
+    "collision": "NoCollision",
+    "slots": [
+      "M_VectorTwill15",
+      "M_Nickel"
+    ]
+  },
+  "Kit17F_Grigoryhat": {
+    "mesh": "/Game/Courtyard/SM_CapGrigory17P.SM_CapGrigory17P",
+    "input": "8b32460d166869e79bf96a7747a96c4b60be6a8f2ccbfec03ea0fe8e458b2c05",
+    "collision": "NoCollision",
+    "slots": [
+      "M_VectorTwill15",
+      "M_Nickel"
+    ]
+  },
+  "Kit17F_Nikolayhat": {
+    "mesh": "/Game/Courtyard/SM_CapNikolay17P.SM_CapNikolay17P",
+    "input": "1e6766eb2957e105c31c0a044dbecf406750155c7e80136778e8512375bf6ed8",
+    "collision": "NoCollision",
+    "slots": [
+      "M_FighterCotton09",
+      "M_Nickel"
+    ]
+  }
+}

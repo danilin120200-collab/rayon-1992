@@ -1,0 +1,185 @@
+{
+  "clips": {
+    "CrouchP": {
+      "path": "/Game/Motion17/A17_CrouchP",
+      "keys": 91,
+      "changedTracks": 64,
+      "maxSampledErrorDeg": 5e-05
+    },
+    "CrouchWalkP": {
+      "path": "/Game/Motion17/A17_CrouchWalkP",
+      "keys": 31,
+      "changedTracks": 64,
+      "maxSampledErrorDeg": 0.0003
+    },
+    "LowerP": {
+      "path": "/Game/Motion17/A17_LowerP",
+      "keys": 16,
+      "changedTracks": 64,
+      "maxSampledErrorDeg": 8e-05
+    },
+    "LowerWalkP": {
+      "path": "/Game/Motion17/A17_LowerWalkP",
+      "keys": 16,
+      "changedTracks": 64,
+      "maxSampledErrorDeg": 0.00011
+    },
+    "WashCP": {
+      "path": "/Game/Motion17/A17_WashCP",
+      "keys": 55,
+      "changedTracks": 64,
+      "maxSampledErrorDeg": 8e-05
+    },
+    "BrushCP": {
+      "path": "/Game/Motion17/A17_BrushCP",
+      "keys": 87,
+      "changedTracks": 64,
+      "maxSampledErrorDeg": 8e-05
+    },
+    "ThanksP": {
+      "path": "/Game/Motion17/A17_ThanksP",
+      "keys": 139,
+      "changedTracks": 64,
+      "maxSampledErrorDeg": 8e-05
+    },
+    "Gasp_Rest": {
+      "path": "/Game/Motion17/A17_Gasp_Rest",
+      "keys": 301,
+      "changedTracks": 6,
+      "maxSampledErrorDeg": 3e-05
+    },
+    "Gasp_Relaxed": {
+      "path": "/Game/Motion17/A17_Gasp_Relaxed",
+      "keys": 124,
+      "changedTracks": 6,
+      "maxSampledErrorDeg": 4e-05
+    },
+    "Gasp_Walk": {
+      "path": "/Game/Motion17/A17_Gasp_Walk",
+      "keys": 121,
+      "changedTracks": 6,
+      "maxSampledErrorDeg": 4e-05
+    }
+  },
+  "hair": {
+    "Hero": {
+      "path": "/Game/Cast/Wardrobe17/MI_GroomHero17P",
+      "scalars": {
+        "OpacityNear": [
+          1.32,
+          1.47
+        ],
+        "OpacityPowNear": [
+          0.76,
+          0.71
+        ],
+        "OpacityFar": [
+          2.0,
+          2.18
+        ],
+        "OpacityPowFar": [
+          0.5,
+          0.5
+        ],
+        "PixelDepthOffset": [
+          0.74,
+          0.15
+        ],
+        "HairRoughness": [
+          0.45,
+          0.59
+        ],
+        "RoughnessOverall": [
+          0.555,
+          0.68
+        ],
+        "Spec0": [
+          0.386,
+          0.235
+        ],
+        "Spec1": [
+          0.615,
+          0.405
+        ],
+        "hairRedness": [
+          0.115,
+          0.091
+        ],
+        "hairMelanin": [
+          0.76,
+          0.775
+        ],
+        "MelaninVariationFine": [
+          0.46,
+          0.32
+        ],
+        "WhiteAmount": [
+          0.041,
+          0.016
+        ]
+      }
+    },
+    "Neighbor": {
+      "path": "/Game/Cast/Wardrobe17/MI_GroomNeighbor17P",
+      "scalars": {
+        "OpacityNear": [
+          1.48,
+          1.53
+        ],
+        "OpacityPowNear": [
+          0.76,
+          0.71
+        ],
+        "OpacityFar": [
+          2.0,
+          2.45
+        ],
+        "OpacityPowFar": [
+          0.5,
+          0.49
+        ],
+        "PixelDepthOffset": [
+          0.74,
+          0.15
+        ],
+        "HairRoughness": [
+          0.45,
+          0.59
+        ],
+        "RoughnessOverall": [
+          0.555,
+          0.68
+        ],
+        "Spec0": [
+          0.386,
+          0.235
+        ],
+        "Spec1": [
+          0.615,
+          0.405
+        ],
+        "hairRedness": [
+          0.21,
+          0.17
+        ],
+        "hairMelanin": [
+          0.56,
+          0.53
+        ],
+        "MelaninVariationFine": [
+          0.46,
+          0.29
+        ],
+        "WhiteAmount": [
+          0.27,
+          0.106
+        ]
+      }
+    }
+  },
+  "spray": {
+    "count": 6,
+    "bursts": 3,
+    "location": "FACIAL_C_LipLower"
+  }
+}

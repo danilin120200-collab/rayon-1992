@@ -1,0 +1,106 @@
+{
+  "Sergey": {
+    "deltaDeg": 1.735,
+    "track": "hand_l",
+    "frame": 39,
+    "hand_r": [
+      0.41,
+      222
+    ],
+    "hand_l": [
+      0.69,
+      91
+    ],
+    "foot_r": [
+      0.0,
+      74
+    ],
+    "foot_l": [
+      0.0,
+      271
+    ],
+    "n": 291,
+    "contactMaxCm": {
+      "Sergeyl": 0.0,
+      "Sergeyr": 0.0
+    }
+  },
+  "Andrey": {
+    "deltaDeg": 1.599,
+    "track": "hand_r",
+    "frame": 19,
+    "hand_r": [
+      0.65,
+      69
+    ],
+    "hand_l": [
+      0.45,
+      146
+    ],
+    "foot_r": [
+      0.0,
+      12
+    ],
+    "foot_l": [
+      0.0,
+      287
+    ],
+    "n": 333,
+    "contactMaxCm": {
+      "Andreyl": 0.0,
+      "Andreyr": 0.0
+    }
+  },
+  "Yura": {
+    "deltaDeg": 1.787,
+    "track": "hand_l",
+    "frame": 341,
+    "hand_r": [
+      0.19,
+      94
+    ],
+    "hand_l": [
+      0.73,
+      510
+    ],
+    "foot_r": [
+      0.0,
+      304
+    ],
+    "foot_l": [
+      0.0,
+      317
+    ],
+    "n": 528,
+    "contactMaxCm": {
+      "Yural": 0.0,
+      "Yurar": 0.0
+    }
+  },
+  "Grigory": {
+    "deltaDeg": 3.237,
+    "track": "hand_r",
+    "frame": 159,
+    "hand_r": [
+      1.16,
+      82
+    ],
+    "hand_l": [
+      0.57,
+      239
+    ],
+    "foot_r": [
+      0.0,
+      5
+    ],
+    "foot_l": [
+      0.0,
+      118
+    ],
+    "n": 251,
+    "contactMaxCm": {
+      "Grigoryl": 0.0,
+      "Grigoryr": 0.0
+    }
+  }
+}

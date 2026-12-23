@@ -1,0 +1,84 @@
+{
+  "colliders": {
+    "count": 39,
+    "channel": "<CollisionChannel.ECC_WORLD_DYNAMIC: 1>",
+    "actors": [
+      "CityBlock14_37",
+      "Collision_6",
+      "Collision_7",
+      "Collision_8",
+      "Collision_10",
+      "Collision_11",
+      "Collision_12",
+      "Collision_14",
+      "Collision_15",
+      "Collision_16",
+      "Collision_18",
+      "Collision_19",
+      "Collision_20",
+      "Collision_223",
+      "Collision_224",
+      "Collision_225",
+      "Collision_227",
+      "Collision_228",
+      "Collision_229",
+      "Collision_231",
+      "Collision_232",
+      "Collision_233",
+      "PlantBlock133_51",
+      "PlantBlock133_52",
+      "PlantBlock133_53",
+      "PlantBlock133_55",
+      "PlantBlock133_56",
+      "PlantBlock133_57",
+      "PlantBlock133_59",
+      "PlantBlock133_60",
+      "PlantBlock133_61",
+      "CityHull15_6",
+      "CityHull15_98",
+      "CityHull15_101",
+      "CityHull15_104",
+      "CityHull15_107",
+      "CityHull15_110",
+      "CityHull15_113",
+      "CityHull15_116"
+    ]
+  },
+  "meshes": {
+    "Gear17P": "952339622450da9c45edcc7cfb1efbb95ba7e1f6aa0f4a1822b81e916df6d5b4",
+    "Shell17P": "7c70ae748ea6e2afc3b3ab4878cd3860d45eac7ddd366b7ffb906414bdfcb667",
+    "FlankL17P": "27d3157e3e98e1edc84435a52169625b19b3c8acd6a04b430ca36f117a6a105b"
+  },
+  "clips": {
+    "DriverC": [
+      60,
+      30,
+      8,
+      0.0
+    ],
+    "RadioC": [
+      17,
+      30,
+      8,
+      0.0
+    ],
+    "BoardC": [
+      60,
+      60,
+      8,
+      0.0
+    ],
+    "BoardRC": [
+      60,
+      60,
+      8,
+      0.0
+    ],
+    "ShiftP": [
+      359,
+      30,
+      64,
+      0.0
+    ]
+  }
+}

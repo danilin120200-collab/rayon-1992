@@ -1,0 +1,238 @@
+{
+  "Gasp_Rest": {
+    "deltaDeg": 1.951,
+    "track": "pinky_01_r",
+    "frame": 84,
+    "hand_r": [
+      0.29,
+      166
+    ],
+    "hand_l": [
+      0.29,
+      40
+    ],
+    "foot_r": [
+      0.05,
+      42
+    ],
+    "foot_l": [
+      0.07,
+      139
+    ],
+    "n": 300,
+    "contactMaxCm": {}
+  },
+  "Gasp_Walk": {
+    "deltaDeg": 22.267,
+    "track": "ball_r",
+    "frame": 33,
+    "hand_r": [
+      5.13,
+      52
+    ],
+    "hand_l": [
+      4.64,
+      37
+    ],
+    "foot_r": [
+      11.87,
+      100
+    ],
+    "foot_l": [
+      11.93,
+      55
+    ],
+    "n": 120,
+    "contactMaxCm": {}
+  },
+  "Gasp_Relaxed": {
+    "deltaDeg": 19.653,
+    "track": "foot_l",
+    "frame": 79,
+    "hand_r": [
+      3.98,
+      74
+    ],
+    "hand_l": [
+      5.54,
+      7
+    ],
+    "foot_r": [
+      10.8,
+      102
+    ],
+    "foot_l": [
+      10.5,
+      26
+    ],
+    "n": 123,
+    "contactMaxCm": {}
+  },
+  "CrouchP": {
+    "deltaDeg": 0.064,
+    "track": "upperarm_r",
+    "frame": 90,
+    "hand_r": [
+      0.04,
+      42
+    ],
+    "hand_l": [
+      0.04,
+      42
+    ],
+    "foot_r": [
+      0.0,
+      9
+    ],
+    "foot_l": [
+      0.0,
+      3
+    ],
+    "n": 90,
+    "contactMaxCm": {
+      "sleeve": 0.0
+    }
+  },
+  "LowerP": {
+    "deltaDeg": 11.543,
+    "track": "calf_l",
+    "frame": 3,
+    "hand_r": [
+      3.78,
+      7
+    ],
+    "hand_l": [
+      3.83,
+      7
+    ],
+    "foot_r": [
+      0.01,
+      8
+    ],
+    "foot_l": [
+      0.05,
+      8
+    ],
+    "n": 15,
+    "contactMaxCm": {}
+  },
+  "CrouchWalkP": {
+    "deltaDeg": 11.3,
+    "track": "lowerarm_l",
+    "frame": 30,
+    "hand_r": [
+      1.98,
+      26
+    ],
+    "hand_l": [
+      1.98,
+      11
+    ],
+    "foot_r": [
+      6.15,
+      9
+    ],
+    "foot_l": [
+      6.15,
+      24
+    ],
+    "n": 30,
+    "contactMaxCm": {
+      "sleeve": 0.0
+    }
+  },
+  "LowerWalkP": {
+    "deltaDeg": 10.356,
+    "track": "calf_r",
+    "frame": 4,
+    "hand_r": [
+      4.16,
+      6
+    ],
+    "hand_l": [
+      4.07,
+      7
+    ],
+    "foot_r": [
+      2.42,
+      12
+    ],
+    "foot_l": [
+      4.14,
+      12
+    ],
+    "n": 15,
+    "contactMaxCm": {}
+  },
+  "WashCP": {
+    "deltaDeg": 36.208,
+    "track": "hand_r",
+    "frame": 15,
+    "hand_r": [
+      13.09,
+      6
+    ],
+    "hand_l": [
+      9.75,
+      21
+    ],
+    "foot_r": [
+      0.0,
+      4
+    ],
+    "foot_l": [
+      0.0,
+      7
+    ],
+    "n": 54,
+    "contactMaxCm": {
+      "cheek": 0.0
+    }
+  },
+  "BrushCP": {
+    "deltaDeg": 30.097,
+    "track": "pinky_02_l",
+    "frame": 74,
+    "hand_r": [
+      13.52,
+      65
+    ],
+    "hand_l": [
+      8.71,
+      75
+    ],
+    "foot_r": [
+      0.0,
+      78
+    ],
+    "foot_l": [
+      0.0,
+      78
+    ],
+    "n": 86,
+    "contactMaxCm": {}
+  },
+  "ThanksP": {
+    "deltaDeg": 0.48,
+    "track": "upperarm_r",
+    "frame": 37,
+    "hand_r": [
+      0.26,
+      107
+    ],
+    "hand_l": [
+      0.2,
+      69
+    ],
+    "foot_r": [
+      0.0,
+      78
+    ],
+    "foot_l": [
+      0.0,
+      34
+    ],
+    "n": 138,
+    "contactMaxCm": {}
+  }
+}

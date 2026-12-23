@@ -1,0 +1,50 @@
+{
+  "Crank150L": {
+    "radius_cm": 20.2,
+    "frames": 292,
+    "F_max_cm": 1.5,
+    "P_max_cm": 0.0
+  },
+  "Crank150R": {
+    "radius_cm": 22.6,
+    "frames": 292,
+    "F_max_cm": 3.9,
+    "P_max_cm": 0.0
+  },
+  "Crank151L": {
+    "radius_cm": 21.8,
+    "frames": 334,
+    "F_max_cm": 3.1,
+    "P_max_cm": 0.0
+  },
+  "Crank151R": {
+    "radius_cm": 24.6,
+    "frames": 334,
+    "F_max_cm": 5.9,
+    "P_max_cm": 0.0
+  },
+  "Crank152L": {
+    "radius_cm": 26.8,
+    "frames": 529,
+    "F_max_cm": 8.1,
+    "P_max_cm": 0.0
+  },
+  "Crank152R": {
+    "radius_cm": 19.7,
+    "frames": 529,
+    "F_max_cm": 1.0,
+    "P_max_cm": 0.0
+  },
+  "Crank153L": {
+    "radius_cm": 19.9,
+    "frames": 252,
+    "F_max_cm": 1.2,
+    "P_max_cm": 0.0
+  },
+  "Crank153R": {
+    "radius_cm": 23.6,
+    "frames": 252,
+    "F_max_cm": 4.9,
+    "P_max_cm": 0.0
+  }
+}
