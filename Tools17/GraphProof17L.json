@@ -1,0 +1,10 @@
+{
+  "graph": "/Game/Logic/BP_YardDriver17",
+  "before": "fe88366e558d854b5857f4482725c4695f393fb9b178c90e1d62c45044b8e117",
+  "after": "2e27d9bc6b50ed267aebab74076e0da3501968f1cf00f3507ea7a4cae833a3cc",
+  "allowedChange": "(and (`/Game/Logic/BP_BlockHUD.Washing134` _asbp_block_hud) (< (`/Game/Logic/BP_BlockHUD.WashTime134` _asbp_block_hud) 4.2))",
+  "count": 3,
+  "bindingsMatched": 220,
+  "otherLinesMatched": 845,
+  "originalFacePreserved": true
+}
