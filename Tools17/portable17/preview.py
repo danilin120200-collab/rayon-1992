@@ -53,7 +53,7 @@ REQUIRED = {
     "Rayon1992/Content/MetaHumans/VictorEpic132/Body/SKM_VictorEpic132_BodyMesh.uasset",
     "Rayon1992/Content/MetaHumans/VictorEpic132/Face/SKM_VictorEpic132_FaceMesh.uasset",
     "Rayon1992/Content/Logic/BP_YardDriver17.uasset",
-    "Rayon1992/Content/Cast/Wardrobe17/SK_Training17.uasset",
+    "Rayon1992/Content/Cast/Wardrobe17/SK_Training17B.uasset",
     "Rayon1992/Content/Motion17/BS_Sample17.uasset",
     "Rayon1992/Content/Motion17/A17_Gasp_Walk.uasset",
     "Rayon1992/Content/Motion17/A17_Gasp_Run.uasset",

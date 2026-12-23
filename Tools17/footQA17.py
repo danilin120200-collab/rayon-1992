@@ -4,7 +4,7 @@
     python -B work/footQA17.py path/to/run.log --details --band 0.5 0.75
 
 The two vectors after each marker are world-space foot_l and foot_r sockets
-in cm. The logger is gated by HeroValid17, Photo, Pace16 > 120 and now < 10.
+in cm. The logger is gated by HeroValid17, Photo, a speed threshold and a short time window.
 An observation is not necessarily a game frame. No conversion to cm/s.
 """
 import argparse
@@ -201,9 +201,9 @@ def main():
         except OSError as error:
             reports.append(dict(log=str(path), status="unreadable", error=str(error)))
     output = {"units": "cm per observation pair or per low-ankle window",
-              "scope": "HeroValid17, Photo, Pace16 > 120, now < 10. World-space ankle sockets only.",
+              "scope": "HeroValid17, Photo, A: Pace16 > 120, now < 10. B: Pace16 > 14, now < 14. World-space ankle sockets only.",
               "limits": "Height-selected windows do not establish ground contact or sole slip. "
-                        "Unlogged gaps may remain. No sample clock, speed or gait phase. Null means insufficient data.",
+                        "Unlogged gaps may remain. This proxy uses no sample clock, speed or gait phase. Null means insufficient data.",
               "split_3d_cm": args.jump, "logs": reports}
     print(json.dumps(output, indent=2, allow_nan=False))
     return 2 if any(r["status"] == "unreadable" for r in reports) else 0

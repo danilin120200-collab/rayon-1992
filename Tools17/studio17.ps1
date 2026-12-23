@@ -1,4 +1,4 @@
-param([string]$Task='edit',[string]$Name='17',[string]$Mode='Workout',[int]$Width=1920,[int]$Height=1080,[int]$Length=45,[int]$FPS=30)
+param([string]$Task='edit',[string]$Name='17',[string]$Mode='Workout',[int]$Width=1920,[int]$Height=1080,[int]$Length=45,[int]$FPS=30,[switch]$Iterative)
 $ErrorActionPreference='Stop'
 [Console]::OutputEncoding=[Text.Encoding]::UTF8
 $loc=(Split-Path $PSScriptRoot -Parent)
@@ -31,6 +31,7 @@ $maps=if($Name -eq '16qa'){'/Game/Street/Block+/Game/Street/RefStand'}else{'/Gam
 if ($Task -in 'edit','cook') {
  $params=if($Task -eq 'edit'){"-run=pythonscript -script=$w\assemble17.py -userdir=$pr\Saved\Studio17 -NoShaderCompile -DDC=(Local) -NoAssetRegistryCache"}else{"-userdir=$pr\Saved\Bakery -DDC=(Local,InstalledEnginePak) -DisablePlugins=MetaHumanCharacter,ChaosVehiclesPlugin -run=cook -targetplatform=Windows -Map=$maps -NoZenStore -NoLoadingScreen -NoShaderWorkerDebug -NoAsyncLoadingThread -NoScreenMessages -CookCultures=en+ru -SkipCookingEditorContent"}
  $params="$prj $params -unattended -NoSound -nosplash -nop4 -NoLiveCoding -NullRHI -LocalDataCachePath=$loc\Rayon1992\DerivedDataCache -NoCrashDialog -NoCrashReportClient -NoLogTimes -abslog=$log -stdout -fullstdoutlogoutput -NoAutoSDK -NoZenAutoLaunch -NoUba -NoSteam -NoHangDetection -NoTimeout -NoPythonPipInstall"
+ if($Task -eq 'cook' -and $Iterative){$params+=" -legacyiterative"}
  Run-Quiet "$ue\Binaries\Win64\UnrealEditor-Cmd.exe" "$ue\Binaries\Win64" $params "$w\$Task$Name"
  Get-Content $log -Tail 6
  if ($Task -ne 'cook' -or $Name -eq '16qa') {return}
