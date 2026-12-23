@@ -1,0 +1,506 @@
+{
+  "DriverC": {
+    "deltaDeg": 1.387,
+    "track": "hand_r",
+    "frame": 60,
+    "hand_r": [
+      0.34,
+      8
+    ],
+    "hand_l": [
+      0.34,
+      2
+    ],
+    "foot_r": [
+      0.0,
+      1
+    ],
+    "foot_l": [
+      0.0,
+      1
+    ],
+    "n": 60,
+    "contactMaxCm": {
+      "rim": 0.0
+    }
+  },
+  "RadioC": {
+    "deltaDeg": 16.992,
+    "track": "index_02_r",
+    "frame": 14,
+    "hand_r": [
+      5.76,
+      15
+    ],
+    "hand_l": [
+      0.0,
+      2
+    ],
+    "foot_r": [
+      0.0,
+      1
+    ],
+    "foot_l": [
+      0.0,
+      1
+    ],
+    "n": 17,
+    "contactMaxCm": {
+      "rim": 0.0,
+      "radioPath": 0.0,
+      "fmPad": 0.0
+    }
+  },
+  "WashC": {
+    "deltaDeg": 29.04,
+    "track": "hand_r",
+    "frame": 15,
+    "hand_r": [
+      14.25,
+      6
+    ],
+    "hand_l": [
+      10.15,
+      7
+    ],
+    "foot_r": [
+      0.0,
+      54
+    ],
+    "foot_l": [
+      0.0,
+      10
+    ],
+    "n": 54,
+    "contactMaxCm": {
+      "tap": 0.086,
+      "basin": 0.251,
+      "cheek": 0.0,
+      "cup": 0.0
+    }
+  },
+  "BrushC": {
+    "deltaDeg": 23.452,
+    "track": "pinky_02_l",
+    "frame": 74,
+    "hand_r": [
+      14.56,
+      64
+    ],
+    "hand_l": [
+      11.58,
+      78
+    ],
+    "foot_r": [
+      0.0,
+      85
+    ],
+    "foot_l": [
+      0.0,
+      80
+    ],
+    "n": 86,
+    "contactMaxCm": {
+      "cup": 0.0,
+      "brush": 0.0,
+      "tap": 0.0
+    }
+  },
+  "RefuelC": {
+    "deltaDeg": 3.385,
+    "track": "upperarm_r",
+    "frame": 32,
+    "hand_r": [
+      1.72,
+      160
+    ],
+    "hand_l": [
+      1.73,
+      174
+    ],
+    "foot_r": [
+      0.0,
+      93
+    ],
+    "foot_l": [
+      0.0,
+      113
+    ],
+    "n": 192,
+    "contactMaxCm": {
+      "fender": 0.0,
+      "nozzle": 0.0
+    }
+  },
+  "VaultC": {
+    "deltaDeg": 32.019,
+    "track": "lowerarm_r",
+    "frame": 1,
+    "hand_r": [
+      13.66,
+      2
+    ],
+    "hand_l": [
+      13.19,
+      2
+    ],
+    "foot_r": [
+      8.76,
+      26
+    ],
+    "foot_l": [
+      8.93,
+      13
+    ],
+    "n": 30,
+    "contactMaxCm": {
+      "ledge": 0.447
+    }
+  },
+  "ClimbC": {
+    "deltaDeg": 38.393,
+    "track": "lowerarm_r",
+    "frame": 1,
+    "hand_r": [
+      24.03,
+      3
+    ],
+    "hand_l": [
+      23.32,
+      3
+    ],
+    "foot_r": [
+      8.76,
+      26
+    ],
+    "foot_l": [
+      9.02,
+      13
+    ],
+    "n": 30,
+    "contactMaxCm": {
+      "ledge": 0.0
+    }
+  },
+  "JumpC": {
+    "deltaDeg": 17.25,
+    "track": "upperarm_r",
+    "frame": 8,
+    "hand_r": [
+      12.09,
+      7
+    ],
+    "hand_l": [
+      4.39,
+      7
+    ],
+    "foot_r": [
+      4.33,
+      8
+    ],
+    "foot_l": [
+      4.63,
+      8
+    ],
+    "n": 12,
+    "contactMaxCm": {}
+  },
+  "FallC": {
+    "deltaDeg": 15.789,
+    "track": "lowerarm_r",
+    "frame": 8,
+    "hand_r": [
+      10.98,
+      5
+    ],
+    "hand_l": [
+      3.87,
+      5
+    ],
+    "foot_r": [
+      4.69,
+      7
+    ],
+    "foot_l": [
+      5.01,
+      7
+    ],
+    "n": 12,
+    "contactMaxCm": {}
+  },
+  "LandC": {
+    "deltaDeg": 14.75,
+    "track": "lowerarm_r",
+    "frame": 7,
+    "hand_r": [
+      1.68,
+      8
+    ],
+    "hand_l": [
+      2.19,
+      1
+    ],
+    "foot_r": [
+      0.0,
+      2
+    ],
+    "foot_l": [
+      0.0,
+      8
+    ],
+    "n": 9,
+    "contactMaxCm": {}
+  },
+  "BenchC": {
+    "deltaDeg": 7.108,
+    "track": "lowerarm_r",
+    "frame": 9,
+    "hand_r": [
+      2.33,
+      10
+    ],
+    "hand_l": [
+      2.7,
+      10
+    ],
+    "foot_r": [
+      1.56,
+      30
+    ],
+    "foot_l": [
+      1.56,
+      30
+    ],
+    "n": 30,
+    "contactMaxCm": {
+      "thigh": 0.0
+    }
+  },
+  "SofaC": {
+    "deltaDeg": 7.058,
+    "track": "lowerarm_r",
+    "frame": 9,
+    "hand_r": [
+      2.26,
+      10
+    ],
+    "hand_l": [
+      2.63,
+      9
+    ],
+    "foot_r": [
+      1.56,
+      30
+    ],
+    "foot_l": [
+      1.56,
+      30
+    ],
+    "n": 30,
+    "contactMaxCm": {
+      "thigh": 0.0
+    }
+  },
+  "BoardC": {
+    "deltaDeg": 35.682,
+    "track": "lowerarm_l",
+    "frame": 57,
+    "hand_r": [
+      4.03,
+      16
+    ],
+    "hand_l": [
+      10.85,
+      57
+    ],
+    "foot_r": [
+      6.19,
+      25
+    ],
+    "foot_l": [
+      8.41,
+      36
+    ],
+    "n": 60,
+    "contactMaxCm": {
+      "rim": 0.0,
+      "door": 2.68
+    }
+  },
+  "BoardRC": {
+    "deltaDeg": 41.43,
+    "track": "lowerarm_r",
+    "frame": 49,
+    "hand_r": [
+      10.64,
+      6
+    ],
+    "hand_l": [
+      3.8,
+      16
+    ],
+    "foot_r": [
+      8.91,
+      36
+    ],
+    "foot_l": [
+      5.88,
+      24
+    ],
+    "n": 60,
+    "contactMaxCm": {
+      "rim": 0.0,
+      "door": 0.48
+    }
+  },
+  "CrouchC": {
+    "deltaDeg": 0.113,
+    "track": "lowerarm_r",
+    "frame": 49,
+    "hand_r": [
+      0.06,
+      1
+    ],
+    "hand_l": [
+      0.06,
+      1
+    ],
+    "foot_r": [
+      0.0,
+      83
+    ],
+    "foot_l": [
+      0.0,
+      54
+    ],
+    "n": 90,
+    "contactMaxCm": {
+      "crouch": 0.0
+    }
+  },
+  "CrouchWalkC": {
+    "deltaDeg": 9.772,
+    "track": "upperarm_l",
+    "frame": 30,
+    "hand_r": [
+      1.87,
+      28
+    ],
+    "hand_l": [
+      1.87,
+      13
+    ],
+    "foot_r": [
+      6.15,
+      9
+    ],
+    "foot_l": [
+      6.15,
+      24
+    ],
+    "n": 30,
+    "contactMaxCm": {
+      "crouch": 0.0
+    }
+  },
+  "GiveC": {
+    "deltaDeg": 17.647,
+    "track": "lowerarm_r",
+    "frame": 5,
+    "hand_r": [
+      8.15,
+      18
+    ],
+    "hand_l": [
+      1.47,
+      5
+    ],
+    "foot_r": [
+      0.0,
+      16
+    ],
+    "foot_l": [
+      0.0,
+      23
+    ],
+    "n": 26,
+    "contactMaxCm": {
+      "Give": 0.0
+    }
+  },
+  "TakeC": {
+    "deltaDeg": 19.939,
+    "track": "lowerarm_r",
+    "frame": 4,
+    "hand_r": [
+      9.92,
+      6
+    ],
+    "hand_l": [
+      1.38,
+      5
+    ],
+    "foot_r": [
+      0.0,
+      24
+    ],
+    "foot_l": [
+      0.0,
+      2
+    ],
+    "n": 60,
+    "contactMaxCm": {
+      "Take": 0.0
+    }
+  },
+  "BuyC": {
+    "deltaDeg": 17.417,
+    "track": "lowerarm_r",
+    "frame": 4,
+    "hand_r": [
+      11.69,
+      7
+    ],
+    "hand_l": [
+      1.87,
+      5
+    ],
+    "foot_r": [
+      0.0,
+      16
+    ],
+    "foot_l": [
+      0.0,
+      23
+    ],
+    "n": 26,
+    "contactMaxCm": {
+      "Buy": 0.0
+    }
+  },
+  "ReturnC": {
+    "deltaDeg": 16.257,
+    "track": "lowerarm_r",
+    "frame": 5,
+    "hand_r": [
+      8.44,
+      18
+    ],
+    "hand_l": [
+      1.87,
+      5
+    ],
+    "foot_r": [
+      0.0,
+      16
+    ],
+    "foot_l": [
+      0.0,
+      23
+    ],
+    "n": 26,
+    "contactMaxCm": {
+      "Return": 0.0
+    }
+  }
+}

@@ -1,0 +1,222 @@
+{
+  "DriverC": {
+    "asset": "/Game/Motion17/A17_DriverC",
+    "rate": 30,
+    "frames": 60,
+    "seconds": 2.0,
+    "rotationDeltaMaxDeg": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "RadioC": {
+    "asset": "/Game/Motion17/A17_RadioC",
+    "rate": 30,
+    "frames": 17,
+    "seconds": 0.56667,
+    "rotationDeltaMaxDeg": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "WashC": {
+    "asset": "/Game/Motion17/A17_WashC",
+    "rate": 30,
+    "frames": 54,
+    "seconds": 1.8,
+    "rotationDeltaMaxDeg": [
+      0.0001,
+      0.0001,
+      0.0001
+    ]
+  },
+  "BrushC": {
+    "asset": "/Game/Motion17/A17_BrushC",
+    "rate": 30,
+    "frames": 86,
+    "seconds": 2.86667,
+    "rotationDeltaMaxDeg": [
+      0.0001,
+      0.0001,
+      0.0001
+    ]
+  },
+  "RefuelC": {
+    "asset": "/Game/Motion17/A17_RefuelC",
+    "rate": 30,
+    "frames": 192,
+    "seconds": 6.4,
+    "rotationDeltaMaxDeg": [
+      0.0001,
+      0.0001,
+      0.0001
+    ]
+  },
+  "VaultC": {
+    "asset": "/Game/Motion17/A17_VaultC",
+    "rate": 30,
+    "frames": 30,
+    "seconds": 1.0,
+    "rotationDeltaMaxDeg": [
+      0.0001,
+      0.0001,
+      0.0001
+    ]
+  },
+  "ClimbC": {
+    "asset": "/Game/Motion17/A17_ClimbC",
+    "rate": 30,
+    "frames": 30,
+    "seconds": 1.0,
+    "rotationDeltaMaxDeg": [
+      0.0001,
+      0.0001,
+      0.0001
+    ]
+  },
+  "JumpC": {
+    "asset": "/Game/Motion17/A17_JumpC",
+    "rate": 30,
+    "frames": 12,
+    "seconds": 0.4,
+    "rotationDeltaMaxDeg": [
+      0.0001,
+      0.0001,
+      0.0001
+    ]
+  },
+  "FallC": {
+    "asset": "/Game/Motion17/A17_FallC",
+    "rate": 30,
+    "frames": 12,
+    "seconds": 0.4,
+    "rotationDeltaMaxDeg": [
+      0.0001,
+      0.0001,
+      0.0001
+    ]
+  },
+  "LandC": {
+    "asset": "/Game/Motion17/A17_LandC",
+    "rate": 30,
+    "frames": 9,
+    "seconds": 0.3,
+    "rotationDeltaMaxDeg": [
+      0.0001,
+      0.0001,
+      0.0001
+    ]
+  },
+  "BenchC": {
+    "asset": "/Game/Motion17/A17_BenchC",
+    "rate": 30,
+    "frames": 30,
+    "seconds": 1.0,
+    "rotationDeltaMaxDeg": [
+      0.0001,
+      0.0009,
+      0.0002
+    ]
+  },
+  "SofaC": {
+    "asset": "/Game/Motion17/A17_SofaC",
+    "rate": 30,
+    "frames": 30,
+    "seconds": 1.0,
+    "rotationDeltaMaxDeg": [
+      0.0001,
+      0.0009,
+      0.0002
+    ]
+  },
+  "BoardC": {
+    "asset": "/Game/Motion17/A17_BoardC",
+    "rate": 60,
+    "frames": 60,
+    "seconds": 1.0,
+    "rotationDeltaMaxDeg": [
+      0.0001,
+      0.0002,
+      0.0
+    ]
+  },
+  "BoardRC": {
+    "asset": "/Game/Motion17/A17_BoardRC",
+    "rate": 60,
+    "frames": 60,
+    "seconds": 1.0,
+    "rotationDeltaMaxDeg": [
+      0.0001,
+      0.0002,
+      0.0
+    ]
+  },
+  "CrouchC": {
+    "asset": "/Game/Motion17/A17_CrouchC",
+    "rate": 30,
+    "frames": 90,
+    "seconds": 3.0,
+    "rotationDeltaMaxDeg": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "CrouchWalkC": {
+    "asset": "/Game/Motion17/A17_CrouchWalkC",
+    "rate": 30,
+    "frames": 30,
+    "seconds": 1.0,
+    "rotationDeltaMaxDeg": [
+      0.0,
+      0.0001,
+      0.0
+    ]
+  },
+  "GiveC": {
+    "asset": "/Game/Motion17/A17_GiveC",
+    "rate": 30,
+    "frames": 26,
+    "seconds": 0.86667,
+    "rotationDeltaMaxDeg": [
+      0.0001,
+      0.0001,
+      0.0001
+    ]
+  },
+  "TakeC": {
+    "asset": "/Game/Motion17/A17_TakeC",
+    "rate": 30,
+    "frames": 60,
+    "seconds": 2.0,
+    "rotationDeltaMaxDeg": [
+      0.0001,
+      0.0001,
+      0.0001
+    ]
+  },
+  "BuyC": {
+    "asset": "/Game/Motion17/A17_BuyC",
+    "rate": 30,
+    "frames": 26,
+    "seconds": 0.86667,
+    "rotationDeltaMaxDeg": [
+      0.0001,
+      0.0001,
+      0.0001
+    ]
+  },
+  "ReturnC": {
+    "asset": "/Game/Motion17/A17_ReturnC",
+    "rate": 30,
+    "frames": 26,
+    "seconds": 0.86667,
+    "rotationDeltaMaxDeg": [
+      0.0001,
+      0.0001,
+      0.0001
+    ]
+  }
+}

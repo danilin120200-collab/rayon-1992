@@ -1,0 +1,1668 @@
+{
+  "Cast17C_Galina_Window": {
+    "label": "Market_10",
+    "original": "SM_Market134",
+    "who": "Galina",
+    "layers": [
+      [
+        "Panel",
+        24,
+        36
+      ],
+      [
+        "Oxide",
+        3496,
+        5304
+      ],
+      [
+        "Wood",
+        2732,
+        4098
+      ],
+      [
+        "Iron",
+        65697,
+        150708
+      ],
+      [
+        "Pantry",
+        3696,
+        5574
+      ],
+      [
+        "PantryPane",
+        8,
+        12
+      ],
+      [
+        "Milk",
+        4,
+        6
+      ],
+      [
+        "Lamp",
+        144,
+        216
+      ],
+      [
+        "KioskCard10",
+        29,
+        78
+      ],
+      [
+        "KioskKnit09",
+        11147,
+        63180
+      ],
+      [
+        "KioskHands09",
+        7224,
+        39072
+      ],
+      [
+        "Nickel",
+        400,
+        672
+      ],
+      [
+        "Porcelain",
+        290,
+        828
+      ],
+      [
+        "Store",
+        4,
+        6
+      ],
+      [
+        "Cloth",
+        1600,
+        2880
+      ],
+      [
+        "Page",
+        4,
+        6
+      ]
+    ],
+    "sha256": "31b98ecd34013227a2ef9c785b9e33850441c881d0826b2d50687f981e877a5f"
+  },
+  "Cast17C_Galina_Head": {
+    "label": "Galina_136",
+    "original": "SM_Galina134",
+    "who": "Galina",
+    "layers": [
+      [
+        "KioskFace09",
+        7681,
+        43608
+      ],
+      [
+        "KioskEyes09",
+        444,
+        2640
+      ],
+      [
+        "KioskPrint09",
+        2585,
+        14412
+      ],
+      [
+        "KioskKnit09",
+        6412,
+        32712
+      ],
+      [
+        "Iron",
+        1506,
+        8244
+      ]
+    ],
+    "sha256": "aeaf8a14600d88cd55ba653c7d702009d48a62ba922f7e770ddc6f6b19f9e998"
+  },
+  "Cast17C_Boris_Body": {
+    "label": "Boris09Body_180",
+    "original": "SM_Boris09Body09",
+    "who": "Boris",
+    "layers": [
+      [
+        "FighterSkin09",
+        1305,
+        7392
+      ],
+      [
+        "FighterCotton09",
+        10527,
+        41556
+      ],
+      [
+        "FighterLace09",
+        1872,
+        4680
+      ]
+    ],
+    "sha256": "2a171b4413aa7fea0ebc4e905a1d06ba5fb987343c3544a61110f2a368b51612"
+  },
+  "Cast17C_Boris_Head": {
+    "label": "Boris09Head_181",
+    "original": "SM_Boris09Head09",
+    "who": "Boris",
+    "layers": [
+      [
+        "FighterFaceA09",
+        7934,
+        44796
+      ],
+      [
+        "FighterEye09",
+        444,
+        2640
+      ],
+      [
+        "FighterLace09",
+        5134,
+        6318
+      ],
+      [
+        "FighterLeather09",
+        4442,
+        17412
+      ]
+    ],
+    "sha256": "46ec5680a93b6e4f05a92dee00451b31f1793da2d1420dd20b7c04cd6daee536"
+  },
+  "Cast17C_Boris_UpperL": {
+    "label": "Boris09UpperL_182",
+    "original": "SM_Boris09UpperL09",
+    "who": "Boris",
+    "layers": [
+      [
+        "FighterSkin09",
+        756,
+        4212
+      ]
+    ],
+    "sha256": "d11d79f674d60217e46af6338013ba142fe22b8512e77164b5ab0de0aa1e5abd"
+  },
+  "Cast17C_Boris_GuardL": {
+    "label": "Boris09GuardL_183",
+    "original": "SM_Boris09GuardL09",
+    "who": "Boris",
+    "layers": [
+      [
+        "FighterSkin09",
+        437,
+        2376
+      ],
+      [
+        "FighterLeather09",
+        2078,
+        8580
+      ],
+      [
+        "FighterCotton09",
+        100,
+        432
+      ]
+    ],
+    "sha256": "f009c4987f76700a9cbe03895f3f82e4746febf954150cefcc45a2c06c4ef9cb"
+  },
+  "Cast17C_Boris_UpperR": {
+    "label": "Boris09UpperR_187",
+    "original": "SM_Boris09UpperR09",
+    "who": "Boris",
+    "layers": [
+      [
+        "FighterSkin09",
+        756,
+        4212
+      ]
+    ],
+    "sha256": "7b767173c6c079f3ec41a3d825fa1a6d76dcf05ba40f46d5d83db28847b4d01d"
+  },
+  "Cast17C_Boris_GuardR": {
+    "label": "Boris09GuardR_188",
+    "original": "SM_Boris09GuardR09",
+    "who": "Boris",
+    "layers": [
+      [
+        "FighterSkin09",
+        437,
+        2376
+      ],
+      [
+        "FighterLeather09",
+        2078,
+        8580
+      ],
+      [
+        "FighterCotton09",
+        100,
+        432
+      ]
+    ],
+    "sha256": "55d2e9b6f2d65f5a81c574f4fb56ae2180a773ebe6c6418dfbfb1c6c7e09645f"
+  },
+  "Cast17C_Oleg_Body": {
+    "label": "Oleg09Body_192",
+    "original": "SM_Oleg09Body09",
+    "who": "Oleg",
+    "layers": [
+      [
+        "FighterSkin09",
+        1305,
+        7392
+      ],
+      [
+        "FighterCotton09",
+        10527,
+        41556
+      ],
+      [
+        "FighterLace09",
+        1872,
+        4680
+      ]
+    ],
+    "sha256": "d8dcae02bb4d558489327a9077b1c9ae12e732ffd697bc23e95c4df87714f91e"
+  },
+  "Cast17C_Oleg_Head": {
+    "label": "Oleg09Head_193",
+    "original": "SM_Oleg09Head09",
+    "who": "Oleg",
+    "layers": [
+      [
+        "FighterFaceB09",
+        7934,
+        44796
+      ],
+      [
+        "FighterEye09",
+        444,
+        2640
+      ],
+      [
+        "FighterLace09",
+        2110,
+        3294
+      ],
+      [
+        "FighterLeather09",
+        4442,
+        17412
+      ]
+    ],
+    "sha256": "9f9b85e58ba5df2aae3e013d6e809e28a285c849039068df34d9e64a4f165599"
+  },
+  "Cast17C_Oleg_UpperL": {
+    "label": "Oleg09UpperL_194",
+    "original": "SM_Oleg09UpperL09",
+    "who": "Oleg",
+    "layers": [
+      [
+        "FighterSkin09",
+        756,
+        4212
+      ]
+    ],
+    "sha256": "d360208658d7263e88061dce1ad3126677c6f037db12a96921ca0e9ebf2661d4"
+  },
+  "Cast17C_Oleg_GuardL": {
+    "label": "Oleg09GuardL_195",
+    "original": "SM_Oleg09GuardL09",
+    "who": "Oleg",
+    "layers": [
+      [
+        "FighterSkin09",
+        437,
+        2376
+      ],
+      [
+        "FighterLeather09",
+        2078,
+        8580
+      ],
+      [
+        "FighterCotton09",
+        100,
+        432
+      ]
+    ],
+    "sha256": "e35c34c669d2ae7b38cdca11e22292ce7ebbdc5aab0111ee09a5e8e4ab970b94"
+  },
+  "Cast17C_Oleg_UpperR": {
+    "label": "Oleg09UpperR_199",
+    "original": "SM_Oleg09UpperR09",
+    "who": "Oleg",
+    "layers": [
+      [
+        "FighterSkin09",
+        756,
+        4212
+      ]
+    ],
+    "sha256": "157db867456607666a105763d92609b5af567bba5916598cc18271936de844f0"
+  },
+  "Cast17C_Oleg_GuardR": {
+    "label": "Oleg09GuardR_200",
+    "original": "SM_Oleg09GuardR09",
+    "who": "Oleg",
+    "layers": [
+      [
+        "FighterSkin09",
+        437,
+        2376
+      ],
+      [
+        "FighterLeather09",
+        2078,
+        8580
+      ],
+      [
+        "FighterCotton09",
+        100,
+        432
+      ]
+    ],
+    "sha256": "4a47b5d86489c6182e35f79a8813315d36383571e04b60200a0c96ed239fe241"
+  },
+  "Cast17C_Sasha_Body": {
+    "label": "Sasha09Body_204",
+    "original": "SM_Sasha09Body09",
+    "who": "Sasha",
+    "layers": [
+      [
+        "FighterSkin09",
+        1305,
+        7392
+      ],
+      [
+        "FighterCotton09",
+        10527,
+        41556
+      ],
+      [
+        "FighterLace09",
+        1872,
+        4680
+      ]
+    ],
+    "sha256": "2091773f68a41a3a6fbdece7045b7363c782b2ad11fb24590aeafd5dd15a7fb8"
+  },
+  "Cast17C_Sasha_Head": {
+    "label": "Sasha09Head_205",
+    "original": "SM_Sasha09Head09",
+    "who": "Sasha",
+    "layers": [
+      [
+        "FighterFaceA09",
+        7934,
+        44796
+      ],
+      [
+        "FighterEye09",
+        444,
+        2640
+      ],
+      [
+        "FighterLace09",
+        6525,
+        6525
+      ]
+    ],
+    "sha256": "4760c51949f6aa2b3af758b2484c8c0f01d7fe6ba0198a9e8021096749b5e1b9"
+  },
+  "Cast17C_Sasha_UpperL": {
+    "label": "Sasha09UpperL_206",
+    "original": "SM_Sasha09UpperL09",
+    "who": "Sasha",
+    "layers": [
+      [
+        "FighterSkin09",
+        756,
+        4212
+      ]
+    ],
+    "sha256": "b049ca7a0efbbcc0e319f7b3a0924fbf39bfead81de0114d5fced118f82080b1"
+  },
+  "Cast17C_Sasha_GuardL": {
+    "label": "Sasha09GuardL_207",
+    "original": "SM_Sasha09GuardL09",
+    "who": "Sasha",
+    "layers": [
+      [
+        "FighterSkin09",
+        437,
+        2376
+      ],
+      [
+        "FighterLeather09",
+        2078,
+        8580
+      ],
+      [
+        "FighterCotton09",
+        100,
+        432
+      ]
+    ],
+    "sha256": "70168ab2fa0056fc0f2346bd83e443d6ecc5de49b9f83bcd97d02a52e1075feb"
+  },
+  "Cast17C_Sasha_UpperR": {
+    "label": "Sasha09UpperR_211",
+    "original": "SM_Sasha09UpperR09",
+    "who": "Sasha",
+    "layers": [
+      [
+        "FighterSkin09",
+        756,
+        4212
+      ]
+    ],
+    "sha256": "a5e0bbca5f52d1beda25ac7151ee77e760c432e98f4926495a7529ad8aea1e3b"
+  },
+  "Cast17C_Sasha_GuardR": {
+    "label": "Sasha09GuardR_212",
+    "original": "SM_Sasha09GuardR09",
+    "who": "Sasha",
+    "layers": [
+      [
+        "FighterSkin09",
+        437,
+        2376
+      ],
+      [
+        "FighterLeather09",
+        2078,
+        8580
+      ],
+      [
+        "FighterCotton09",
+        100,
+        432
+      ]
+    ],
+    "sha256": "d3307289a00d415243785cda27f2eb76a4e9540ce872b0ff30d5fba2a39aee05"
+  },
+  "Cast17C_Gleb_Body": {
+    "label": "FloorGlebBody",
+    "original": "SM_FloorGlebBody",
+    "who": "Gleb",
+    "layers": [
+      [
+        "FighterSkin09",
+        1305,
+        7392
+      ],
+      [
+        "FighterCotton09",
+        10527,
+        41556
+      ],
+      [
+        "FighterLace09",
+        1872,
+        4680
+      ]
+    ],
+    "sha256": "5511e4b6b83ca4f8d91628b0302d2c1a7523ac1ab441c12282358b45e2da586c"
+  },
+  "Cast17C_Gleb_Head": {
+    "label": "FloorGlebHead",
+    "original": "SM_Boris09Head09",
+    "who": "Gleb",
+    "layers": [
+      [
+        "FighterFaceA09",
+        7934,
+        44796
+      ],
+      [
+        "FighterEye09",
+        444,
+        2640
+      ],
+      [
+        "FighterLace09",
+        5134,
+        6318
+      ],
+      [
+        "FighterLeather09",
+        4442,
+        17412
+      ]
+    ],
+    "sha256": "6a96dba9176c53f11f3388ca08699c9bb54a819e10ae75597361274fe4e1660e"
+  },
+  "Cast17C_Gleb_UpperL": {
+    "label": "FloorGlebUpperL",
+    "original": "SM_Boris09UpperL09",
+    "who": "Gleb",
+    "layers": [
+      [
+        "FighterSkin09",
+        756,
+        4212
+      ]
+    ],
+    "sha256": "b230976a20c54fca3c9e25a15caa1031426269fc36444d24ffee1797873a638c"
+  },
+  "Cast17C_Gleb_GuardL": {
+    "label": "FloorGlebGuardL",
+    "original": "SM_Boris09GuardL09",
+    "who": "Gleb",
+    "layers": [
+      [
+        "FighterSkin09",
+        437,
+        2376
+      ],
+      [
+        "FighterLeather09",
+        2078,
+        8580
+      ],
+      [
+        "FighterCotton09",
+        100,
+        432
+      ]
+    ],
+    "sha256": "4dd1288a620696dc821c8b50ee5febe130c26dfb7ca3242cd727ec42038c5646"
+  },
+  "Cast17C_Gleb_UpperR": {
+    "label": "FloorGlebUpperR",
+    "original": "SM_Boris09UpperR09",
+    "who": "Gleb",
+    "layers": [
+      [
+        "FighterSkin09",
+        756,
+        4212
+      ]
+    ],
+    "sha256": "47a41caaca951f2b9e89a049872189b10352d4a65aa43554fd2fd86852490de8"
+  },
+  "Cast17C_Gleb_GuardR": {
+    "label": "FloorGlebGuardR",
+    "original": "SM_Boris09GuardR09",
+    "who": "Gleb",
+    "layers": [
+      [
+        "FighterSkin09",
+        437,
+        2376
+      ],
+      [
+        "FighterLeather09",
+        2078,
+        8580
+      ],
+      [
+        "FighterCotton09",
+        100,
+        432
+      ]
+    ],
+    "sha256": "0b89c9eae9c398fcb2562b897d52c5db58ca359f336501d70615bcea91bd5fa7"
+  },
+  "Cast17C_Igor_Body": {
+    "label": "FloorIgorBody",
+    "original": "SM_FloorIgorBody",
+    "who": "Igor",
+    "layers": [
+      [
+        "FighterSkin09",
+        1305,
+        7392
+      ],
+      [
+        "FighterCotton09",
+        10527,
+        41556
+      ],
+      [
+        "FighterLace09",
+        1872,
+        4680
+      ]
+    ],
+    "sha256": "38fae7772a742d6a0ab55cb16177d47fd7fd9cc0ec9bb1d6fa6e1a432dfb62da"
+  },
+  "Cast17C_Igor_Head": {
+    "label": "FloorIgorHead",
+    "original": "SM_Oleg09Head09",
+    "who": "Igor",
+    "layers": [
+      [
+        "FighterFaceB09",
+        7934,
+        44796
+      ],
+      [
+        "FighterEye09",
+        444,
+        2640
+      ],
+      [
+        "FighterLace09",
+        2110,
+        3294
+      ],
+      [
+        "FighterLeather09",
+        4442,
+        17412
+      ]
+    ],
+    "sha256": "1d345bcb128c0236dc89aff58df4ec1a50f3b5794010a4350e2580cd81744bb7"
+  },
+  "Cast17C_Igor_UpperL": {
+    "label": "FloorIgorUpperL",
+    "original": "SM_Oleg09UpperL09",
+    "who": "Igor",
+    "layers": [
+      [
+        "FighterSkin09",
+        756,
+        4212
+      ]
+    ],
+    "sha256": "fac7a2a13b306f18d6db480e7e993b3e31c90a5b75162ba77ae0376982ba8797"
+  },
+  "Cast17C_Igor_GuardL": {
+    "label": "FloorIgorGuardL",
+    "original": "SM_Oleg09GuardL09",
+    "who": "Igor",
+    "layers": [
+      [
+        "FighterSkin09",
+        437,
+        2376
+      ],
+      [
+        "FighterLeather09",
+        2078,
+        8580
+      ],
+      [
+        "FighterCotton09",
+        100,
+        432
+      ]
+    ],
+    "sha256": "5e07155227ae5ed3621b104a5728f394191738dead57384d75df3467d6c0d2f0"
+  },
+  "Cast17C_Igor_UpperR": {
+    "label": "FloorIgorUpperR",
+    "original": "SM_Oleg09UpperR09",
+    "who": "Igor",
+    "layers": [
+      [
+        "FighterSkin09",
+        756,
+        4212
+      ]
+    ],
+    "sha256": "70d470ea9eb61481b2631f914877baed8d69fe42731e7486c7e2aebdbf1828d7"
+  },
+  "Cast17C_Igor_GuardR": {
+    "label": "FloorIgorGuardR",
+    "original": "SM_Oleg09GuardR09",
+    "who": "Igor",
+    "layers": [
+      [
+        "FighterSkin09",
+        437,
+        2376
+      ],
+      [
+        "FighterLeather09",
+        2078,
+        8580
+      ],
+      [
+        "FighterCotton09",
+        100,
+        432
+      ]
+    ],
+    "sha256": "b2715254e4341673d1f521af2f1499eb12e7d91be245688232346e3e9497b6a5"
+  },
+  "Cast17C_Petr_Body": {
+    "label": "FloorPetrBody",
+    "original": "SM_FloorPetrBody",
+    "who": "Petr",
+    "layers": [
+      [
+        "FighterSkin09",
+        1305,
+        7392
+      ],
+      [
+        "FighterCotton09",
+        10527,
+        41556
+      ],
+      [
+        "FighterLace09",
+        1872,
+        4680
+      ]
+    ],
+    "sha256": "4a4f5157de222159c8301e68a4d62af1894f0d296dad9a37e1405847007df2a6"
+  },
+  "Cast17C_Petr_Head": {
+    "label": "FloorPetrHead",
+    "original": "SM_Sasha09Head09",
+    "who": "Petr",
+    "layers": [
+      [
+        "FighterFaceA09",
+        7934,
+        44796
+      ],
+      [
+        "FighterEye09",
+        444,
+        2640
+      ],
+      [
+        "FighterLace09",
+        6525,
+        6525
+      ]
+    ],
+    "sha256": "9adbaaef6ae2d1342b4f30c9f4f9e8a2c46b69ea8573ecd63c3b683b60388659"
+  },
+  "Cast17C_Petr_UpperL": {
+    "label": "FloorPetrUpperL",
+    "original": "SM_Sasha09UpperL09",
+    "who": "Petr",
+    "layers": [
+      [
+        "FighterSkin09",
+        756,
+        4212
+      ]
+    ],
+    "sha256": "38e4cba8eb5d19f190da7036d272c55f00f19f81de5446f66c9dd4f98e5dca08"
+  },
+  "Cast17C_Petr_GuardL": {
+    "label": "FloorPetrGuardL",
+    "original": "SM_FloorPetrGuardL",
+    "who": "Petr",
+    "layers": [
+      [
+        "FighterSkin09",
+        2433,
+        13074
+      ],
+      [
+        "Nickel",
+        124,
+        300
+      ],
+      [
+        "Iron",
+        262,
+        684
+      ]
+    ],
+    "sha256": "c5adc0950553433514d833008054199d56ded7a5d42670b3a262c61b8b5924d5"
+  },
+  "Cast17C_Petr_UpperR": {
+    "label": "FloorPetrUpperR",
+    "original": "SM_Sasha09UpperR09",
+    "who": "Petr",
+    "layers": [
+      [
+        "FighterSkin09",
+        756,
+        4212
+      ]
+    ],
+    "sha256": "a7fee745ea05997eb796f18d170fae064cceb35b3b4388ec3766ff9ef682b663"
+  },
+  "Cast17C_Petr_GuardR": {
+    "label": "FloorPetrGuardR",
+    "original": "SM_FloorPetrGuardR",
+    "who": "Petr",
+    "layers": [
+      [
+        "FighterSkin09",
+        2433,
+        13074
+      ],
+      [
+        "Nickel",
+        124,
+        300
+      ],
+      [
+        "Iron",
+        262,
+        684
+      ]
+    ],
+    "sha256": "321229ec22c9e78d352e337a2569cd24027f23e39b61f587f3f2ce3784b33b51"
+  },
+  "Cast17C_Misha_Body": {
+    "label": "Misha11Body",
+    "original": "SM_Sasha09Body09",
+    "who": "Misha",
+    "layers": [
+      [
+        "FighterSkin09",
+        1305,
+        7392
+      ],
+      [
+        "FighterCotton09",
+        10527,
+        41556
+      ],
+      [
+        "FighterLace09",
+        1872,
+        4680
+      ]
+    ],
+    "sha256": "20be04862b72714e078fdf92be03e03eff33cd1aa045e3a62d4526b836ba9360"
+  },
+  "Cast17C_Misha_Head": {
+    "label": "Misha11Head",
+    "original": "SM_Oleg09Head09",
+    "who": "Misha",
+    "layers": [
+      [
+        "FighterFaceB09",
+        7934,
+        44796
+      ],
+      [
+        "FighterEye09",
+        444,
+        2640
+      ],
+      [
+        "FighterLace09",
+        2110,
+        3294
+      ],
+      [
+        "FighterLeather09",
+        4442,
+        17412
+      ]
+    ],
+    "sha256": "a5b3de92e3de9caf70fd749d0faaaacfc5a90e7ba3b57e62ae97b0def16990ba"
+  },
+  "Cast17C_Misha_UpperL": {
+    "label": "Misha11UpperL",
+    "original": "SM_Oleg09UpperL09",
+    "who": "Misha",
+    "layers": [
+      [
+        "FighterSkin09",
+        756,
+        4212
+      ]
+    ],
+    "sha256": "4f2346f24a9580a446d6d8768fc87c178c06b349a8fd744fa5eeaf5be95fd162"
+  },
+  "Cast17C_Misha_GuardL": {
+    "label": "Misha11GuardL",
+    "original": "SM_Oleg09GuardL09",
+    "who": "Misha",
+    "layers": [
+      [
+        "FighterSkin09",
+        437,
+        2376
+      ],
+      [
+        "FighterLeather09",
+        2078,
+        8580
+      ],
+      [
+        "FighterCotton09",
+        100,
+        432
+      ]
+    ],
+    "sha256": "85f221da58ec1c45725b7675f1a80b0f0cc2a7f0fd763724d9bba6a159b6125f"
+  },
+  "Cast17C_Misha_UpperR": {
+    "label": "Misha11UpperR",
+    "original": "SM_Oleg09UpperR09",
+    "who": "Misha",
+    "layers": [
+      [
+        "FighterSkin09",
+        756,
+        4212
+      ]
+    ],
+    "sha256": "61c024355f237899fc8a022763693668b074586d190d0ead8cd522fc5276347c"
+  },
+  "Cast17C_Misha_GuardR": {
+    "label": "Misha11GuardR",
+    "original": "SM_Oleg09GuardR09",
+    "who": "Misha",
+    "layers": [
+      [
+        "FighterSkin09",
+        437,
+        2376
+      ],
+      [
+        "FighterLeather09",
+        2078,
+        8580
+      ],
+      [
+        "FighterCotton09",
+        100,
+        432
+      ]
+    ],
+    "sha256": "95e4e25f3a5cd7664d5467f3902dfbef33e288aa09c7ffca21ec240b98dd6a91"
+  },
+  "Cast17C_Nikolay_Work": {
+    "label": "Gatekeeper133",
+    "original": "SM_Gatekeeper133C",
+    "who": "Nikolay",
+    "layers": [
+      [
+        "FighterCotton09",
+        3860,
+        12744
+      ],
+      [
+        "Iron",
+        264,
+        576
+      ],
+      [
+        "Nickel",
+        508,
+        1212
+      ],
+      [
+        "FighterSkin09",
+        928,
+        2472
+      ]
+    ],
+    "sha256": "f930df02c0b1f79ca47fe12ec7bff239cb4a4d6a9830998d2688b190aa03a8e3"
+  },
+  "Cast17C_Nikolay_Head": {
+    "label": "GateHead133",
+    "original": "SM_GateHead133C",
+    "who": "Nikolay",
+    "layers": [
+      [
+        "FighterFaceB09",
+        7700,
+        43740
+      ],
+      [
+        "FighterEye09",
+        444,
+        2640
+      ],
+      [
+        "FighterLace09",
+        988,
+        2628
+      ],
+      [
+        "Iron",
+        1756,
+        4392
+      ],
+      [
+        "FighterCotton09",
+        736,
+        2124
+      ],
+      [
+        "Nickel",
+        52,
+        132
+      ]
+    ],
+    "sha256": "783ca813d06a3b84df8924af7f5ce965c4b71e47d2523ce8cdca0dee2647095b"
+  },
+  "Cast17C_Sergey_Work": {
+    "label": "OperatorBody14_0",
+    "original": "SM_Workman15_0",
+    "who": "Sergey",
+    "layers": [
+      [
+        "FighterLeather09",
+        6482,
+        17964
+      ],
+      [
+        "Iron",
+        776,
+        1704
+      ],
+      [
+        "VectorTwill15",
+        10079,
+        39864
+      ],
+      [
+        "Nickel",
+        1396,
+        3492
+      ],
+      [
+        "VectorPrint15",
+        4,
+        6
+      ]
+    ],
+    "sha256": "41b7bb7a508a7c05155e7647e40c9d3c20194898ca3acdb3a42d3c5c19356920"
+  },
+  "Cast17C_Sergey_Cuff1": {
+    "label": "Hand14_0",
+    "original": "SM_Lower15_01",
+    "who": "Sergey",
+    "layers": [
+      [
+        "VectorTwill15",
+        1365,
+        5376
+      ],
+      [
+        "FighterLeather09",
+        1556,
+        6948
+      ]
+    ],
+    "sha256": "c2779cf2ee8f4b4ce99a08a5e2d2a6776bb426c71aa030e872245624723bce9b"
+  },
+  "Cast17C_Sergey_Head": {
+    "label": "Gaze14_0",
+    "original": "SM_Operator15_0",
+    "who": "Sergey",
+    "layers": [
+      [
+        "FighterFaceB09",
+        7682,
+        43638
+      ],
+      [
+        "FighterEye09",
+        444,
+        2640
+      ],
+      [
+        "FighterLace09",
+        502,
+        1584
+      ],
+      [
+        "Iron",
+        1440,
+        3360
+      ],
+      [
+        "VectorTwill15",
+        1434,
+        5472
+      ],
+      [
+        "Nickel",
+        52,
+        132
+      ]
+    ],
+    "sha256": "5a2feaba77ef624340623d42d41410d3832489ed4b6678b4004af07449879cc0"
+  },
+  "Cast17C_Andrey_Work": {
+    "label": "OperatorBody14_1",
+    "original": "SM_Workman15_1",
+    "who": "Andrey",
+    "layers": [
+      [
+        "FighterLeather09",
+        6482,
+        17964
+      ],
+      [
+        "Iron",
+        776,
+        1704
+      ],
+      [
+        "VectorTwill15",
+        10079,
+        39864
+      ],
+      [
+        "Nickel",
+        1396,
+        3492
+      ],
+      [
+        "VectorPrint15",
+        4,
+        6
+      ]
+    ],
+    "sha256": "9a9a5e6a1b2ac6f835d7e0284617e4d6ecff2435a5b9d19e52e49f761e60c346"
+  },
+  "Cast17C_Andrey_Cuff1": {
+    "label": "Hand14_1",
+    "original": "SM_Lower15_11",
+    "who": "Andrey",
+    "layers": [
+      [
+        "VectorTwill15",
+        1365,
+        5376
+      ],
+      [
+        "FighterLeather09",
+        1556,
+        6948
+      ]
+    ],
+    "sha256": "8214d8ad161a0b2a0ec75344b9511796b78d7b3b7370625d5e3d3f85b0455e11"
+  },
+  "Cast17C_Andrey_Head": {
+    "label": "Gaze14_1",
+    "original": "SM_Operator15_1",
+    "who": "Andrey",
+    "layers": [
+      [
+        "FighterFaceA09",
+        7682,
+        43638
+      ],
+      [
+        "FighterEye09",
+        444,
+        2640
+      ],
+      [
+        "FighterLace09",
+        182,
+        864
+      ],
+      [
+        "VectorTwill15",
+        1434,
+        5472
+      ],
+      [
+        "Nickel",
+        52,
+        132
+      ]
+    ],
+    "sha256": "9ef5c892e534538cc12ca7a3771e350c6b10c248f7801ba95cb3b661fb79354f"
+  },
+  "Cast17C_Yura_Work": {
+    "label": "OperatorBody14_2",
+    "original": "SM_Workman15_2",
+    "who": "Yura",
+    "layers": [
+      [
+        "FighterLeather09",
+        6482,
+        17964
+      ],
+      [
+        "Iron",
+        776,
+        1704
+      ],
+      [
+        "VectorTwill15",
+        10079,
+        39864
+      ],
+      [
+        "Nickel",
+        1396,
+        3492
+      ],
+      [
+        "VectorPrint15",
+        4,
+        6
+      ]
+    ],
+    "sha256": "535a15a5cd769b37b37a12c1882d1bf82cb5701973323f01558fdbce85df9f22"
+  },
+  "Cast17C_Yura_Cuff1": {
+    "label": "Hand14_2",
+    "original": "SM_Lower15_21",
+    "who": "Yura",
+    "layers": [
+      [
+        "VectorTwill15",
+        1365,
+        5376
+      ],
+      [
+        "FighterLeather09",
+        1556,
+        6948
+      ]
+    ],
+    "sha256": "475b12e86ba01608dfed01b61dff947eae99887e87e395389752fb226b2c8510"
+  },
+  "Cast17C_Yura_Head": {
+    "label": "Gaze14_2",
+    "original": "SM_Operator15_2",
+    "who": "Yura",
+    "layers": [
+      [
+        "FighterFaceA09",
+        7682,
+        43638
+      ],
+      [
+        "FighterEye09",
+        444,
+        2640
+      ],
+      [
+        "FighterLace09",
+        182,
+        864
+      ],
+      [
+        "Iron",
+        1440,
+        3360
+      ],
+      [
+        "VectorTwill15",
+        1434,
+        5472
+      ],
+      [
+        "Nickel",
+        52,
+        132
+      ]
+    ],
+    "sha256": "63cb8d3948f795dd40afe2a316efe6ce581bc67f34e7b24933b8f8d19f44b5a2"
+  },
+  "Cast17C_Grigory_Work": {
+    "label": "OperatorBody14_3",
+    "original": "SM_Workman15_3",
+    "who": "Grigory",
+    "layers": [
+      [
+        "FighterLeather09",
+        6482,
+        17964
+      ],
+      [
+        "Iron",
+        776,
+        1704
+      ],
+      [
+        "VectorTwill15",
+        10079,
+        39864
+      ],
+      [
+        "Nickel",
+        1396,
+        3492
+      ],
+      [
+        "VectorPrint15",
+        4,
+        6
+      ]
+    ],
+    "sha256": "90399ccef24b20d8563f868c499d164169d561135d43d7efc6426b013e268ad4"
+  },
+  "Cast17C_Grigory_Cuff1": {
+    "label": "Hand14_3",
+    "original": "SM_Lower15_31",
+    "who": "Grigory",
+    "layers": [
+      [
+        "VectorTwill15",
+        1365,
+        5376
+      ],
+      [
+        "FighterLeather09",
+        1556,
+        6948
+      ]
+    ],
+    "sha256": "b8a4ef36bb25d8d5c0d9a08b095b87c82b0d623ed8f30b58dc5e40edd2ad1482"
+  },
+  "Cast17C_Grigory_Head": {
+    "label": "Gaze14_3",
+    "original": "SM_Operator15_3",
+    "who": "Grigory",
+    "layers": [
+      [
+        "FighterFaceB09",
+        7682,
+        43638
+      ],
+      [
+        "FighterEye09",
+        444,
+        2640
+      ],
+      [
+        "FighterLace09",
+        502,
+        1584
+      ],
+      [
+        "VectorTwill15",
+        1434,
+        5472
+      ],
+      [
+        "Nickel",
+        52,
+        132
+      ]
+    ],
+    "sha256": "8f9bab3cd86cc851735968df92c89992937ced51f407d2103c170775bafe05a5"
+  },
+  "Cast17C_Sergey_Top0": {
+    "label": "Sleeve150L",
+    "original": "SM_Upper15_00",
+    "who": "Sergey",
+    "layers": [
+      [
+        "VectorTwill15",
+        1652,
+        7476
+      ]
+    ],
+    "sha256": "7608d4442b4316e2745e420a6f2a931028faf9cd843662747d247bbd7a27542d"
+  },
+  "Cast17C_Sergey_Cuff0": {
+    "label": "Elbow150L",
+    "original": "SM_Lower15_00",
+    "who": "Sergey",
+    "layers": [
+      [
+        "VectorTwill15",
+        1365,
+        5376
+      ],
+      [
+        "FighterLeather09",
+        1556,
+        6948
+      ]
+    ],
+    "sha256": "6063069ea13f5ba9df88b8a601eb39e30c138661811fecb41eafff7c72568f84"
+  },
+  "Cast17C_Sergey_Top1": {
+    "label": "Sleeve150R",
+    "original": "SM_Upper15_01",
+    "who": "Sergey",
+    "layers": [
+      [
+        "VectorTwill15",
+        1652,
+        7476
+      ]
+    ],
+    "sha256": "28cdcab8c3aa4481ae7172e3cc617b4932a445ceb8a9dbf28536766526a63377"
+  },
+  "Cast17C_Andrey_Top0": {
+    "label": "Sleeve151L",
+    "original": "SM_Upper15_10",
+    "who": "Andrey",
+    "layers": [
+      [
+        "VectorTwill15",
+        1652,
+        7476
+      ]
+    ],
+    "sha256": "3a842d2f8e61d126d20cb67da1fbd62306161f3eb5844292546462ea066d52bb"
+  },
+  "Cast17C_Andrey_Cuff0": {
+    "label": "Elbow151L",
+    "original": "SM_Lower15_10",
+    "who": "Andrey",
+    "layers": [
+      [
+        "VectorTwill15",
+        1365,
+        5376
+      ],
+      [
+        "FighterLeather09",
+        1556,
+        6948
+      ]
+    ],
+    "sha256": "29b6fe4d87414dd78d4cb27f12720e80cddef005e78fa77dc6125716ae27b18e"
+  },
+  "Cast17C_Andrey_Top1": {
+    "label": "Sleeve151R",
+    "original": "SM_Upper15_11",
+    "who": "Andrey",
+    "layers": [
+      [
+        "VectorTwill15",
+        1652,
+        7476
+      ]
+    ],
+    "sha256": "65ed03a902767d77c12e9c48f79e9e096bce95b41ef59bfe262e27ca4e0b97c5"
+  },
+  "Cast17C_Yura_Top0": {
+    "label": "Sleeve152L",
+    "original": "SM_Upper15_20",
+    "who": "Yura",
+    "layers": [
+      [
+        "VectorTwill15",
+        1652,
+        7476
+      ]
+    ],
+    "sha256": "68fad1f7e1ba23f9091204493a796ca6cbecc94e91fc388c7174ebc464adc61f"
+  },
+  "Cast17C_Yura_Cuff0": {
+    "label": "Elbow152L",
+    "original": "SM_Lower15_20",
+    "who": "Yura",
+    "layers": [
+      [
+        "VectorTwill15",
+        1365,
+        5376
+      ],
+      [
+        "FighterLeather09",
+        1556,
+        6948
+      ]
+    ],
+    "sha256": "5eece4905b823485176209f1637825ccbef73f8cb73b8f30591af3bb37495f32"
+  },
+  "Cast17C_Yura_Top1": {
+    "label": "Sleeve152R",
+    "original": "SM_Upper15_21",
+    "who": "Yura",
+    "layers": [
+      [
+        "VectorTwill15",
+        1652,
+        7476
+      ]
+    ],
+    "sha256": "a2757174960e9a9bdaafa094fd52fb3ce510b5ad66fe111405d95fda241fb21c"
+  },
+  "Cast17C_Grigory_Top0": {
+    "label": "Sleeve153L",
+    "original": "SM_Upper15_30",
+    "who": "Grigory",
+    "layers": [
+      [
+        "VectorTwill15",
+        1652,
+        7476
+      ]
+    ],
+    "sha256": "410385cb4b771c1adf2049af78c6bafb9f6985a5589b4fa5fd643f6f485717ae"
+  },
+  "Cast17C_Grigory_Cuff0": {
+    "label": "Elbow153L",
+    "original": "SM_Lower15_30",
+    "who": "Grigory",
+    "layers": [
+      [
+        "VectorTwill15",
+        1365,
+        5376
+      ],
+      [
+        "FighterLeather09",
+        1556,
+        6948
+      ]
+    ],
+    "sha256": "4e6efc7e18c715ab25316b60bf1bf94ed3541e26d8a4d1a5edc37f232fc07f6b"
+  },
+  "Cast17C_Grigory_Top1": {
+    "label": "Sleeve153R",
+    "original": "SM_Upper15_31",
+    "who": "Grigory",
+    "layers": [
+      [
+        "VectorTwill15",
+        1652,
+        7476
+      ]
+    ],
+    "sha256": "34bf15daacc881677961bc0ae4d8c081ef565d9242d66a623b1850e9b6015356"
+  },
+  "Cast17C_Nina_Booth": {
+    "label": "Cashier15",
+    "original": "SM_Cashier15",
+    "who": "Nina",
+    "layers": [
+      [
+        "TempBrick09",
+        168,
+        252
+      ],
+      [
+        "Panel",
+        72,
+        108
+      ],
+      [
+        "Oxide",
+        328,
+        636
+      ],
+      [
+        "Iron",
+        1532,
+        3168
+      ],
+      [
+        "Wood",
+        312,
+        468
+      ],
+      [
+        "RoomPaper11",
+        24,
+        36
+      ],
+      [
+        "RoomFit11",
+        1560,
+        2340
+      ],
+      [
+        "October",
+        4,
+        6
+      ],
+      [
+        "KioskKnit09",
+        11147,
+        63180
+      ],
+      [
+        "KioskHands09",
+        7224,
+        39072
+      ],
+      [
+        "Lamp",
+        72,
+        108
+      ],
+      [
+        "Smoke15",
+        4,
+        6
+      ],
+      [
+        "PorcelainSigns15",
+        12,
+        18
+      ]
+    ],
+    "sha256": "b4e122d3c698aab50b770366b3011fd22c232245ef7457d28c38e8ec8eb628a2"
+  },
+  "Cast17C_Nina_Head": {
+    "label": "CashierNina17C",
+    "original": null,
+    "who": "Nina",
+    "layers": [
+      [
+        "KioskFace09",
+        7681,
+        43608
+      ],
+      [
+        "KioskEyes09",
+        444,
+        2640
+      ],
+      [
+        "KioskPrint09",
+        2585,
+        14412
+      ],
+      [
+        "KioskKnit09",
+        6412,
+        32712
+      ],
+      [
+        "Iron",
+        1506,
+        8244
+      ]
+    ],
+    "sha256": "73ec68b195c42dedb8cf44ccb849a54ab4ba30ef27fdf16311e0e88541405105"
+  }
+}

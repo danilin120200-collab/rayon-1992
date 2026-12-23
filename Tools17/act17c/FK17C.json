@@ -1,0 +1,85 @@
+{
+  "scope": "Offline bone centreline checks only. Results in centimetres. No skin collision, cooked runtime or input validation.",
+  "sequencesBaked": 20,
+  "maxAngleErrorDegAtSixSampledBones": 0.0009,
+  "steering_l": {
+    "fingerToTorusMin": [
+      0.832,
+      0.853,
+      0.762,
+      0.722,
+      0.626
+    ],
+    "maxCenterError": 0.0003
+  },
+  "steering_r": {
+    "fingerToTorusMin": [
+      0.855,
+      0.852,
+      0.846,
+      0.71,
+      0.632
+    ],
+    "maxCenterError": 0.0003
+  },
+  "radioTipShellLocal": [
+    -51.5,
+    8.1,
+    81.9
+  ],
+  "BuyAt11of30": [
+    -9.0,
+    58.0,
+    131.0
+  ],
+  "ReturnAt11of30": [
+    -9.0,
+    58.0,
+    131.0
+  ],
+  "GiveAt11of30": [
+    0.0,
+    50.0,
+    128.0
+  ],
+  "TakeAt11of30": [
+    0.0,
+    50.0,
+    124.0
+  ],
+  "WashToBrushDeltaDeg": 0.0,
+  "JumpToFallDeltaDeg": 0.0,
+  "FallToLandDeltaDeg": 0.0,
+  "washFingerToEstimatedEyeMin": [
+    6.203518633152866,
+    39,
+    "l",
+    "middle",
+    2,
+    [
+      3.352,
+      11.58,
+      -0.11
+    ]
+  ],
+  "bristlesInHeadSpaceMin": [
+    -2.629,
+    10.692,
+    -1.91
+  ],
+  "bristlesInHeadSpaceMax": [
+    2.688,
+    10.73,
+    -1.203
+  ],
+  "gripAtCup1.8666667": [
+    22.397,
+    78.093,
+    129.609
+  ],
+  "gripAtCup4.2": [
+    22.4,
+    78.1,
+    129.6
+  ]
+}
