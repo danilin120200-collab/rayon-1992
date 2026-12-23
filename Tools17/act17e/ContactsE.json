@@ -1,0 +1,94 @@
+{
+  "ClimbC": {
+    "deltaDeg": 38.393,
+    "track": "lowerarm_r",
+    "frame": 1,
+    "hand_r": [
+      24.07,
+      3
+    ],
+    "hand_l": [
+      23.35,
+      3
+    ],
+    "foot_r": [
+      8.76,
+      26
+    ],
+    "foot_l": [
+      9.02,
+      13
+    ],
+    "n": 30,
+    "contactMaxCm": {}
+  },
+  "RefuelC": {
+    "deltaDeg": 3.385,
+    "track": "upperarm_r",
+    "frame": 32,
+    "hand_r": [
+      1.72,
+      160
+    ],
+    "hand_l": [
+      1.77,
+      174
+    ],
+    "foot_r": [
+      0.0,
+      59
+    ],
+    "foot_l": [
+      0.0,
+      4
+    ],
+    "n": 192,
+    "contactMaxCm": {}
+  },
+  "SofaC": {
+    "deltaDeg": 7.058,
+    "track": "lowerarm_r",
+    "frame": 9,
+    "hand_r": [
+      2.26,
+      10
+    ],
+    "hand_l": [
+      2.63,
+      9
+    ],
+    "foot_r": [
+      1.56,
+      30
+    ],
+    "foot_l": [
+      1.56,
+      30
+    ],
+    "n": 30,
+    "contactMaxCm": {}
+  },
+  "BrushC": {
+    "deltaDeg": 26.419,
+    "track": "lowerarm_l",
+    "frame": 8,
+    "hand_r": [
+      14.56,
+      64
+    ],
+    "hand_l": [
+      11.58,
+      78
+    ],
+    "foot_r": [
+      0.0,
+      74
+    ],
+    "foot_l": [
+      0.0,
+      79
+    ],
+    "n": 86,
+    "contactMaxCm": {}
+  }
+}

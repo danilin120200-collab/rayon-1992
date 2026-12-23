@@ -1,6 +1,6 @@
 """Build a fresh launcher and stream the actual Win64 stage into a stored ZIP.
 
-Run work/pack17.ps1 after UAT has finished. No editor, game or external service
+Run work/pack17c.ps1 after UAT has finished. No editor, game or external service
 is started. SourceCheck is offline and only reads the template and fixtures.
 """
 import hashlib
@@ -17,7 +17,7 @@ HERE = Path(__file__).resolve().parent
 WORK = HERE.parent
 ROOT = WORK.parent
 PROJECT = ROOT / "lab17/Rayon1992"
-STAGE = ROOT / "Rayon1992_17c/Windows"
+STAGE = ROOT / "Rayon1992_17e/Windows"
 FINAL = ROOT / "outputs/Rayon1992_0.17_Preview2_Win64.zip"
 TEMPLATE = WORK / "portable16"
 ENGINE = WORK / "Engine"
@@ -53,7 +53,7 @@ REQUIRED = {
     "Rayon1992/Content/MetaHumans/VictorEpic132/Body/SKM_VictorEpic132_BodyMesh.uasset",
     "Rayon1992/Content/MetaHumans/VictorEpic132/Face/SKM_VictorEpic132_FaceMesh.uasset",
     "Rayon1992/Content/Logic/BP_YardDriver17.uasset",
-    "Rayon1992/Content/Cast/Wardrobe17/SK_Training17D.uasset",
+    "Rayon1992/Content/Cast/Wardrobe17/SK_Training17E.uasset",
     "Rayon1992/Content/Motion17/BS_Sample17.uasset",
     "Rayon1992/Content/Motion17/A17_Gasp_Walk.uasset",
     "Rayon1992/Content/Motion17/A17_Gasp_Run.uasset",
@@ -68,6 +68,7 @@ REQUIRED = {
     "Rayon1992/Content/Motion17/A17_StairsDown.uasset",
     "Rayon1992/Content/Motion17/A17_TakeC.uasset",
     "Rayon1992/Content/Courtyard/SM_Cap17C.uasset",
+    "Rayon1992/Content/Courtyard/SM_Frame17E.uasset",
     "Rayon1992/Content/Cast/Wardrobe17/MI_GroomHero17C.uasset",
     *{"Rayon1992/Content/Motion17/A17_"+name+"C.uasset" for name in
       ("Buy Return Give Bench Sofa Crouch CrouchWalk Jump Fall Land Vault Climb "
@@ -160,7 +161,9 @@ def inspect_list(text):
     missing=REQUIRED-entries
     check(not missing,"Missing 0.17 cooked content "+str(sorted(missing)))
     people=[n for n in entries if '/SM_Cast17C_' in n and n.endswith('.uasset')]
-    check(len(people)==72, f"Unexpected cast meshes {len(people)}")
+    new_people=[n for n in entries if '/SM_Cast17E_' in n and n.endswith('.uasset')]
+    check(len(new_people)==62 and len(people)>=24, f"Unexpected cast meshes {len(people)} + {len(new_people)}")
+    print("Cast",len(new_people),"new geometry and",len(people),"retained meshes")
     clips=sorted(x for x in entries if x.startswith("Rayon1992/Content/Motion17/") and x.endswith('.uasset'))
     check(clips,"No packaged 0.17 animation assets")
     print("PAK",len(entries),"entries. Motion17:",", ".join(PurePosixPath(p).stem for p in clips),flush=True)

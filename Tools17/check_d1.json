@@ -1,0 +1,200 @@
+{
+  "Apple17C": {
+    "states": [
+      "BS_Sample17",
+      "A17_BuyC",
+      "BS_Sample17",
+      "A17_GiveC",
+      "BS_Sample17"
+    ],
+    "signals": [
+      "17C.Fuel.Seam",
+      "NPC17.Viktor.Bound",
+      "NPC17.Viktor.Hello",
+      "Fruit.Taken",
+      "NPC17.Viktor.Take",
+      "Fruit.Given",
+      "Test17C.Transfer"
+    ],
+    "images": 15,
+    "errors": [],
+    "exit": true,
+    "sockets": {
+      "held_apple_cm": [
+        5,
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "Climb135": {
+    "states": [
+      "BS_Sample17",
+      "A17_ClimbC",
+      "BS_Sample17"
+    ],
+    "signals": [
+      "17C.Fuel.Seam",
+      "NPC17.Viktor.Bound",
+      "Climb.Start",
+      "Climb.Land",
+      "Test.Climb135"
+    ],
+    "images": 17,
+    "errors": [],
+    "exit": true,
+    "sockets": {}
+  },
+  "Cockpit": {
+    "states": [
+      "BS_Sample17",
+      "A17_BoardC",
+      "A17_DriverC",
+      "A17_RadioC",
+      "A17_DriverC"
+    ],
+    "signals": [
+      "17C.Fuel.Seam",
+      "NPC17.Viktor.Bound",
+      "FM135.Tuned",
+      "17C.Face.Off",
+      "FM135.Off",
+      "17C.Face.On",
+      "Test.Rim"
+    ],
+    "images": 59,
+    "errors": [],
+    "exit": true,
+    "sockets": {
+      "radio_finger_to_key_cm": [
+        4,
+        0.0,
+        10.22,
+        26.05
+      ]
+    }
+  },
+  "Look16": {
+    "states": [
+      "BS_Sample17"
+    ],
+    "signals": [
+      "17C.Fuel.Seam",
+      "NPC17.Viktor.Bound",
+      "NPC17.Viktor.Hello",
+      "Test16.Look16"
+    ],
+    "images": 6,
+    "errors": [],
+    "exit": true,
+    "sockets": {}
+  },
+  "Pump14": {
+    "states": [
+      "BS_Sample17",
+      "A17_BoardC",
+      "A17_DriverC",
+      "A17_RefuelC",
+      "A17_DriverC"
+    ],
+    "signals": [
+      "17C.Fuel.Seam",
+      "NPC17.Viktor.Bound",
+      "FM135.Tuned",
+      "Pump14.Begin",
+      "Pump14.End"
+    ],
+    "images": 68,
+    "errors": [],
+    "exit": true,
+    "sockets": {
+      "refuel_nozzle_to_hand_cm": [
+        24,
+        0.0,
+        0.0,
+        0.01
+      ]
+    }
+  },
+  "Stride133": {
+    "states": [
+      "BS_Sample17",
+      "A17_StairsUp",
+      "A17_StairsDown",
+      "BS_Sample17",
+      "A17_BenchC",
+      "BS_Sample17",
+      "A17_SofaC",
+      "BS_Sample17"
+    ],
+    "signals": [
+      "17C.Fuel.Seam",
+      "NPC17.Viktor.Bound",
+      "Bench.Sit",
+      "Bench.Rise",
+      "Bench.Standing",
+      "Sofa.Sit",
+      "Bench.Rise",
+      "Bench.Standing",
+      "Test.Stride133"
+    ],
+    "images": 55,
+    "errors": [],
+    "exit": true,
+    "sockets": {}
+  },
+  "Wash134": {
+    "states": [
+      "BS_Sample17",
+      "A17_WashC",
+      "A17_BrushC",
+      "BS_Sample17"
+    ],
+    "signals": [
+      "17C.Fuel.Seam",
+      "NPC17.Viktor.Bound",
+      "Wash134.FlatClosed",
+      "Wash134.FlatOpened",
+      "Wash134.BathClosed",
+      "Wash134.BathOpened",
+      "Wash134.WcClosed",
+      "Wash134.WcOpened",
+      "Wash134.Basin",
+      "Wash134.Start",
+      "Wash134.Water",
+      "Wash134.Face",
+      "Wash134.Teeth",
+      "Wash134.End",
+      "17C.Face.Restored",
+      "Wash134.Recovered",
+      "Wash134.DoorsClear",
+      "Wash134.PlumeA",
+      "Wash134.PlumeB",
+      "Test.Wash134"
+    ],
+    "images": 46,
+    "errors": [],
+    "exit": true,
+    "sockets": {
+      "lower_lip_to_bristles_cm": [
+        10,
+        0.93,
+        1.61,
+        2.7
+      ],
+      "lip_gap_brush_cm": [
+        10,
+        2.39,
+        2.51,
+        2.65
+      ],
+      "lip_gap_before_cm": [
+        11,
+        1.58,
+        1.58,
+        1.58
+      ]
+    }
+  }
+}
