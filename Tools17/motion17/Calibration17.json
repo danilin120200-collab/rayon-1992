@@ -1,0 +1,250 @@
+{
+  "version": "Rayon 1992 0.17, UE 5.9",
+  "scope": "Authoring inventory. Runtime use depends on the Blueprint bindings and cook.",
+  "destination": "/Game/Motion17/",
+  "targetSkeleton": "/Game/MetaHumans/Common/Female/Medium/NormalWeight/Body/metahuman_base_skel",
+  "targetMesh": "/Game/MetaHumans/VictorEpic132/Body/SKM_VictorEpic132_BodyMesh",
+  "sourceSkeleton": "/Game/Characters/UEFN_Mannequin/Meshes/SK_UEFN_Mannequin",
+  "sourceSkeletonSHA256": "26aa510d87237584db9d6e27c382699f22d8ea2d0935dc0caa929faba70f2c70",
+  "sourceProject": "GameAnimationSample.uproject, Epic Games 5.9",
+  "sampleFPS": 30,
+  "units": "cm, seconds, degrees. Mesh +Y forward, -X right. Character controls world movement.",
+  "method": [
+    "Sample uncompressed local transforms on 64 core body and finger bones.",
+    "Match parent and child reference axes to Victor and preserve his limb lengths. Scale the pelvis by 1.032169 and calibrate foot height.",
+    "Remove the source trajectory. Write AnimSequence assets with root lock and the shared MetaHuman skeleton. Retain the target post-process for corrective joints.",
+    "Check evaluated pose on Victor, source file hashes and package references. Original motion-matching graphs, notifies, audio and gameplay code are excluded."
+  ],
+  "validation": {
+    "clips": 30,
+    "sampledPoses": 2878,
+    "sourceMatches": 8,
+    "method": "First-frame editor evaluation on Victor plus offline transform checks. Speed at support is a median ankle estimate. Take ends deliberately in a held pose."
+  },
+  "clips": {
+    "A17_Gasp_Idle": {
+      "seconds": 10.0,
+      "source": "/Game/Characters/UEFN_Mannequin/Animations/Idle/M_Neutral_Stand_Idle_Loop",
+      "sourceSHA256": "77a156b62dfd5afcc47fa91c537119ede821f20f7907992ca739dd41ff36eaa6",
+      "floorCorrection": 0.721
+    },
+    "A17_Gasp_Jog": {
+      "seconds": 2.9,
+      "source": "/Game/Characters/UEFN_Mannequin/Animations/Run/M_Relaxed_Run_Loop_F",
+      "sourceSHA256": "6c53c8012f991b2ce6833915baeeda59d47cea888d387fca4bbbd740a21ebb5a",
+      "floorCorrection": 2.113,
+      "speed": 375.0,
+      "supportSpeed": 338.8,
+      "leftLeadFrames": [
+        0,
+        20,
+        42,
+        63
+      ],
+      "steps": 8
+    },
+    "A17_Gasp_Relaxed": {
+      "seconds": 4.1,
+      "source": "/Game/Characters/UEFN_Mannequin/Animations/Walk/M_Relaxed_Walk_Loop_F",
+      "sourceSHA256": "86e3aceaf80d5852f5acfb710c6de133b43c58c311003eb103c4956fc6f80cd0",
+      "floorCorrection": 0.561,
+      "speed": 165.0,
+      "supportSpeed": 164.1,
+      "leftLeadFrames": [
+        0,
+        31,
+        62,
+        92
+      ],
+      "steps": 8
+    },
+    "A17_Gasp_Rest": {
+      "seconds": 10.0,
+      "source": "/Game/Characters/UEFN_Mannequin/Animations/Idle/M_Relaxed_Stand_Idle_Loop",
+      "sourceSHA256": "f06254fb7402bbc809c03de801bf44c66a218e90bed818b99c55b10af29bdf82",
+      "floorCorrection": 0.557
+    },
+    "A17_Gasp_Run": {
+      "seconds": 2.5,
+      "source": "/Game/Characters/UEFN_Mannequin/Animations/Run/M_Neutral_Run_Loop_F",
+      "sourceSHA256": "4c2886f9a2c3e1693fe54c5d9fc20772120dee38b83908302cad5cc8db52db79",
+      "floorCorrection": 1.542,
+      "speed": 500.0,
+      "supportSpeed": 500.6,
+      "leftLeadFrames": [
+        0,
+        18,
+        37,
+        55
+      ],
+      "steps": 8
+    },
+    "A17_Gasp_TurnL": {
+      "seconds": 2.0,
+      "source": "/Game/Characters/UEFN_Mannequin/Animations/Idle/M_Neutral_Stand_Turn_090_L",
+      "sourceSHA256": "30a88d1a0130d5e23859a4531dea12b2bae600210826f648f67e8a4d04731427",
+      "floorCorrection": 0.772,
+      "yaw": -90
+    },
+    "A17_Gasp_TurnR": {
+      "seconds": 2.0,
+      "source": "/Game/Characters/UEFN_Mannequin/Animations/Idle/M_Neutral_Stand_Turn_090_R",
+      "sourceSHA256": "54e9a0cfc12936471b296f6072f7abf3068eaf29ddf651e3885b32203f260870",
+      "floorCorrection": 0.814,
+      "yaw": 90
+    },
+    "A17_Gasp_Walk": {
+      "seconds": 4.0,
+      "source": "/Game/Characters/UEFN_Mannequin/Animations/Walk/M_Neutral_Walk_Loop_F",
+      "sourceSHA256": "66dc3fec0cb7c9efdf6fe9f64178519538c7299fe25a26a5bdc65a0b2e4618a3",
+      "floorCorrection": 0.941,
+      "speed": 200.002,
+      "supportSpeed": 199.8,
+      "leftLeadFrames": [
+        0,
+        30,
+        60,
+        90
+      ],
+      "steps": 8
+    },
+    "A17_Bench": {
+      "seconds": 3.0,
+      "source": "0.17 custom IK",
+      "pelvisZ": 55
+    },
+    "A17_Box": {
+      "seconds": 2.0,
+      "source": "0.17 custom IK",
+      "action": "Guard, fists raised"
+    },
+    "A17_Crouch": {
+      "seconds": 3.0,
+      "source": "0.17 custom IK"
+    },
+    "A17_CrouchWalk": {
+      "seconds": 1.0,
+      "source": "0.17 custom IK",
+      "speed": 72
+    },
+    "A17_Driver": {
+      "seconds": 3.0,
+      "source": "0.17 custom IK",
+      "pelvisZ": 55,
+      "rimTargets": [
+        [
+          19.6602,
+          43.3668,
+          98.3957
+        ],
+        [
+          -18.6602,
+          43.3668,
+          98.3957
+        ]
+      ]
+    },
+    "A17_Fall": {
+      "seconds": 1.0,
+      "source": "0.17 custom IK"
+    },
+    "A17_Greet": {
+      "seconds": 2.2,
+      "source": "0.17 custom IK",
+      "alignedWith": "A17_Idle frame 0"
+    },
+    "A17_Idle": {
+      "seconds": 10.0,
+      "source": "/MetaHumanCharacter/Optional/Animation/UEFNAnimPreset/Locomotion/AS_MH_Neutral_Stand_Idle_Loop"
+    },
+    "A17_Jump": {
+      "seconds": 0.8,
+      "source": "0.17 custom IK"
+    },
+    "A17_Run": {
+      "seconds": 2.5,
+      "source": "/MetaHumanCharacter/Optional/Animation/UEFNAnimPreset/Locomotion/AS_MH_Neutral_Run_Loop_F",
+      "supportSpeed": 491.9
+    },
+    "A17_RunB": {
+      "seconds": 2.566667,
+      "source": "/MetaHumanCharacter/Optional/Animation/UEFNAnimPreset/Locomotion/AS_MH_Neutral_Run_Loop_B",
+      "supportSpeed": 316
+    },
+    "A17_RunL": {
+      "seconds": 2.366667,
+      "source": "/MetaHumanCharacter/Optional/Animation/UEFNAnimPreset/Locomotion/AS_MH_Neutral_Run_Loop_LR",
+      "supportSpeed": 358.4
+    },
+    "A17_RunR": {
+      "seconds": 2.433333,
+      "source": "/MetaHumanCharacter/Optional/Animation/UEFNAnimPreset/Locomotion/AS_MH_Neutral_Run_Loop_RL",
+      "supportSpeed": 323.5
+    },
+    "A17_StairsDown": {
+      "seconds": 1.0,
+      "source": "0.17 custom IK",
+      "tread": 30,
+      "rise": -17.375,
+      "speed": 60
+    },
+    "A17_StairsUp": {
+      "seconds": 1.0,
+      "source": "0.17 custom IK",
+      "tread": 30,
+      "rise": 17.375,
+      "speed": 60
+    },
+    "A17_Take": {
+      "seconds": 2.0,
+      "source": "0.17 custom IK",
+      "socket": "hand_r",
+      "localOffset": [
+        -8,
+        5.5,
+        0
+      ],
+      "contactTime": 0.37,
+      "contactMesh": [
+        -11,
+        48,
+        123
+      ],
+      "finishMesh": [
+        -10,
+        28,
+        120
+      ]
+    },
+    "A17_TurnL": {
+      "seconds": 0.8,
+      "source": "0.17 custom IK",
+      "yaw": -90
+    },
+    "A17_TurnR": {
+      "seconds": 0.8,
+      "source": "0.17 custom IK",
+      "yaw": 90
+    },
+    "A17_Walk": {
+      "seconds": 4.0,
+      "source": "/MetaHumanCharacter/Optional/Animation/UEFNAnimPreset/Locomotion/AS_MH_Neutral_Walk_Loop_F",
+      "supportSpeed": 207.5
+    },
+    "A17_WalkB": {
+      "seconds": 4.033333,
+      "source": "/MetaHumanCharacter/Optional/Animation/UEFNAnimPreset/Locomotion/AS_MH_Neutral_Walk_Loop_B",
+      "supportSpeed": 156.5
+    },
+    "A17_WalkL": {
+      "seconds": 3.966667,
+      "source": "/MetaHumanCharacter/Optional/Animation/UEFNAnimPreset/Locomotion/AS_MH_Neutral_Walk_Loop_LR",
+      "supportSpeed": 180.1
+    },
+    "A17_WalkR": {
+      "seconds": 3.966667,
+      "source": "/MetaHumanCharacter/Optional/Animation/UEFNAnimPreset/Locomotion/AS_MH_Neutral_Walk_Loop_RL",
+      "supportSpeed": 180.3
+    }
+  }
+}

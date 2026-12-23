@@ -1,0 +1,12 @@
+Binaries/
+BuildArt/
+DerivedDataCache/
+Intermediate/
+Saved/
+.vs/
+*.sln
+__pycache__/
+*.pyc
+Tests/Runs/
+Build/Windows/FileOpenOrder/
+*.log
