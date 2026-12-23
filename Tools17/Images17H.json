@@ -1,0 +1,282 @@
+[
+  {
+    "title": "Спарринг",
+    "description": "Красный и синий углы. Сравните форму локтей, посадку перчаток, защиту головы, движение корпуса и отражение в глубине зала.",
+    "pair": [
+      {
+        "id": "e1Gym132/ScreenShot00007.png",
+        "hash": "54b4af3bf7504887010d1b7c745dc2c9dc4d4aefa989dbcecb390df1ed477a98"
+      },
+      {
+        "id": "h1Gym132/ScreenShot00007.png",
+        "hash": "e713e7f13c3f400ad37e6b732252bc9dcd8d5c4d760a39489a96d062e9480184"
+      }
+    ]
+  },
+  {
+    "title": "Стойка",
+    "description": "Та же пара в защите. На ринге видны швы и складки футболок. Основа лица у спортсменов общая.",
+    "pair": [
+      {
+        "id": "e1Gym132/ScreenShot00006.png",
+        "hash": "c5e38129aa02f1b9f81a9d544e7387d2b084dadbbe3bfa8d299156d2c268ef9e"
+      },
+      {
+        "id": "h1Gym132/ScreenShot00006.png",
+        "hash": "d3b34b5730f9f5b542613b54c05c75b5d349e1dc90982c13cc0ce26edcebd8c1"
+      }
+    ]
+  },
+  {
+    "title": "Работа в парах",
+    "description": "Вторая пара в зале. Оцените положение предплечий, кистей и шлема.",
+    "pair": [
+      {
+        "id": "e1Gym132/ScreenShot00005.png",
+        "hash": "70e83fe4514e34fc3fcfb51256c40d79d5e5701906d14ab83cb8fab76d178536"
+      },
+      {
+        "id": "h1Gym132/ScreenShot00005.png",
+        "hash": "89f1a5612024a2142aa9e059d4614c6c58230c8d648d2c567f897ad664cfc616"
+      }
+    ]
+  },
+  {
+    "title": "Токарный станок",
+    "description": "Лимбы и таблички станка, проводка, рабочий у рукоятки.",
+    "pair": [
+      {
+        "id": "e1Works14/ScreenShot00006.png",
+        "hash": "36741bc5cdc2e9658aa4aedaccc3cdb75d634cabb2ebaabfc3eecc01c2999885"
+      },
+      {
+        "id": "h1Works14/ScreenShot00006.png",
+        "hash": "4641ef772024f72861950260f9d1a38166184666bba154968abdac8f0b8d8264"
+      }
+    ]
+  },
+  {
+    "title": "Сверление",
+    "description": "В этом ракурсе видны руки оператора, маховик и кабель питания.",
+    "pair": [
+      {
+        "id": "e1Works14/ScreenShot00007.png",
+        "hash": "3376c1fff6b31de889b9491444fa43b84299652b0ea98f808325afa40ea9bbc1"
+      },
+      {
+        "id": "h1Works14/ScreenShot00007.png",
+        "hash": "97a5400a6f2a35e05d3c90ff52cf51272368e48050ed7c5eb98a33b7327cb8bf"
+      }
+    ]
+  },
+  {
+    "title": "Цех",
+    "description": "Сравните спину и рукава, положение рук на приводах и детали вытяжки.",
+    "pair": [
+      {
+        "id": "e1Works14/ScreenShot00008.png",
+        "hash": "4a0c248d3f4114ede6ad62feac5134ea6e25ec65789ae911718d391bf82fb88d"
+      },
+      {
+        "id": "h1Works14/ScreenShot00008.png",
+        "hash": "d58b3dcdb2a1ed54db35cdc106158f0d951c1bc4cc9b407af7323b363536452c"
+      }
+    ]
+  },
+  {
+    "title": "Двор",
+    "description": "Общий вид двора. Сравните силуэты крон, просветы, прикорневые участки и фасад пятиэтажки.",
+    "pair": [
+      {
+        "id": "preFTrees16/ScreenShot00003.png",
+        "hash": "3855ada04d30d506d52d7364834b766281bcd379520207761247660298d47c33"
+      },
+      {
+        "id": "h1Trees16/ScreenShot00003.png",
+        "hash": "a332d4812a29793ed51ccf64755d49b17075278c4948d8466a6356bf761b106f"
+      }
+    ]
+  },
+  {
+    "title": "Берёза",
+    "description": "Новые разветвления и объём листвы у подъезда.",
+    "pair": [
+      {
+        "id": "preFTrees16/ScreenShot00001.png",
+        "hash": "bfa0155f06e60b0d70e2e9795d01d80d7ce3e41a60bb709e9a5a5458979304ca"
+      },
+      {
+        "id": "h1Trees16/ScreenShot00001.png",
+        "hash": "d10432e4662598fe88f380ddc441e4c5dbf1664943d2021467bc18a333a04989"
+      }
+    ]
+  },
+  {
+    "title": "Листья",
+    "description": "Крупный план. Форма отдельных листьев и просветы между соседними ветвями.",
+    "pair": [
+      {
+        "id": "preFTrees16/ScreenShot00004.png",
+        "hash": "2da679583f23c4db5fb14bd87a365b4542b87478dd2c75c225cfc181018767a2"
+      },
+      {
+        "id": "h1Trees16/ScreenShot00004.png",
+        "hash": "b546ee75d40eee8801e00d54e3b9e231710a8703c14e9cba0cd23b6e5862b325"
+      }
+    ]
+  },
+  {
+    "title": "Газон",
+    "description": "Низкая трава, отдельные высокие побеги, цветы, открытый грунт и мелкие камни.",
+    "pair": [
+      {
+        "id": "preFTrees16/ScreenShot00005.png",
+        "hash": "32fb2ce779435f98020ace3b059207cdb259112fe1ac058c618181801781ea8a"
+      },
+      {
+        "id": "h1Trees16/ScreenShot00005.png",
+        "hash": "f06eb4881caadb2093b28a7748b8263129421b8855f05aa1fa07fc91e8936b1b"
+      }
+    ]
+  },
+  {
+    "title": "Корни",
+    "description": "У основания ствола изменились геометрия корней и распределение листвы.",
+    "pair": [
+      {
+        "id": "preFTrees16/ScreenShot00006.png",
+        "hash": "7fc313e8859bb70643e06d7e77d06293d1bd359cb68805f68a12b9c6fac8c72a"
+      },
+      {
+        "id": "h1Trees16/ScreenShot00006.png",
+        "hash": "9d73cc38dfc3fca0d7a4a949b0abc8819b32d63afa3be08e82bf96a23bea0c9c"
+      }
+    ]
+  },
+  {
+    "title": "Балконы",
+    "description": "Сравните верхний левый балкон, решётки, ящики и остекление. Это один из 20 обработанных домов.",
+    "pair": [
+      {
+        "id": "e1City15/ScreenShot00000.png",
+        "hash": "f2dc0e50f6b50d442b3a86bfa119eaebd91d39df0f44ace9e416878f1b951789"
+      },
+      {
+        "id": "h1City15/ScreenShot00000.png",
+        "hash": "7897acc1e53f571788c048baab608c19f3db57e93c7e07aa8c4ffb06c3485758"
+      }
+    ]
+  },
+  {
+    "title": "Площадка",
+    "description": "Рябина у детской площадки. Её крона скорректирована после первого прогона.",
+    "pair": [
+      {
+        "id": "e1City15/ScreenShot00001.png",
+        "hash": "6ac11654e568ef062abfc5d99bb6d00d26ca7c7e912caa1f1b4342a6b550969d"
+      },
+      {
+        "id": "h1City15/ScreenShot00001.png",
+        "hash": "912fa1a4bca1a07eb58537a20c4849e1c3316c766471d174e4ef4736173d1f44"
+      }
+    ]
+  },
+  {
+    "title": "Окна",
+    "description": "Окна над подъездом и ветви перед фасадом. Один неподвижный ракурс показывает вид комнат, но не проверяет параллакс.",
+    "pair": [
+      {
+        "id": "preFStreet/ScreenShot00005.png",
+        "hash": "8dd64f240fafd287ce2857cdae47dcae4470925bf7060ba5659daa82e0fd311a"
+      },
+      {
+        "id": "h1Street/ScreenShot00005.png",
+        "hash": "d742c0c7ea09441e8b84357cd96469d02e72bbf3f48d2ed3c755d70fc6542736"
+      }
+    ]
+  },
+  {
+    "title": "Адресная табличка",
+    "description": "Ввод кабеля перенесён к карнизу. Ближние физические комнаты сохранились.",
+    "pair": [
+      {
+        "id": "preFStreet/ScreenShot00007.png",
+        "hash": "f8037f50c2becbf1d336a75bae956c191b8f2b34d63dac8ff9eb9b1fdac2e656"
+      },
+      {
+        "id": "h1Street/ScreenShot00007.png",
+        "hash": "8dad9723ebdf2c821f74891c2d3ad82a8ef22f8b73aee69436d03577c83765a8"
+      }
+    ]
+  },
+  {
+    "title": "Подъём",
+    "description": "Проверка обзора между берёзой и балконом во время подъёма.",
+    "pair": [
+      {
+        "id": "preFBalcony134/ScreenShot00002.png",
+        "hash": "f8c0f50f4e69a37163a437912094f48323b9a107212b920d5c9f630dccb5679d"
+      },
+      {
+        "id": "h1Balcony134/ScreenShot00002.png",
+        "hash": "155b814f42c5c7ff04edd5457c591999ec24b26d5e1a954a62802fffa804946d"
+      }
+    ]
+  },
+  {
+    "title": "Гаражи",
+    "description": "Створки ворот, петли и запорный узел.",
+    "pair": [
+      {
+        "id": "e1Climb135/ScreenShot00003.png",
+        "hash": "8aff91acb517889fe52452faf4c1952d820b1f6065aeeae4a66a9047cce32321"
+      },
+      {
+        "id": "h1Climb135/ScreenShot00003.png",
+        "hash": "adb34c4c86faadc13eaf6888527ce84ad46808c5ac7ecae3143dc3202c39c0be"
+      }
+    ]
+  },
+  {
+    "title": "Кровля",
+    "description": "Фальцы кровли и примыкания вентиляционных труб крупным планом.",
+    "pair": [
+      {
+        "id": "e1Climb135/ScreenShot00047.png",
+        "hash": "4c0eb72c969f1509bfe58271b722548fa27832c1cc94800f7d9165a67cb72522"
+      },
+      {
+        "id": "h1Climb135/ScreenShot00047.png",
+        "hash": "9090d6662d8f5fec340d39ccbe6706c5f6f13727b345450bc7ca568d8b347bee"
+      }
+    ]
+  },
+  {
+    "title": "Груша · правая",
+    "description": "Две тестовые версии. Сравните угол удара, положение локтя и линию запястья рядом с грушей.",
+    "pair": [
+      {
+        "id": "g1ClubF/ScreenShot00173.png",
+        "hash": "6006f8b6afe7b74665d58adf0707013fe2313941529bdea9cc7bec9038a4335a"
+      },
+      {
+        "id": "h1ClubF/ScreenShot00173.png",
+        "hash": "c930c311bba1bba9c7690e11465d04ebb800c4ae14d4a7d500984b982a9977e8"
+      }
+    ]
+  },
+  {
+    "title": "Груша · левая",
+    "description": "Исправление бокового залома перчатки. Сравните ось предплечья с направлением кулака в момент контакта.",
+    "pair": [
+      {
+        "id": "g1ClubF/ScreenShot00209.png",
+        "hash": "ad015248b68c5259d3a42a4b69907d1717bb571374c0fd0af2bb709bb0ddf5ef"
+      },
+      {
+        "id": "h1ClubF/ScreenShot00209.png",
+        "hash": "36425bc225aa6091aa584c764c4b06b9437b86cbe9a70ed1871fc73c82c154f0"
+      }
+    ]
+  }
+]

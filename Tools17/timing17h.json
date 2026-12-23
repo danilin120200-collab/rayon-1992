@@ -1,0 +1,262 @@
+{
+  "benchCheckH": [
+    {
+      "frame": 84,
+      "at": 1.6411,
+      "FrameTime": 69.4772,
+      "GameThreadTime": 4.624,
+      "RenderThreadTime": 6.8706,
+      "RHIThreadTime": 5.1316,
+      "GPUTime": 17.9296,
+      "RHI/DrawCalls": 1027.0,
+      "GPU/Lights": 1.8525,
+      "GPU/ShadowDepths": 2.5744
+    },
+    {
+      "frame": 416,
+      "at": 5.78134,
+      "FrameTime": 64.0971,
+      "GameThreadTime": 5.0648,
+      "RenderThreadTime": 100.3368,
+      "RHIThreadTime": 131.5926,
+      "GPUTime": 12.9935,
+      "RHI/DrawCalls": 1014.0,
+      "GPU/Lights": 1.6724,
+      "GPU/ShadowDepths": 1.7476
+    },
+    {
+      "frame": 417,
+      "at": 5.89296,
+      "FrameTime": 111.6222,
+      "GameThreadTime": 3.6583,
+      "RenderThreadTime": 8.2486,
+      "RHIThreadTime": 4.1858,
+      "GPUTime": 169.0083,
+      "RHI/DrawCalls": 1250.0,
+      "GPU/Lights": 1.7355,
+      "GPU/ShadowDepths": 2.367
+    }
+  ],
+  "benchCheckH2": [
+    {
+      "frame": 83,
+      "at": 1.62661,
+      "FrameTime": 56.9933,
+      "GameThreadTime": 3.7519,
+      "RenderThreadTime": 6.0624,
+      "RHIThreadTime": 4.2093,
+      "GPUTime": 18.8445,
+      "RHI/DrawCalls": 1011.0,
+      "GPU/Lights": 2.1002,
+      "GPU/ShadowDepths": 2.5476
+    },
+    {
+      "frame": 415,
+      "at": 5.79449,
+      "FrameTime": 63.9606,
+      "GameThreadTime": 4.0838,
+      "RenderThreadTime": 92.3174,
+      "RHIThreadTime": 114.6589,
+      "GPUTime": 12.8516,
+      "RHI/DrawCalls": 1014.0,
+      "GPU/Lights": 1.6663,
+      "GPU/ShadowDepths": 3.1989
+    },
+    {
+      "frame": 416,
+      "at": 5.89793,
+      "FrameTime": 103.4375,
+      "GameThreadTime": 3.8761,
+      "RenderThreadTime": 6.8418,
+      "RHIThreadTime": 3.5569,
+      "GPUTime": 158.081,
+      "RHI/DrawCalls": 1252.0,
+      "GPU/Lights": 1.7585,
+      "GPU/ShadowDepths": 1.5136
+    }
+  ],
+  "InsightsH3": [
+    {
+      "frame": 85,
+      "at": 1.64745,
+      "FrameTime": 78.6623,
+      "GameThreadTime": 5.4435,
+      "RenderThreadTime": 6.6748,
+      "RHIThreadTime": 3.9117,
+      "GPUTime": 18.0466,
+      "RHI/DrawCalls": 1009.0
+    },
+    {
+      "frame": 416,
+      "at": 5.77539,
+      "FrameTime": 64.3899,
+      "GameThreadTime": 7.059,
+      "RenderThreadTime": 97.5672,
+      "RHIThreadTime": 122.6241,
+      "GPUTime": 12.3002,
+      "RHI/DrawCalls": 1014.0
+    },
+    {
+      "frame": 417,
+      "at": 5.88448,
+      "FrameTime": 109.0838,
+      "GameThreadTime": 5.0425,
+      "RenderThreadTime": 7.4758,
+      "RHIThreadTime": 3.3754,
+      "GPUTime": 166.4881,
+      "RHI/DrawCalls": 1250.0
+    }
+  ],
+  "insights": {
+    "traceSHA": "a22a0b8c25763264a02f2b636263ae9044741f04395344b1c9e28b2d33f5190a",
+    "size": 150977086,
+    "exportSHA": "fd8a7de5046cc65b119d4492348891c7008272ad803cff699ad84b5184c38caa",
+    "timers": 5367,
+    "sample": [
+      {
+        "Name": "BasePass",
+        "Count": "2273",
+        "I.Avg": "0.001301",
+        "I.Max": "0.144806",
+        "E.Avg": "0.000007",
+        "E.Max": "0.000050"
+      },
+      {
+        "Name": "ShadowDepths",
+        "Count": "2264",
+        "I.Avg": "0.002244",
+        "I.Max": "0.367072",
+        "E.Avg": "0.000003",
+        "E.Max": "0.000021"
+      },
+      {
+        "Name": "Lights",
+        "Count": "2267",
+        "I.Avg": "0.003915",
+        "I.Max": "0.031430",
+        "E.Avg": "0.000002",
+        "E.Max": "0.000933"
+      },
+      {
+        "Name": "BatchedLights",
+        "Count": "2267",
+        "I.Avg": "0.001470",
+        "I.Max": "0.005296",
+        "E.Avg": "0.001470",
+        "E.Max": "0.005296"
+      },
+      {
+        "Name": "UnbatchedLights",
+        "Count": "2258",
+        "I.Avg": "0.002450",
+        "I.Max": "0.026132",
+        "E.Avg": "0.000004",
+        "E.Max": "0.000955"
+      },
+      {
+        "Name": "SubsurfaceScattering",
+        "Count": "2200",
+        "I.Avg": "0.000556",
+        "I.Max": "0.045494",
+        "E.Avg": "0.000002",
+        "E.Max": "0.001089"
+      },
+      {
+        "Name": "SubsurfaceScattering",
+        "Count": "2200",
+        "I.Avg": "0.000554",
+        "I.Max": "0.045494",
+        "E.Avg": "0.000554",
+        "E.Max": "0.045494"
+      },
+      {
+        "Name": "RHI_SubmitToGPU",
+        "Count": "25009",
+        "I.Avg": "0.000034",
+        "I.Max": "0.093798",
+        "E.Avg": "0.000034",
+        "E.Max": "0.093798"
+      },
+      {
+        "Name": "FEngineLoop::Tick",
+        "Count": "2259",
+        "I.Avg": "0.014683",
+        "I.Max": "2.162004",
+        "E.Avg": "0.000005",
+        "E.Max": "0.000119"
+      },
+      {
+        "Name": "ShadowDepths",
+        "Count": "28713",
+        "I.Avg": "0.000054",
+        "I.Max": "0.001874",
+        "E.Avg": "0.000001",
+        "E.Max": "0.000054"
+      },
+      {
+        "Name": "Lights",
+        "Count": "6820",
+        "I.Avg": "0.000152",
+        "I.Max": "0.001269",
+        "E.Avg": "0.000001",
+        "E.Max": "0.000047"
+      },
+      {
+        "Name": "BatchedLights",
+        "Count": "6811",
+        "I.Avg": "0.000079",
+        "I.Max": "0.000832",
+        "E.Avg": "0.000079",
+        "E.Max": "0.000832"
+      },
+      {
+        "Name": "UnbatchedLights",
+        "Count": "6798",
+        "I.Avg": "0.000071",
+        "I.Max": "0.000762",
+        "E.Avg": "0.000005",
+        "E.Max": "0.000117"
+      },
+      {
+        "Name": "SubsurfaceScattering",
+        "Count": "6624",
+        "I.Avg": "0.000090",
+        "I.Max": "0.001506",
+        "E.Avg": "0.000002",
+        "E.Max": "0.000092"
+      },
+      {
+        "Name": "SubsurfaceScattering",
+        "Count": "6624",
+        "I.Avg": "0.000088",
+        "I.Max": "0.001502",
+        "E.Avg": "0.000088",
+        "E.Max": "0.001502"
+      },
+      {
+        "Name": "BS_Sample17",
+        "Count": "2629",
+        "I.Avg": "0.000023",
+        "I.Max": "0.000200",
+        "E.Avg": "0.000023",
+        "E.Max": "0.000200"
+      },
+      {
+        "Name": "BasePass",
+        "Count": "21833",
+        "I.Avg": "0.000055",
+        "I.Max": "0.101519",
+        "E.Avg": "0.000004",
+        "E.Max": "0.000180"
+      },
+      {
+        "Name": "RHIThreadLock_Wait",
+        "Count": "11192",
+        "I.Avg": "0.000268",
+        "I.Max": "0.071656",
+        "E.Avg": "0.000268",
+        "E.Max": "0.071656"
+      }
+    ]
+  }
+}

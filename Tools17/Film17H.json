@@ -1,0 +1,14 @@
+{
+  "h1ForgeF": {
+    "firstFrame": 0,
+    "frames": 226,
+    "offset": 0.0,
+    "duration": 7.533333333333333
+  },
+  "h1ClubF": {
+    "firstFrame": 0,
+    "frames": 226,
+    "offset": 7.533333333333333,
+    "duration": 7.533333333333333
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "A": 151,
+  "M": 2,
+  "pak": 10189,
+  "delta": 178,
+  "left_out": [
+    "Rayon1992/Content/Courtyard/SM_Control17F0.uasset",
+    "Rayon1992/Content/Courtyard/SM_Control17F1.uasset",
+    "Rayon1992/Content/Courtyard/SM_Joinery17F_0_a230f6a5a.uasset",
+    "Rayon1992/Content/Courtyard/SM_Joinery17F_10_14e61a8ee.uasset",
+    "Rayon1992/Content/Courtyard/SM_Joinery17F_1_f0a137a07.uasset",
+    "Rayon1992/Content/Courtyard/SM_Joinery17F_2_880883cd5.uasset",
+    "Rayon1992/Content/Courtyard/SM_Joinery17F_3_a15b8184d.uasset",
+    "Rayon1992/Content/Courtyard/SM_Joinery17F_4_860df7d5e.uasset",
+    "Rayon1992/Content/Courtyard/SM_Joinery17F_5_fb5a502f8.uasset",
+    "Rayon1992/Content/Courtyard/SM_Joinery17F_6_d27b949c8.uasset",
+    "Rayon1992/Content/Courtyard/SM_Joinery17F_7_b5314e2c9.uasset",
+    "Rayon1992/Content/Courtyard/SM_Joinery17F_8_3132d62de.uasset",
+    "Rayon1992/Content/Courtyard/SM_Joinery17F_9_48189ff70.uasset",
+    "Rayon1992/Content/Courtyard/SM_Kit17FBorisl.uasset",
+    "Rayon1992/Content/Courtyard/SM_Kit17FBorisr.uasset",
+    "Rayon1992/Content/Courtyard/SM_Kit17FGlebl.uasset",
+    "Rayon1992/Content/Courtyard/SM_Kit17FGlebr.uasset",
+    "Rayon1992/Content/Courtyard/SM_Kit17FIgorl.uasset",
+    "Rayon1992/Content/Courtyard/SM_Kit17FIgorr.uasset",
+    "Rayon1992/Content/Courtyard/SM_Kit17FMishal.uasset",
+    "Rayon1992/Content/Courtyard/SM_Kit17FMishar.uasset",
+    "Rayon1992/Content/Courtyard/SM_Kit17FOlegl.uasset",
+    "Rayon1992/Content/Courtyard/SM_Kit17FOlegr.uasset",
+    "Rayon1992/Content/Courtyard/SM_Kit17FSashal.uasset",
+    "Rayon1992/Content/Courtyard/SM_Kit17FSashar.uasset"
+  ]
+}
