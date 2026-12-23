@@ -1,0 +1,18 @@
+{
+  "metrics": "Minimum finger axis to nozzle cylinder surface in cm; 193 poses, 19 samples per finger. Not a skin test.",
+  "maxIKErrorCm": 9.928547664004924e-14,
+  "original": {
+    "index": 1.227,
+    "middle": -0.7297,
+    "ring": -0.8014,
+    "pinky": -2.2007,
+    "thumb": -2.0275
+  },
+  "updated": {
+    "index": 0.803,
+    "middle": 0.7212,
+    "ring": 1.1047,
+    "pinky": 0.7343,
+    "thumb": 0.7281
+  }
+}

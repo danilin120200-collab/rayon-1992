@@ -1,0 +1,55 @@
+{
+  "metrics": "cm: thumb axis to rim surface; other finger axes to rim surface; thumb to four finger axes; not a skin test.",
+  "DriverC": {
+    "original": {
+      "l": [
+        0.629,
+        0.728,
+        0.739
+      ],
+      "r": [
+        0.632,
+        0.713,
+        1.478
+      ]
+    },
+    "adjusted": {
+      "l": [
+        0.841,
+        0.728,
+        3.498
+      ],
+      "r": [
+        0.818,
+        0.713,
+        3.547
+      ]
+    }
+  },
+  "RadioC": {
+    "original": {
+      "l": [
+        0.628,
+        0.728,
+        0.739
+      ],
+      "r": [
+        0.632,
+        -1.283,
+        1.453
+      ]
+    },
+    "adjusted": {
+      "l": [
+        0.84,
+        0.728,
+        3.498
+      ],
+      "r": [
+        0.818,
+        0.713,
+        2.479
+      ]
+    }
+  }
+}
