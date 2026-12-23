@@ -1,0 +1,691 @@
+{
+  "materials": [
+    "Panel",
+    "Iron",
+    "Flora16Silver",
+    "Flora16Bole",
+    "Flora16Stick",
+    "Flora16Spray",
+    "Flora16Hedge",
+    "Flora16Short",
+    "Flora16Under",
+    "Flora16Whisk",
+    "Flora16Stone",
+    "Flora16Loam",
+    "Flora16Field"
+  ],
+  "models": {
+    "Canopy16RimeTimber": {
+      "slots": [
+        "Flora16Silver"
+      ],
+      "tris": [
+        5672,
+        1184
+      ]
+    },
+    "Canopy16RimeLeaves": {
+      "slots": [
+        "Flora16Spray"
+      ],
+      "tris": [
+        5776,
+        1440
+      ]
+    },
+    "Hedge161": {
+      "slots": [
+        "Flora16Stick",
+        "Flora16Hedge"
+      ],
+      "tris": [
+        4524,
+        1092
+      ]
+    },
+    "Hedge160": {
+      "slots": [
+        "Flora16Stick",
+        "Flora16Hedge"
+      ],
+      "tris": [
+        4524,
+        1092
+      ]
+    },
+    "Canopy16LindenForkTimber": {
+      "slots": [
+        "Flora16Bole"
+      ],
+      "tris": [
+        4448,
+        944
+      ]
+    },
+    "Canopy16LindenForkLeaves": {
+      "slots": [
+        "Flora16Spray"
+      ],
+      "tris": [
+        4008,
+        1008
+      ]
+    },
+    "Canopy16NorwayTimber": {
+      "slots": [
+        "Flora16Bole"
+      ],
+      "tris": [
+        4856,
+        1024
+      ]
+    },
+    "Canopy16NorwayLeaves": {
+      "slots": [
+        "Flora16Spray"
+      ],
+      "tris": [
+        4616,
+        1152
+      ]
+    },
+    "Hedge163": {
+      "slots": [
+        "Flora16Stick",
+        "Flora16Hedge"
+      ],
+      "tris": [
+        4524,
+        1092
+      ]
+    },
+    "Canopy16BetulaTimber": {
+      "slots": [
+        "Flora16Silver"
+      ],
+      "tris": [
+        6080,
+        1264
+      ]
+    },
+    "Canopy16BetulaLeaves": {
+      "slots": [
+        "Flora16Spray"
+      ],
+      "tris": [
+        6352,
+        1584
+      ]
+    },
+    "Hedge162": {
+      "slots": [
+        "Flora16Stick",
+        "Flora16Hedge"
+      ],
+      "tris": [
+        4524,
+        1092
+      ]
+    },
+    "Canopy16PyramidTimber": {
+      "slots": [
+        "Flora16Bole"
+      ],
+      "tris": [
+        5024,
+        1424
+      ]
+    },
+    "Canopy16PyramidLeaves": {
+      "slots": [
+        "Flora16Spray"
+      ],
+      "tris": [
+        7480,
+        1872
+      ]
+    },
+    "Canopy16LindenTimber": {
+      "slots": [
+        "Flora16Bole"
+      ],
+      "tris": [
+        4856,
+        1024
+      ]
+    },
+    "Canopy16LindenLeaves": {
+      "slots": [
+        "Flora16Spray"
+      ],
+      "tris": [
+        4616,
+        1152
+      ]
+    },
+    "Canopy16NorwayGreenTimber": {
+      "slots": [
+        "Flora16Bole"
+      ],
+      "tris": [
+        4448,
+        944
+      ]
+    },
+    "Canopy16NorwayGreenLeaves": {
+      "slots": [
+        "Flora16Spray"
+      ],
+      "tris": [
+        4024,
+        1008
+      ]
+    },
+    "Canopy16Rowan": {
+      "slots": [
+        "Flora16Bole",
+        "Flora16Spray"
+      ],
+      "tris": [
+        7468,
+        1684
+      ]
+    },
+    "Canopy16AspenTimber": {
+      "slots": [
+        "Flora16Bole"
+      ],
+      "tris": [
+        4760,
+        1344
+      ]
+    },
+    "Canopy16AspenLeaves": {
+      "slots": [
+        "Flora16Spray"
+      ],
+      "tris": [
+        6928,
+        1728
+      ]
+    },
+    "Canopy16LindenFork": {
+      "slots": [
+        "Flora16Bole",
+        "Flora16Spray"
+      ],
+      "tris": [
+        8456,
+        1952
+      ]
+    },
+    "Canopy16Aspen": {
+      "slots": [
+        "Flora16Bole",
+        "Flora16Spray"
+      ],
+      "tris": [
+        11688,
+        3072
+      ]
+    },
+    "Canopy16Betula": {
+      "slots": [
+        "Flora16Silver",
+        "Flora16Spray"
+      ],
+      "tris": [
+        12432,
+        2848
+      ]
+    },
+    "Canopy16Norway": {
+      "slots": [
+        "Flora16Bole",
+        "Flora16Spray"
+      ],
+      "tris": [
+        9472,
+        2176
+      ]
+    },
+    "Canopy16NorwayGreen": {
+      "slots": [
+        "Flora16Bole",
+        "Flora16Spray"
+      ],
+      "tris": [
+        8472,
+        1952
+      ]
+    },
+    "Canopy16Pyramid": {
+      "slots": [
+        "Flora16Bole",
+        "Flora16Spray"
+      ],
+      "tris": [
+        12504,
+        3296
+      ]
+    },
+    "Canopy16Rime": {
+      "slots": [
+        "Flora16Silver",
+        "Flora16Spray"
+      ],
+      "tris": [
+        11448,
+        2624
+      ]
+    },
+    "Canopy16Linden": {
+      "slots": [
+        "Flora16Bole",
+        "Flora16Spray"
+      ],
+      "tris": [
+        9472,
+        2176
+      ]
+    },
+    "Sward161": {
+      "slots": [
+        "Flora16Short",
+        "Flora16Whisk",
+        "Flora16Under",
+        "Flora16Stone"
+      ],
+      "tris": [
+        10399,
+        1122
+      ]
+    },
+    "Sward162": {
+      "slots": [
+        "Flora16Short",
+        "Flora16Whisk",
+        "Flora16Under",
+        "Flora16Stone"
+      ],
+      "tris": [
+        7002,
+        664
+      ]
+    },
+    "Sward163": {
+      "slots": [
+        "Flora16Short",
+        "Flora16Whisk",
+        "Flora16Under",
+        "Flora16Stone"
+      ],
+      "tris": [
+        10608,
+        916
+      ]
+    },
+    "Sward164": {
+      "slots": [
+        "Flora16Short",
+        "Flora16Whisk",
+        "Flora16Under",
+        "Flora16Stone"
+      ],
+      "tris": [
+        10673,
+        1166
+      ]
+    },
+    "Sward165": {
+      "slots": [
+        "Flora16Short",
+        "Flora16Whisk",
+        "Flora16Under",
+        "Flora16Stone"
+      ],
+      "tris": [
+        14237,
+        1758
+      ]
+    },
+    "Sward166": {
+      "slots": [
+        "Flora16Short",
+        "Flora16Whisk",
+        "Flora16Under",
+        "Flora16Stone"
+      ],
+      "tris": [
+        10896,
+        1362
+      ]
+    },
+    "Sward167": {
+      "slots": [
+        "Flora16Short",
+        "Flora16Whisk",
+        "Flora16Under",
+        "Flora16Stone"
+      ],
+      "tris": [
+        14935,
+        2002
+      ]
+    },
+    "Sward168": {
+      "slots": [
+        "Flora16Short",
+        "Flora16Whisk",
+        "Flora16Under",
+        "Flora16Stone"
+      ],
+      "tris": [
+        16726,
+        2256
+      ]
+    },
+    "Sward169": {
+      "slots": [
+        "Flora16Short",
+        "Flora16Whisk",
+        "Flora16Under",
+        "Flora16Stone"
+      ],
+      "tris": [
+        7754,
+        840
+      ]
+    }
+  },
+  "targets": {
+    "Tree137_BirchNear_11_Bark": "Canopy16RimeTimber",
+    "Tree137_BirchNear_11_Crown": "Canopy16RimeLeaves",
+    "BushNear_12": "Hedge161",
+    "BushNear_13": "Hedge160",
+    "Tree137_OakNear_14_Bark": "Canopy16LindenForkTimber",
+    "Tree137_OakNear_14_Crown": "Canopy16LindenForkLeaves",
+    "BushNear_15": "Hedge160",
+    "BushNear_16": "Hedge160",
+    "Tree137_OchreNear_17_Bark": "Canopy16NorwayTimber",
+    "Tree137_OchreNear_17_Crown": "Canopy16NorwayLeaves",
+    "BushNear_18": "Hedge160",
+    "HazelNear_19": "Hedge163",
+    "Tree137_BirchNear_20_Bark": "Canopy16BetulaTimber",
+    "Tree137_BirchNear_20_Crown": "Canopy16BetulaLeaves",
+    "HazelNear_21": "Hedge162",
+    "BushNear_22": "Hedge161",
+    "Tree137_PoplarNear_23_Bark": "Canopy16PyramidTimber",
+    "Tree137_PoplarNear_23_Crown": "Canopy16PyramidLeaves",
+    "HazelNear_24": "Hedge162",
+    "BushNear_25": "Hedge161",
+    "Tree137_OakNear_26_Bark": "Canopy16LindenTimber",
+    "Tree137_OakNear_26_Crown": "Canopy16LindenLeaves",
+    "BushNear_27": "Hedge161",
+    "BushNear_28": "Hedge161",
+    "Tree137_BirchNear_29_Bark": "Canopy16BetulaTimber",
+    "Tree137_BirchNear_29_Crown": "Canopy16BetulaLeaves",
+    "BushNear_30": "Hedge161",
+    "BushNear_31": "Hedge160",
+    "Tree137_OakNear_32_Bark": "Canopy16LindenTimber",
+    "Tree137_OakNear_32_Crown": "Canopy16LindenLeaves",
+    "BushNear_33": "Hedge161",
+    "HazelNear_34": "Hedge162",
+    "Tree137_OchreNear_35_Bark": "Canopy16NorwayGreenTimber",
+    "Tree137_OchreNear_35_Crown": "Canopy16NorwayGreenLeaves",
+    "BushNear_36": "Hedge161",
+    "BushNear_37": "Hedge160",
+    "Tree137_BirchNear_38_Bark": "Canopy16RimeTimber",
+    "Tree137_BirchNear_38_Crown": "Canopy16RimeLeaves",
+    "BushNear_39": "Hedge160",
+    "BushNear_40": "Hedge160",
+    "SaplingNear_41": "Canopy16Rowan",
+    "Tree137_OakNear_42_Bark": "Canopy16LindenTimber",
+    "Tree137_OakNear_42_Crown": "Canopy16LindenLeaves",
+    "HazelNear_43": "Hedge163",
+    "BushNear_44": "Hedge161",
+    "Tree137_PoplarNear_45_Bark": "Canopy16AspenTimber",
+    "Tree137_PoplarNear_45_Crown": "Canopy16AspenLeaves",
+    "BushNear_46": "Hedge161",
+    "HazelNear_47": "Hedge162",
+    "Tree137_BirchNear_48_Bark": "Canopy16BetulaTimber",
+    "Tree137_BirchNear_48_Crown": "Canopy16BetulaLeaves",
+    "BushNear_49": "Hedge161",
+    "BushNear_50": "Hedge160",
+    "Oak_51": "Canopy16LindenFork",
+    "Bush_52": "Hedge161",
+    "Hazel_53": "Hedge162",
+    "Bush_55": "Hedge160",
+    "HazelNear_56": "Hedge162",
+    "Poplar_57": "Canopy16Aspen",
+    "Bush_58": "Hedge160",
+    "Hazel_59": "Hedge163",
+    "Tree137_BirchNear_60_Bark": "Canopy16RimeTimber",
+    "Tree137_BirchNear_60_Crown": "Canopy16RimeLeaves",
+    "BushNear_61": "Hedge160",
+    "HazelNear_62": "Hedge163",
+    "Tree137_OchreNear_63_Bark": "Canopy16NorwayTimber",
+    "Tree137_OchreNear_63_Crown": "Canopy16NorwayLeaves",
+    "BushNear_64": "Hedge160",
+    "HazelNear_65": "Hedge163",
+    "SaplingNear_66": "Canopy16Rowan",
+    "Poplar_67": "Canopy16Aspen",
+    "Oak_68": "Canopy16LindenFork",
+    "Birch_69": "Canopy16Betula",
+    "Oak_70": "Canopy16LindenFork",
+    "Birch_71": "Canopy16Betula",
+    "Birch_72": "Canopy16Betula",
+    "Ochre_74": "Canopy16Norway",
+    "Ochre_75": "Canopy16NorwayGreen",
+    "Oak_76": "Canopy16LindenFork",
+    "Birch_77": "Canopy16Betula",
+    "Poplar_79": "Canopy16Pyramid",
+    "Poplar_80": "Canopy16Pyramid",
+    "Poplar_82": "Canopy16Pyramid",
+    "Oak_83": "Canopy16LindenFork",
+    "Birch_84": "Canopy16Rime",
+    "Poplar_86": "Canopy16Aspen",
+    "Birch_87": "Canopy16Betula",
+    "Oak_88": "Canopy16Linden",
+    "Birch_90": "Canopy16Betula",
+    "Oak_92": "Canopy16LindenFork",
+    "Oak_93": "Canopy16Linden",
+    "Ochre_94": "Canopy16NorwayGreen",
+    "Ochre_96": "Canopy16Norway",
+    "Birch_97": "Canopy16Rime",
+    "Poplar_98": "Canopy16Pyramid",
+    "Birch_99": "Canopy16Rime",
+    "Oak_100": "Canopy16LindenFork",
+    "Ochre_101": "Canopy16Norway",
+    "Tree137_OchreNear_145_Bark": "Canopy16NorwayGreenTimber",
+    "Tree137_OchreNear_145_Crown": "Canopy16NorwayGreenLeaves",
+    "Tree137_BirchNear_146_Bark": "Canopy16BetulaTimber",
+    "Tree137_BirchNear_146_Crown": "Canopy16BetulaLeaves",
+    "Tree137_PoplarNear_147_Bark": "Canopy16AspenTimber",
+    "Tree137_PoplarNear_147_Crown": "Canopy16AspenLeaves",
+    "Tree137_OakNear_148_Bark": "Canopy16LindenForkTimber",
+    "Tree137_OakNear_148_Crown": "Canopy16LindenForkLeaves",
+    "Tree137_BirchNear_149_Bark": "Canopy16BetulaTimber",
+    "Tree137_BirchNear_149_Crown": "Canopy16BetulaLeaves",
+    "BushNear_150": "Hedge161",
+    "Tree137_BirchNear_151_Bark": "Canopy16BetulaTimber",
+    "Tree137_BirchNear_151_Crown": "Canopy16BetulaLeaves",
+    "Tree137_OakNear_152_Bark": "Canopy16LindenTimber",
+    "Tree137_OakNear_152_Crown": "Canopy16LindenLeaves",
+    "BushNear_153": "Hedge161",
+    "Tree137_BirchNear_154_Bark": "Canopy16BetulaTimber",
+    "Tree137_BirchNear_154_Crown": "Canopy16BetulaLeaves",
+    "Tree137_OchreNear_155_Bark": "Canopy16NorwayGreenTimber",
+    "Tree137_OchreNear_155_Crown": "Canopy16NorwayGreenLeaves",
+    "Tree137_PoplarNear_156_Bark": "Canopy16AspenTimber",
+    "Tree137_PoplarNear_156_Crown": "Canopy16AspenLeaves",
+    "HazelNear_157": "Hedge162",
+    "Tree137_OchreNear_158_Bark": "Canopy16NorwayGreenTimber",
+    "Tree137_OchreNear_158_Crown": "Canopy16NorwayGreenLeaves",
+    "BushNear_159": "Hedge160",
+    "Tree137_BirchNear_160_Bark": "Canopy16BetulaTimber",
+    "Tree137_BirchNear_160_Crown": "Canopy16BetulaLeaves",
+    "Tree137_OakNear_161_Bark": "Canopy16LindenForkTimber",
+    "Tree137_OakNear_161_Crown": "Canopy16LindenForkLeaves",
+    "BushNear_162": "Hedge160",
+    "WestTrees134_0": "Canopy16Linden",
+    "WestTrees134_1": "Hedge163",
+    "WestTrees134_2": "Canopy16Pyramid",
+    "WestTrees134_3": "Hedge163",
+    "WestTrees134_4": "Canopy16NorwayGreen",
+    "WestTrees134_5": "Hedge162",
+    "WestTrees134_6": "Canopy16Rime",
+    "WestTrees134_7": "Hedge162",
+    "WestTrees134_8": "Canopy16Linden",
+    "WestTrees134_9": "Canopy16Aspen",
+    "WestTrees134_10": "Hedge162",
+    "WestTrees134_11": "Canopy16NorwayGreen",
+    "WestTrees134_12": "Hedge163",
+    "WestTrees134_13": "Canopy16Betula",
+    "WestTrees134_14": "Hedge163",
+    "WestTrees134_15": "Canopy16Linden",
+    "WestTrees134_16": "Hedge162",
+    "WestTrees134_17": "Canopy16Rime",
+    "WestTrees134_18": "Hedge160",
+    "WestTrees134_19": "Canopy16LindenFork",
+    "WestTrees134_20": "Hedge161",
+    "WestTrees134_21": "Canopy16Norway",
+    "WestTrees134_22": "Hedge161",
+    "WestTrees134_23": "Canopy16Betula",
+    "WestTrees134_24": "Hedge160",
+    "WestTrees134_25": "Canopy16LindenFork",
+    "WestTrees134_26": "Hedge160",
+    "WestTrees134_27": "Canopy16NorwayGreen",
+    "WestTrees134_28": "Hedge161",
+    "WestTrees134_29": "Canopy16Betula",
+    "WestTrees134_30": "Hedge161",
+    "WestTrees134_31": "Canopy16Linden",
+    "WestTrees134_32": "Hedge160",
+    "WestTrees134_33": "Canopy16NorwayGreen",
+    "WestTrees134_34": "Hedge160",
+    "WestTrees134_35": "Canopy16Aspen",
+    "WestTrees134_36": "Canopy16Rime",
+    "WestTrees134_37": "Canopy16Pyramid",
+    "WestTrees134_38": "Canopy16Rime",
+    "WestTrees134_39": "Canopy16Pyramid",
+    "WestTrees134_40": "Canopy16Betula",
+    "WestTrees134_41": "Canopy16Aspen",
+    "WestTrees134_42": "Canopy16Betula",
+    "WestTrees134_43": "Canopy16Aspen",
+    "WestTrees134_44": "Canopy16Rime",
+    "Split136_Gardens_8_1": "Sward161",
+    "Split136_Gardens_8_2": "Sward162",
+    "Split136_Gardens_8_3": "Sward163",
+    "Split136_Gardens_8_4": "Sward164",
+    "Split136_Gardens_8_5": "Sward165",
+    "Split136_Gardens_8_6": "Sward166",
+    "Split136_Gardens_8_7": "Sward167",
+    "Split136_Gardens_8_8": "Sward168",
+    "Split136_Gardens_8_9": "Sward169",
+    "CityTree14_0": "Canopy16Betula",
+    "CityTree14_1": "Canopy16Rime",
+    "CityTree14_2": "Canopy16Pyramid",
+    "CityTree14_3": "Canopy16Aspen",
+    "CityTree14_4": "Canopy16Aspen",
+    "CityTree14_5": "Canopy16Betula",
+    "CityTree14_6": "Canopy16Aspen",
+    "CityTree14_7": "Canopy16Betula",
+    "CityTree14_8": "Canopy16Norway",
+    "CityTree14_9": "Canopy16Rime",
+    "CityTree14_10": "Canopy16Norway",
+    "CityTree14_11": "Canopy16Rime",
+    "CityTree14_12": "Canopy16Rime",
+    "CityTree14_13": "Canopy16Pyramid",
+    "Rowan15_0": "Canopy16Pyramid",
+    "Rowan15_1": "Canopy16Rime",
+    "Rowan15_2": "Canopy16Norway",
+    "Rowan15_3": "Canopy16Aspen",
+    "Rowan15_4": "Canopy16Aspen",
+    "Rowan15_5": "Canopy16Pyramid",
+    "Rowan15_6": "Canopy16Rime",
+    "Rowan15_7": "Canopy16Betula",
+    "Rowan15_8": "Canopy16Betula"
+  },
+  "tree_positions": [
+    [
+      -16.1,
+      7.0
+    ],
+    [
+      -13.1,
+      4.1
+    ],
+    [
+      -4.18,
+      5.4
+    ],
+    [
+      3.68,
+      7.87
+    ],
+    [
+      16.0,
+      5.2
+    ],
+    [
+      13.8,
+      2.82
+    ],
+    [
+      -16.3,
+      -4.87
+    ],
+    [
+      -11.0,
+      -9.0
+    ],
+    [
+      12.0,
+      -4.0
+    ],
+    [
+      15.98,
+      -3.6
+    ],
+    [
+      -9.51,
+      -12.0
+    ],
+    [
+      -9.86,
+      -16.31
+    ],
+    [
+      10.88,
+      -14.0
+    ],
+    [
+      7.2,
+      -19.0
+    ],
+    [
+      12.82,
+      -20.400000000000002
+    ],
+    [
+      -11.8,
+      -18.0
+    ],
+    [
+      -15.0,
+      -19.0
+    ],
+    [
+      -16.4,
+      -12.0
+    ],
+    [
+      -0.87,
+      -19.62
+    ],
+    [
+      4.43,
+      -14.030000000000001
+    ]
+  ]
+}

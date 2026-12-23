@@ -1,0 +1,739 @@
+{
+  "models": {
+    "Canopy16RimeTimber": {
+      "path": "/Game/Courtyard/SM_Canopy17FRimeTimber_d280dddb38",
+      "slots": [
+        "Flora16Silver"
+      ],
+      "lods": 2,
+      "screen": 0.385,
+      "tris": [
+        11262,
+        1254
+      ]
+    },
+    "Canopy16RimeLeaves": {
+      "path": "/Game/Courtyard/SM_Canopy17FRimeLeaves_4183cec012",
+      "slots": [
+        "Flora16Spray"
+      ],
+      "lods": 2,
+      "screen": 0.385,
+      "tris": [
+        6120,
+        1224
+      ]
+    },
+    "Hedge161": {
+      "path": "/Game/Courtyard/SM_Hedge17F1_db067d0ec1",
+      "slots": [
+        "Flora16Stick",
+        "Flora16Hedge"
+      ],
+      "lods": 2,
+      "screen": 0.206,
+      "tris": [
+        4680,
+        504
+      ]
+    },
+    "Hedge160": {
+      "path": "/Game/Courtyard/SM_Hedge17F0_fab814d79e",
+      "slots": [
+        "Flora16Stick",
+        "Flora16Hedge"
+      ],
+      "lods": 2,
+      "screen": 0.206,
+      "tris": [
+        4290,
+        462
+      ]
+    },
+    "Canopy16LindenForkTimber": {
+      "path": "/Game/Courtyard/SM_Canopy17FLindenForkTimber_344c66ac51",
+      "slots": [
+        "Flora16Bole"
+      ],
+      "lods": 2,
+      "screen": 0.385,
+      "tris": [
+        10722,
+        1200
+      ]
+    },
+    "Canopy16LindenForkLeaves": {
+      "path": "/Game/Courtyard/SM_Canopy17FLindenForkLeaves_f01283a879",
+      "slots": [
+        "Flora16Spray"
+      ],
+      "lods": 2,
+      "screen": 0.385,
+      "tris": [
+        5760,
+        1152
+      ]
+    },
+    "Canopy16NorwayTimber": {
+      "path": "/Game/Courtyard/SM_Canopy17FNorwayTimber_f0ebf0f329",
+      "slots": [
+        "Flora16Bole"
+      ],
+      "lods": 2,
+      "screen": 0.385,
+      "tris": [
+        11166,
+        1254
+      ]
+    },
+    "Canopy16NorwayLeaves": {
+      "path": "/Game/Courtyard/SM_Canopy17FNorwayLeaves_04737386e9",
+      "slots": [
+        "Flora16Spray"
+      ],
+      "lods": 2,
+      "screen": 0.385,
+      "tris": [
+        6120,
+        1224
+      ]
+    },
+    "Hedge163": {
+      "path": "/Game/Courtyard/SM_Hedge17F3_22873225be",
+      "slots": [
+        "Flora16Stick",
+        "Flora16Hedge"
+      ],
+      "lods": 2,
+      "screen": 0.206,
+      "tris": [
+        5460,
+        588
+      ]
+    },
+    "Canopy16BetulaTimber": {
+      "path": "/Game/Courtyard/SM_Canopy17FBetulaTimber_8a8bceb60f",
+      "slots": [
+        "Flora16Silver"
+      ],
+      "lods": 2,
+      "screen": 0.385,
+      "tris": [
+        11706,
+        1308
+      ]
+    },
+    "Canopy16BetulaLeaves": {
+      "path": "/Game/Courtyard/SM_Canopy17FBetulaLeaves_51510c681a",
+      "slots": [
+        "Flora16Spray"
+      ],
+      "lods": 2,
+      "screen": 0.385,
+      "tris": [
+        6480,
+        1296
+      ]
+    },
+    "Hedge162": {
+      "path": "/Game/Courtyard/SM_Hedge17F2_94ce4de0c3",
+      "slots": [
+        "Flora16Stick",
+        "Flora16Hedge"
+      ],
+      "lods": 2,
+      "screen": 0.206,
+      "tris": [
+        5070,
+        546
+      ]
+    },
+    "Canopy16PyramidTimber": {
+      "path": "/Game/Courtyard/SM_Canopy17FPyramidTimber_cda08f1d04",
+      "slots": [
+        "Flora16Bole"
+      ],
+      "lods": 2,
+      "screen": 0.385,
+      "tris": [
+        12942,
+        1470
+      ]
+    },
+    "Canopy16PyramidLeaves": {
+      "path": "/Game/Courtyard/SM_Canopy17FPyramidLeaves_8d30506efb",
+      "slots": [
+        "Flora16Spray"
+      ],
+      "lods": 2,
+      "screen": 0.385,
+      "tris": [
+        7560,
+        1512
+      ]
+    },
+    "Canopy16LindenTimber": {
+      "path": "/Game/Courtyard/SM_Canopy17FLindenTimber_65a97dfbd3",
+      "slots": [
+        "Flora16Bole"
+      ],
+      "lods": 2,
+      "screen": 0.385,
+      "tris": [
+        11166,
+        1254
+      ]
+    },
+    "Canopy16LindenLeaves": {
+      "path": "/Game/Courtyard/SM_Canopy17FLindenLeaves_a2bb12cff4",
+      "slots": [
+        "Flora16Spray"
+      ],
+      "lods": 2,
+      "screen": 0.385,
+      "tris": [
+        6120,
+        1224
+      ]
+    },
+    "Canopy16NorwayGreenTimber": {
+      "path": "/Game/Courtyard/SM_Canopy17FNorwayGreenTimber_a5a6e1e9db",
+      "slots": [
+        "Flora16Bole"
+      ],
+      "lods": 2,
+      "screen": 0.385,
+      "tris": [
+        10722,
+        1200
+      ]
+    },
+    "Canopy16NorwayGreenLeaves": {
+      "path": "/Game/Courtyard/SM_Canopy17FNorwayGreenLeaves_3826a625a4",
+      "slots": [
+        "Flora16Spray"
+      ],
+      "lods": 2,
+      "screen": 0.385,
+      "tris": [
+        5760,
+        1152
+      ]
+    },
+    "Canopy16Rowan": {
+      "path": "/Game/Courtyard/SM_Canopy17FRowan_d5d9b9ba2b",
+      "slots": [
+        "Flora16Bole",
+        "Flora16Spray"
+      ],
+      "lods": 2,
+      "screen": 0.385,
+      "tris": [
+        14070,
+        1974
+      ]
+    },
+    "Canopy16AspenTimber": {
+      "path": "/Game/Courtyard/SM_Canopy17FAspenTimber_1d97510ec1",
+      "slots": [
+        "Flora16Bole"
+      ],
+      "lods": 2,
+      "screen": 0.385,
+      "tris": [
+        12498,
+        1416
+      ]
+    },
+    "Canopy16AspenLeaves": {
+      "path": "/Game/Courtyard/SM_Canopy17FAspenLeaves_ffc70e9f8b",
+      "slots": [
+        "Flora16Spray"
+      ],
+      "lods": 2,
+      "screen": 0.385,
+      "tris": [
+        7200,
+        1440
+      ]
+    },
+    "Canopy16LindenFork": {
+      "path": "/Game/Courtyard/SM_Canopy17FLindenFork_2ec99d3a18",
+      "slots": [
+        "Flora16Bole",
+        "Flora16Spray"
+      ],
+      "lods": 2,
+      "screen": 0.385,
+      "tris": [
+        16482,
+        2352
+      ]
+    },
+    "Canopy16Aspen": {
+      "path": "/Game/Courtyard/SM_Canopy17FAspen_e67640eafb",
+      "slots": [
+        "Flora16Bole",
+        "Flora16Spray"
+      ],
+      "lods": 2,
+      "screen": 0.385,
+      "tris": [
+        19698,
+        2856
+      ]
+    },
+    "Canopy16Betula": {
+      "path": "/Game/Courtyard/SM_Canopy17FBetula_08cdbf7a89",
+      "slots": [
+        "Flora16Silver",
+        "Flora16Spray"
+      ],
+      "lods": 2,
+      "screen": 0.385,
+      "tris": [
+        18186,
+        2604
+      ]
+    },
+    "Canopy16Norway": {
+      "path": "/Game/Courtyard/SM_Canopy17FNorway_b9187a1fce",
+      "slots": [
+        "Flora16Bole",
+        "Flora16Spray"
+      ],
+      "lods": 2,
+      "screen": 0.385,
+      "tris": [
+        17286,
+        2478
+      ]
+    },
+    "Canopy16NorwayGreen": {
+      "path": "/Game/Courtyard/SM_Canopy17FNorwayGreen_0871d1a6fa",
+      "slots": [
+        "Flora16Bole",
+        "Flora16Spray"
+      ],
+      "lods": 2,
+      "screen": 0.385,
+      "tris": [
+        16482,
+        2352
+      ]
+    },
+    "Canopy16Pyramid": {
+      "path": "/Game/Courtyard/SM_Canopy17FPyramid_f1c9d4fe9c",
+      "slots": [
+        "Flora16Bole",
+        "Flora16Spray"
+      ],
+      "lods": 2,
+      "screen": 0.385,
+      "tris": [
+        20502,
+        2982
+      ]
+    },
+    "Canopy16Rime": {
+      "path": "/Game/Courtyard/SM_Canopy17FRime_12d27f0b8c",
+      "slots": [
+        "Flora16Silver",
+        "Flora16Spray"
+      ],
+      "lods": 2,
+      "screen": 0.385,
+      "tris": [
+        17382,
+        2478
+      ]
+    },
+    "Canopy16Linden": {
+      "path": "/Game/Courtyard/SM_Canopy17FLinden_e38ce73bc7",
+      "slots": [
+        "Flora16Bole",
+        "Flora16Spray"
+      ],
+      "lods": 2,
+      "screen": 0.385,
+      "tris": [
+        17286,
+        2478
+      ]
+    },
+    "Sward161": {
+      "path": "/Game/Courtyard/SM_Sward17F1_c5af64336a",
+      "slots": [
+        "Flora16Short",
+        "Flora16Whisk",
+        "Flora16Under",
+        "Flora16Stone"
+      ],
+      "lods": 2,
+      "screen": 0.435,
+      "tris": [
+        13797,
+        1256
+      ]
+    },
+    "Sward162": {
+      "path": "/Game/Courtyard/SM_Sward17F2_65cf533ada",
+      "slots": [
+        "Flora16Short",
+        "Flora16Whisk",
+        "Flora16Under",
+        "Flora16Stone"
+      ],
+      "lods": 2,
+      "screen": 0.435,
+      "tris": [
+        8883,
+        834
+      ]
+    },
+    "Sward163": {
+      "path": "/Game/Courtyard/SM_Sward17F3_e1457769e8",
+      "slots": [
+        "Flora16Short",
+        "Flora16Whisk",
+        "Flora16Under",
+        "Flora16Stone"
+      ],
+      "lods": 2,
+      "screen": 0.435,
+      "tris": [
+        12930,
+        1032
+      ]
+    },
+    "Sward164": {
+      "path": "/Game/Courtyard/SM_Sward17F4_5acac888de",
+      "slots": [
+        "Flora16Short",
+        "Flora16Whisk",
+        "Flora16Under",
+        "Flora16Stone"
+      ],
+      "lods": 2,
+      "screen": 0.435,
+      "tris": [
+        14981,
+        1376
+      ]
+    },
+    "Sward165": {
+      "path": "/Game/Courtyard/SM_Sward17F5_37f8685100",
+      "slots": [
+        "Flora16Short",
+        "Flora16Whisk",
+        "Flora16Under",
+        "Flora16Stone"
+      ],
+      "lods": 2,
+      "screen": 0.435,
+      "tris": [
+        20516,
+        2086
+      ]
+    },
+    "Sward166": {
+      "path": "/Game/Courtyard/SM_Sward17F6_52b5b1fcad",
+      "slots": [
+        "Flora16Short",
+        "Flora16Whisk",
+        "Flora16Under",
+        "Flora16Stone"
+      ],
+      "lods": 2,
+      "screen": 0.435,
+      "tris": [
+        17455,
+        1792
+      ]
+    },
+    "Sward167": {
+      "path": "/Game/Courtyard/SM_Sward17F7_84af5d95a6",
+      "slots": [
+        "Flora16Short",
+        "Flora16Whisk",
+        "Flora16Under",
+        "Flora16Stone"
+      ],
+      "lods": 2,
+      "screen": 0.435,
+      "tris": [
+        24061,
+        2448
+      ]
+    },
+    "Sward168": {
+      "path": "/Game/Courtyard/SM_Sward17F8_3e36ec31d9",
+      "slots": [
+        "Flora16Short",
+        "Flora16Whisk",
+        "Flora16Under",
+        "Flora16Stone"
+      ],
+      "lods": 2,
+      "screen": 0.435,
+      "tris": [
+        27285,
+        2806
+      ]
+    },
+    "Sward169": {
+      "path": "/Game/Courtyard/SM_Sward17F9_feaf8b8116",
+      "slots": [
+        "Flora16Short",
+        "Flora16Whisk",
+        "Flora16Under",
+        "Flora16Stone"
+      ],
+      "lods": 2,
+      "screen": 0.435,
+      "tris": [
+        11531,
+        1026
+      ]
+    }
+  },
+  "targets": {
+    "Tree137_BirchNear_11_Bark": "Canopy17FRimeTimber_d280dddb38",
+    "Tree137_BirchNear_11_Crown": "Canopy17FRimeLeaves_4183cec012",
+    "BushNear_12": "Hedge17F1_db067d0ec1",
+    "BushNear_13": "Hedge17F0_fab814d79e",
+    "Tree137_OakNear_14_Bark": "Canopy17FLindenForkTimber_344c66ac51",
+    "Tree137_OakNear_14_Crown": "Canopy17FLindenForkLeaves_f01283a879",
+    "BushNear_15": "Hedge17F0_fab814d79e",
+    "BushNear_16": "Hedge17F0_fab814d79e",
+    "Tree137_OchreNear_17_Bark": "Canopy17FNorwayTimber_f0ebf0f329",
+    "Tree137_OchreNear_17_Crown": "Canopy17FNorwayLeaves_04737386e9",
+    "BushNear_18": "Hedge17F0_fab814d79e",
+    "HazelNear_19": "Hedge17F3_22873225be",
+    "Tree137_BirchNear_20_Bark": "Canopy17FBetulaTimber_8a8bceb60f",
+    "Tree137_BirchNear_20_Crown": "Canopy17FBetulaLeaves_51510c681a",
+    "HazelNear_21": "Hedge17F2_94ce4de0c3",
+    "BushNear_22": "Hedge17F1_db067d0ec1",
+    "Tree137_PoplarNear_23_Bark": "Canopy17FPyramidTimber_cda08f1d04",
+    "Tree137_PoplarNear_23_Crown": "Canopy17FPyramidLeaves_8d30506efb",
+    "HazelNear_24": "Hedge17F2_94ce4de0c3",
+    "BushNear_25": "Hedge17F1_db067d0ec1",
+    "Tree137_OakNear_26_Bark": "Canopy17FLindenTimber_65a97dfbd3",
+    "Tree137_OakNear_26_Crown": "Canopy17FLindenLeaves_a2bb12cff4",
+    "BushNear_27": "Hedge17F1_db067d0ec1",
+    "BushNear_28": "Hedge17F1_db067d0ec1",
+    "Tree137_BirchNear_29_Bark": "Canopy17FBetulaTimber_8a8bceb60f",
+    "Tree137_BirchNear_29_Crown": "Canopy17FBetulaLeaves_51510c681a",
+    "BushNear_30": "Hedge17F1_db067d0ec1",
+    "BushNear_31": "Hedge17F0_fab814d79e",
+    "Tree137_OakNear_32_Bark": "Canopy17FLindenTimber_65a97dfbd3",
+    "Tree137_OakNear_32_Crown": "Canopy17FLindenLeaves_a2bb12cff4",
+    "BushNear_33": "Hedge17F1_db067d0ec1",
+    "HazelNear_34": "Hedge17F2_94ce4de0c3",
+    "Tree137_OchreNear_35_Bark": "Canopy17FNorwayGreenTimber_a5a6e1e9db",
+    "Tree137_OchreNear_35_Crown": "Canopy17FNorwayGreenLeaves_3826a625a4",
+    "BushNear_36": "Hedge17F1_db067d0ec1",
+    "BushNear_37": "Hedge17F0_fab814d79e",
+    "Tree137_BirchNear_38_Bark": "Canopy17FRimeTimber_d280dddb38",
+    "Tree137_BirchNear_38_Crown": "Canopy17FRimeLeaves_4183cec012",
+    "BushNear_39": "Hedge17F0_fab814d79e",
+    "BushNear_40": "Hedge17F0_fab814d79e",
+    "SaplingNear_41": "Canopy17FRowan_d5d9b9ba2b",
+    "Tree137_OakNear_42_Bark": "Canopy17FLindenTimber_65a97dfbd3",
+    "Tree137_OakNear_42_Crown": "Canopy17FLindenLeaves_a2bb12cff4",
+    "HazelNear_43": "Hedge17F3_22873225be",
+    "BushNear_44": "Hedge17F1_db067d0ec1",
+    "Tree137_PoplarNear_45_Bark": "Canopy17FAspenTimber_1d97510ec1",
+    "Tree137_PoplarNear_45_Crown": "Canopy17FAspenLeaves_ffc70e9f8b",
+    "BushNear_46": "Hedge17F1_db067d0ec1",
+    "HazelNear_47": "Hedge17F2_94ce4de0c3",
+    "Tree137_BirchNear_48_Bark": "Canopy17FBetulaTimber_8a8bceb60f",
+    "Tree137_BirchNear_48_Crown": "Canopy17FBetulaLeaves_51510c681a",
+    "BushNear_49": "Hedge17F1_db067d0ec1",
+    "BushNear_50": "Hedge17F0_fab814d79e",
+    "Oak_51": "Canopy17FLindenFork_2ec99d3a18",
+    "Bush_52": "Hedge17F1_db067d0ec1",
+    "Hazel_53": "Hedge17F2_94ce4de0c3",
+    "Bush_55": "Hedge17F0_fab814d79e",
+    "HazelNear_56": "Hedge17F2_94ce4de0c3",
+    "Poplar_57": "Canopy17FAspen_e67640eafb",
+    "Bush_58": "Hedge17F0_fab814d79e",
+    "Hazel_59": "Hedge17F3_22873225be",
+    "Tree137_BirchNear_60_Bark": "Canopy17FRimeTimber_d280dddb38",
+    "Tree137_BirchNear_60_Crown": "Canopy17FRimeLeaves_4183cec012",
+    "BushNear_61": "Hedge17F0_fab814d79e",
+    "HazelNear_62": "Hedge17F3_22873225be",
+    "Tree137_OchreNear_63_Bark": "Canopy17FNorwayTimber_f0ebf0f329",
+    "Tree137_OchreNear_63_Crown": "Canopy17FNorwayLeaves_04737386e9",
+    "BushNear_64": "Hedge17F0_fab814d79e",
+    "HazelNear_65": "Hedge17F3_22873225be",
+    "SaplingNear_66": "Canopy17FRowan_d5d9b9ba2b",
+    "Poplar_67": "Canopy17FAspen_e67640eafb",
+    "Oak_68": "Canopy17FLindenFork_2ec99d3a18",
+    "Birch_69": "Canopy17FBetula_08cdbf7a89",
+    "Oak_70": "Canopy17FLindenFork_2ec99d3a18",
+    "Birch_71": "Canopy17FBetula_08cdbf7a89",
+    "Birch_72": "Canopy17FBetula_08cdbf7a89",
+    "Ochre_74": "Canopy17FNorway_b9187a1fce",
+    "Ochre_75": "Canopy17FNorwayGreen_0871d1a6fa",
+    "Oak_76": "Canopy17FLindenFork_2ec99d3a18",
+    "Birch_77": "Canopy17FBetula_08cdbf7a89",
+    "Poplar_79": "Canopy17FPyramid_f1c9d4fe9c",
+    "Poplar_80": "Canopy17FPyramid_f1c9d4fe9c",
+    "Poplar_82": "Canopy17FPyramid_f1c9d4fe9c",
+    "Oak_83": "Canopy17FLindenFork_2ec99d3a18",
+    "Birch_84": "Canopy17FRime_12d27f0b8c",
+    "Poplar_86": "Canopy17FAspen_e67640eafb",
+    "Birch_87": "Canopy17FBetula_08cdbf7a89",
+    "Oak_88": "Canopy17FLinden_e38ce73bc7",
+    "Birch_90": "Canopy17FBetula_08cdbf7a89",
+    "Oak_92": "Canopy17FLindenFork_2ec99d3a18",
+    "Oak_93": "Canopy17FLinden_e38ce73bc7",
+    "Ochre_94": "Canopy17FNorwayGreen_0871d1a6fa",
+    "Ochre_96": "Canopy17FNorway_b9187a1fce",
+    "Birch_97": "Canopy17FRime_12d27f0b8c",
+    "Poplar_98": "Canopy17FPyramid_f1c9d4fe9c",
+    "Birch_99": "Canopy17FRime_12d27f0b8c",
+    "Oak_100": "Canopy17FLindenFork_2ec99d3a18",
+    "Ochre_101": "Canopy17FNorway_b9187a1fce",
+    "Tree137_OchreNear_145_Bark": "Canopy17FNorwayGreenTimber_a5a6e1e9db",
+    "Tree137_OchreNear_145_Crown": "Canopy17FNorwayGreenLeaves_3826a625a4",
+    "Tree137_BirchNear_146_Bark": "Canopy17FBetulaTimber_8a8bceb60f",
+    "Tree137_BirchNear_146_Crown": "Canopy17FBetulaLeaves_51510c681a",
+    "Tree137_PoplarNear_147_Bark": "Canopy17FAspenTimber_1d97510ec1",
+    "Tree137_PoplarNear_147_Crown": "Canopy17FAspenLeaves_ffc70e9f8b",
+    "Tree137_OakNear_148_Bark": "Canopy17FLindenForkTimber_344c66ac51",
+    "Tree137_OakNear_148_Crown": "Canopy17FLindenForkLeaves_f01283a879",
+    "Tree137_BirchNear_149_Bark": "Canopy17FBetulaTimber_8a8bceb60f",
+    "Tree137_BirchNear_149_Crown": "Canopy17FBetulaLeaves_51510c681a",
+    "BushNear_150": "Hedge17F1_db067d0ec1",
+    "Tree137_BirchNear_151_Bark": "Canopy17FBetulaTimber_8a8bceb60f",
+    "Tree137_BirchNear_151_Crown": "Canopy17FBetulaLeaves_51510c681a",
+    "Tree137_OakNear_152_Bark": "Canopy17FLindenTimber_65a97dfbd3",
+    "Tree137_OakNear_152_Crown": "Canopy17FLindenLeaves_a2bb12cff4",
+    "BushNear_153": "Hedge17F1_db067d0ec1",
+    "Tree137_BirchNear_154_Bark": "Canopy17FBetulaTimber_8a8bceb60f",
+    "Tree137_BirchNear_154_Crown": "Canopy17FBetulaLeaves_51510c681a",
+    "Tree137_OchreNear_155_Bark": "Canopy17FNorwayGreenTimber_a5a6e1e9db",
+    "Tree137_OchreNear_155_Crown": "Canopy17FNorwayGreenLeaves_3826a625a4",
+    "Tree137_PoplarNear_156_Bark": "Canopy17FAspenTimber_1d97510ec1",
+    "Tree137_PoplarNear_156_Crown": "Canopy17FAspenLeaves_ffc70e9f8b",
+    "HazelNear_157": "Hedge17F2_94ce4de0c3",
+    "Tree137_OchreNear_158_Bark": "Canopy17FNorwayGreenTimber_a5a6e1e9db",
+    "Tree137_OchreNear_158_Crown": "Canopy17FNorwayGreenLeaves_3826a625a4",
+    "BushNear_159": "Hedge17F0_fab814d79e",
+    "Tree137_BirchNear_160_Bark": "Canopy17FBetulaTimber_8a8bceb60f",
+    "Tree137_BirchNear_160_Crown": "Canopy17FBetulaLeaves_51510c681a",
+    "Tree137_OakNear_161_Bark": "Canopy17FLindenForkTimber_344c66ac51",
+    "Tree137_OakNear_161_Crown": "Canopy17FLindenForkLeaves_f01283a879",
+    "BushNear_162": "Hedge17F0_fab814d79e",
+    "WestTrees134_0": "Canopy17FLinden_e38ce73bc7",
+    "WestTrees134_1": "Hedge17F3_22873225be",
+    "WestTrees134_2": "Canopy17FPyramid_f1c9d4fe9c",
+    "WestTrees134_3": "Hedge17F3_22873225be",
+    "WestTrees134_4": "Canopy17FNorwayGreen_0871d1a6fa",
+    "WestTrees134_5": "Hedge17F2_94ce4de0c3",
+    "WestTrees134_6": "Canopy17FRime_12d27f0b8c",
+    "WestTrees134_7": "Hedge17F2_94ce4de0c3",
+    "WestTrees134_8": "Canopy17FLinden_e38ce73bc7",
+    "WestTrees134_9": "Canopy17FAspen_e67640eafb",
+    "WestTrees134_10": "Hedge17F2_94ce4de0c3",
+    "WestTrees134_11": "Canopy17FNorwayGreen_0871d1a6fa",
+    "WestTrees134_12": "Hedge17F3_22873225be",
+    "WestTrees134_13": "Canopy17FBetula_08cdbf7a89",
+    "WestTrees134_14": "Hedge17F3_22873225be",
+    "WestTrees134_15": "Canopy17FLinden_e38ce73bc7",
+    "WestTrees134_16": "Hedge17F2_94ce4de0c3",
+    "WestTrees134_17": "Canopy17FRime_12d27f0b8c",
+    "WestTrees134_18": "Hedge17F0_fab814d79e",
+    "WestTrees134_19": "Canopy17FLindenFork_2ec99d3a18",
+    "WestTrees134_20": "Hedge17F1_db067d0ec1",
+    "WestTrees134_21": "Canopy17FNorway_b9187a1fce",
+    "WestTrees134_22": "Hedge17F1_db067d0ec1",
+    "WestTrees134_23": "Canopy17FBetula_08cdbf7a89",
+    "WestTrees134_24": "Hedge17F0_fab814d79e",
+    "WestTrees134_25": "Canopy17FLindenFork_2ec99d3a18",
+    "WestTrees134_26": "Hedge17F0_fab814d79e",
+    "WestTrees134_27": "Canopy17FNorwayGreen_0871d1a6fa",
+    "WestTrees134_28": "Hedge17F1_db067d0ec1",
+    "WestTrees134_29": "Canopy17FBetula_08cdbf7a89",
+    "WestTrees134_30": "Hedge17F1_db067d0ec1",
+    "WestTrees134_31": "Canopy17FLinden_e38ce73bc7",
+    "WestTrees134_32": "Hedge17F0_fab814d79e",
+    "WestTrees134_33": "Canopy17FNorwayGreen_0871d1a6fa",
+    "WestTrees134_34": "Hedge17F0_fab814d79e",
+    "WestTrees134_35": "Canopy17FAspen_e67640eafb",
+    "WestTrees134_36": "Canopy17FRime_12d27f0b8c",
+    "WestTrees134_37": "Canopy17FPyramid_f1c9d4fe9c",
+    "WestTrees134_38": "Canopy17FRime_12d27f0b8c",
+    "WestTrees134_39": "Canopy17FPyramid_f1c9d4fe9c",
+    "WestTrees134_40": "Canopy17FBetula_08cdbf7a89",
+    "WestTrees134_41": "Canopy17FAspen_e67640eafb",
+    "WestTrees134_42": "Canopy17FBetula_08cdbf7a89",
+    "WestTrees134_43": "Canopy17FAspen_e67640eafb",
+    "WestTrees134_44": "Canopy17FRime_12d27f0b8c",
+    "Split136_Gardens_8_1": "Sward17F1_c5af64336a",
+    "Split136_Gardens_8_2": "Sward17F2_65cf533ada",
+    "Split136_Gardens_8_3": "Sward17F3_e1457769e8",
+    "Split136_Gardens_8_4": "Sward17F4_5acac888de",
+    "Split136_Gardens_8_5": "Sward17F5_37f8685100",
+    "Split136_Gardens_8_6": "Sward17F6_52b5b1fcad",
+    "Split136_Gardens_8_7": "Sward17F7_84af5d95a6",
+    "Split136_Gardens_8_8": "Sward17F8_3e36ec31d9",
+    "Split136_Gardens_8_9": "Sward17F9_feaf8b8116",
+    "CityTree14_0": "Canopy17FBetula_08cdbf7a89",
+    "CityTree14_1": "Canopy17FRime_12d27f0b8c",
+    "CityTree14_2": "Canopy17FPyramid_f1c9d4fe9c",
+    "CityTree14_3": "Canopy17FAspen_e67640eafb",
+    "CityTree14_4": "Canopy17FAspen_e67640eafb",
+    "CityTree14_5": "Canopy17FBetula_08cdbf7a89",
+    "CityTree14_6": "Canopy17FAspen_e67640eafb",
+    "CityTree14_7": "Canopy17FBetula_08cdbf7a89",
+    "CityTree14_8": "Canopy17FNorway_b9187a1fce",
+    "CityTree14_9": "Canopy17FRime_12d27f0b8c",
+    "CityTree14_10": "Canopy17FNorway_b9187a1fce",
+    "CityTree14_11": "Canopy17FRime_12d27f0b8c",
+    "CityTree14_12": "Canopy17FRime_12d27f0b8c",
+    "CityTree14_13": "Canopy17FPyramid_f1c9d4fe9c",
+    "Rowan15_0": "Canopy17FPyramid_f1c9d4fe9c",
+    "Rowan15_1": "Canopy17FRime_12d27f0b8c",
+    "Rowan15_2": "Canopy17FNorway_b9187a1fce",
+    "Rowan15_3": "Canopy17FAspen_e67640eafb",
+    "Rowan15_4": "Canopy17FAspen_e67640eafb",
+    "Rowan15_5": "Canopy17FPyramid_f1c9d4fe9c",
+    "Rowan15_6": "Canopy17FRime_12d27f0b8c",
+    "Rowan15_7": "Canopy17FBetula_08cdbf7a89",
+    "Rowan15_8": "Canopy17FBetula_08cdbf7a89"
+  },
+  "counts": {
+    "lod0": 2419019,
+    "old_lod0": 1565070,
+    "lod1": 330286,
+    "old_lod1": 361670,
+    "trees": 111,
+    "shrubs": 58,
+    "plots": 9,
+    "actors": 206,
+    "meshes": 38,
+    "sprays": 14582,
+    "short": 6179,
+    "blade": 11781,
+    "litter": 550,
+    "stones": 448,
+    "plantain": 355,
+    "panicle": 612,
+    "dandelion": 137,
+    "nettle": 84
+  },
+  "materials": {
+    "Flora16Silver": "/Game/Surface/M_Flora16Silver.M_Flora16Silver",
+    "Flora16Spray": "/Game/Surface/M_Flora16Spray.M_Flora16Spray",
+    "Flora16Bole": "/Game/Surface/M_Flora16Bole.M_Flora16Bole",
+    "Flora16Stick": "/Game/Surface/M_Flora16Stick.M_Flora16Stick",
+    "Flora16Hedge": "/Game/Surface/M_Flora16Hedge.M_Flora16Hedge",
+    "Flora16Short": "/Game/Surface/M_Flora16Short.M_Flora16Short",
+    "Flora16Whisk": "/Game/Surface/M_Flora16Whisk.M_Flora16Whisk",
+    "Flora16Under": "/Game/Surface/M_Flora16Under.M_Flora16Under",
+    "Flora16Stone": "/Game/Surface/M_Flora16Stone.M_Flora16Stone"
+  }
+}
