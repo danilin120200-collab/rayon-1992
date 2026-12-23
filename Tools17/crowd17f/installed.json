@@ -1,0 +1,532 @@
+{
+  "Sergey": {
+    "actor": "MH17F_Sergey",
+    "body": "/Game/MetaHumans/VictorEpic132/Body/SKM_VictorEpic132_BodyMesh.SKM_VictorEpic132_BodyMesh",
+    "face": "/Game/MetaHumans/VictorEpic132/Face/SKM_VictorEpic132_FaceMesh.SKM_VictorEpic132_FaceMesh",
+    "outfit": "/Game/Cast/Wardrobe17/SK_Training17E.SK_Training17E",
+    "legacy": [
+      "OperatorBody14_0",
+      "Gaze14_0",
+      "Hand14_0",
+      "Elbow150L",
+      "Sleeve150L",
+      "Sleeve150R"
+    ],
+    "clip": "/Game/Motion17/A17_SergeyF.A17_SergeyF",
+    "kit": [
+      [
+        "Kit17F_Sergeyhat",
+        "head",
+        "/Game/Courtyard/SM_Kit17FSergeyhat.SM_Kit17FSergeyhat"
+      ]
+    ],
+    "look": [
+      [
+        0.041,
+        0.09,
+        0.145
+      ],
+      [
+        0.023,
+        0.037,
+        0.051
+      ],
+      0.72,
+      0.23
+    ]
+  },
+  "Andrey": {
+    "actor": "MH17F_Andrey",
+    "body": "/Game/MetaHumans/VictorEpic132/Body/SKM_VictorEpic132_BodyMesh.SKM_VictorEpic132_BodyMesh",
+    "face": "/Game/MetaHumans/VictorEpic132/Face/SKM_VictorEpic132_FaceMesh.SKM_VictorEpic132_FaceMesh",
+    "outfit": "/Game/Cast/Wardrobe17/SK_Training17E.SK_Training17E",
+    "legacy": [
+      "OperatorBody14_1",
+      "Gaze14_1",
+      "Hand14_1",
+      "Elbow151L",
+      "Sleeve151L",
+      "Sleeve151R"
+    ],
+    "clip": "/Game/Motion17/A17_AndreyF.A17_AndreyF",
+    "kit": [
+      [
+        "Kit17F_Andreyhat",
+        "head",
+        "/Game/Courtyard/SM_Kit17FAndreyhat.SM_Kit17FAndreyhat"
+      ]
+    ],
+    "look": [
+      [
+        0.093,
+        0.1,
+        0.062
+      ],
+      [
+        0.038,
+        0.044,
+        0.032
+      ],
+      0.55,
+      0.095
+    ]
+  },
+  "Yura": {
+    "actor": "MH17F_Yura",
+    "body": "/Game/MetaHumans/VictorEpic132/Body/SKM_VictorEpic132_BodyMesh.SKM_VictorEpic132_BodyMesh",
+    "face": "/Game/MetaHumans/VictorEpic132/Face/SKM_VictorEpic132_FaceMesh.SKM_VictorEpic132_FaceMesh",
+    "outfit": "/Game/Cast/Wardrobe17/SK_Training17E.SK_Training17E",
+    "legacy": [
+      "OperatorBody14_2",
+      "Gaze14_2",
+      "Hand14_2",
+      "Elbow152L",
+      "Sleeve152L",
+      "Sleeve152R"
+    ],
+    "clip": "/Game/Motion17/A17_YuraF.A17_YuraF",
+    "kit": [
+      [
+        "Kit17F_Yurahat",
+        "head",
+        "/Game/Courtyard/SM_Kit17FYurahat.SM_Kit17FYurahat"
+      ]
+    ],
+    "look": [
+      [
+        0.067,
+        0.135,
+        0.173
+      ],
+      [
+        0.028,
+        0.058,
+        0.079
+      ],
+      0.86,
+      0.02
+    ]
+  },
+  "Grigory": {
+    "actor": "MH17F_Grigory",
+    "body": "/Game/MetaHumans/VictorEpic132/Body/SKM_VictorEpic132_BodyMesh.SKM_VictorEpic132_BodyMesh",
+    "face": "/Game/MetaHumans/VictorEpic132/Face/SKM_VictorEpic132_FaceMesh.SKM_VictorEpic132_FaceMesh",
+    "outfit": "/Game/Cast/Wardrobe17/SK_Training17E.SK_Training17E",
+    "legacy": [
+      "OperatorBody14_3",
+      "Gaze14_3",
+      "Hand14_3",
+      "Elbow153L",
+      "Sleeve153L",
+      "Sleeve153R"
+    ],
+    "clip": "/Game/Motion17/A17_GrigoryF.A17_GrigoryF",
+    "kit": [
+      [
+        "Kit17F_Grigoryhat",
+        "head",
+        "/Game/Courtyard/SM_Kit17FGrigoryhat.SM_Kit17FGrigoryhat"
+      ]
+    ],
+    "look": [
+      [
+        0.063,
+        0.073,
+        0.079
+      ],
+      [
+        0.016,
+        0.023,
+        0.032
+      ],
+      0.42,
+      0.51
+    ]
+  },
+  "Boris": {
+    "actor": "MH17F_Boris",
+    "body": "/Game/MetaHumans/VictorEpic132/Body/SKM_VictorEpic132_BodyMesh.SKM_VictorEpic132_BodyMesh",
+    "face": "/Game/MetaHumans/VictorEpic132/Face/SKM_VictorEpic132_FaceMesh.SKM_VictorEpic132_FaceMesh",
+    "outfit": "/Game/Cast/Wardrobe17/SK_Courtyard17.SK_Courtyard17",
+    "legacy": [
+      "Boris09Body_180",
+      "Boris09Head_181",
+      "Boris09UpperL_182",
+      "Boris09GuardL_183",
+      "Boris09ThighL_184",
+      "Boris09ShinL_185",
+      "Boris09ShoeL_186",
+      "Boris09UpperR_187",
+      "Boris09GuardR_188",
+      "Boris09ThighR_189",
+      "Boris09ShinR_190",
+      "Boris09ShoeR_191"
+    ],
+    "clip": "/Game/Motion17/A17_BorisF.A17_BorisF",
+    "kit": [
+      [
+        "Kit17F_Borisl",
+        "hand_l",
+        "/Game/Courtyard/SM_Kit17FBorisl.SM_Kit17FBorisl"
+      ],
+      [
+        "Kit17F_Borisr",
+        "hand_r",
+        "/Game/Courtyard/SM_Kit17FBorisr.SM_Kit17FBorisr"
+      ],
+      [
+        "Kit17F_Borishat",
+        "head",
+        "/Game/Courtyard/SM_Kit17FBorishat.SM_Kit17FBorishat"
+      ]
+    ],
+    "look": [
+      [
+        0.36,
+        0.035,
+        0.025
+      ],
+      [
+        0.132,
+        0.019,
+        0.018
+      ],
+      0.65,
+      0.018
+    ]
+  },
+  "Oleg": {
+    "actor": "MH17F_Oleg",
+    "body": "/Game/MetaHumans/VictorEpic132/Body/SKM_VictorEpic132_BodyMesh.SKM_VictorEpic132_BodyMesh",
+    "face": "/Game/MetaHumans/VictorEpic132/Face/SKM_VictorEpic132_FaceMesh.SKM_VictorEpic132_FaceMesh",
+    "outfit": "/Game/Cast/Wardrobe17/SK_Courtyard17.SK_Courtyard17",
+    "legacy": [
+      "Oleg09Body_192",
+      "Oleg09Head_193",
+      "Oleg09UpperL_194",
+      "Oleg09GuardL_195",
+      "Oleg09ThighL_196",
+      "Oleg09ShinL_197",
+      "Oleg09ShoeL_198",
+      "Oleg09UpperR_199",
+      "Oleg09GuardR_200",
+      "Oleg09ThighR_201",
+      "Oleg09ShinR_202",
+      "Oleg09ShoeR_203"
+    ],
+    "clip": "/Game/Motion17/A17_OlegF.A17_OlegF",
+    "kit": [
+      [
+        "Kit17F_Olegl",
+        "hand_l",
+        "/Game/Courtyard/SM_Kit17FOlegl.SM_Kit17FOlegl"
+      ],
+      [
+        "Kit17F_Olegr",
+        "hand_r",
+        "/Game/Courtyard/SM_Kit17FOlegr.SM_Kit17FOlegr"
+      ],
+      [
+        "Kit17F_Oleghat",
+        "head",
+        "/Game/Courtyard/SM_Kit17FOleghat.SM_Kit17FOleghat"
+      ]
+    ],
+    "look": [
+      [
+        0.039,
+        0.091,
+        0.235
+      ],
+      [
+        0.014,
+        0.023,
+        0.081
+      ],
+      0.54,
+      0.06
+    ]
+  },
+  "Sasha": {
+    "actor": "MH17F_Sasha",
+    "body": "/Game/MetaHumans/VictorEpic132/Body/SKM_VictorEpic132_BodyMesh.SKM_VictorEpic132_BodyMesh",
+    "face": "/Game/MetaHumans/VictorEpic132/Face/SKM_VictorEpic132_FaceMesh.SKM_VictorEpic132_FaceMesh",
+    "outfit": "/Game/Cast/Wardrobe17/SK_Courtyard17.SK_Courtyard17",
+    "legacy": [
+      "Sasha09Body_204",
+      "Sasha09Head_205",
+      "Sasha09UpperL_206",
+      "Sasha09GuardL_207",
+      "Sasha09ThighL_208",
+      "Sasha09ShinL_209",
+      "Sasha09ShoeL_210",
+      "Sasha09UpperR_211",
+      "Sasha09GuardR_212",
+      "Sasha09ThighR_213",
+      "Sasha09ShinR_214",
+      "Sasha09ShoeR_215"
+    ],
+    "clip": "/Game/Motion17/A17_SashaF.A17_SashaF",
+    "kit": [
+      [
+        "Kit17F_Sashal",
+        "hand_l",
+        "/Game/Courtyard/SM_Kit17FSashal.SM_Kit17FSashal"
+      ],
+      [
+        "Kit17F_Sashar",
+        "hand_r",
+        "/Game/Courtyard/SM_Kit17FSashar.SM_Kit17FSashar"
+      ]
+    ],
+    "look": [
+      [
+        0.32,
+        0.292,
+        0.225
+      ],
+      [
+        0.114,
+        0.028,
+        0.024
+      ],
+      0.34,
+      0.04
+    ]
+  },
+  "Misha": {
+    "actor": "MH17F_Misha",
+    "body": "/Game/MetaHumans/VictorEpic132/Body/SKM_VictorEpic132_BodyMesh.SKM_VictorEpic132_BodyMesh",
+    "face": "/Game/MetaHumans/VictorEpic132/Face/SKM_VictorEpic132_FaceMesh.SKM_VictorEpic132_FaceMesh",
+    "outfit": "/Game/Cast/Wardrobe17/SK_Courtyard17.SK_Courtyard17",
+    "legacy": [
+      "Misha11Body",
+      "Misha11Head",
+      "Misha11UpperL",
+      "Misha11GuardL",
+      "Misha11ThighL",
+      "Misha11ShinL",
+      "Misha11ShoeL",
+      "Misha11UpperR",
+      "Misha11GuardR",
+      "Misha11ThighR",
+      "Misha11ShinR",
+      "Misha11ShoeR"
+    ],
+    "clip": "/Game/Motion17/A17_MishaF.A17_MishaF",
+    "kit": [
+      [
+        "Kit17F_Mishal",
+        "hand_l",
+        "/Game/Courtyard/SM_Kit17FMishal.SM_Kit17FMishal"
+      ],
+      [
+        "Kit17F_Mishar",
+        "hand_r",
+        "/Game/Courtyard/SM_Kit17FMishar.SM_Kit17FMishar"
+      ],
+      [
+        "Kit17F_Mishahat",
+        "head",
+        "/Game/Courtyard/SM_Kit17FMishahat.SM_Kit17FMishahat"
+      ]
+    ],
+    "look": [
+      [
+        0.192,
+        0.042,
+        0.03
+      ],
+      [
+        0.017,
+        0.036,
+        0.048
+      ],
+      0.52,
+      0.083
+    ]
+  },
+  "Gleb": {
+    "actor": "MH17F_Gleb",
+    "body": "/Game/MetaHumans/VictorEpic132/Body/SKM_VictorEpic132_BodyMesh.SKM_VictorEpic132_BodyMesh",
+    "face": "/Game/MetaHumans/VictorEpic132/Face/SKM_VictorEpic132_FaceMesh.SKM_VictorEpic132_FaceMesh",
+    "outfit": "/Game/Cast/Wardrobe17/SK_Courtyard17.SK_Courtyard17",
+    "legacy": [
+      "FloorGlebBody",
+      "FloorGlebHead",
+      "FloorGlebUpperL",
+      "FloorGlebGuardL",
+      "FloorGlebThighL",
+      "FloorGlebShinL",
+      "FloorGlebShoeL",
+      "FloorGlebUpperR",
+      "FloorGlebGuardR",
+      "FloorGlebThighR",
+      "FloorGlebShinR",
+      "FloorGlebShoeR"
+    ],
+    "clip": "/Game/Motion17/A17_GlebF.A17_GlebF",
+    "kit": [
+      [
+        "Kit17F_Glebl",
+        "hand_l",
+        "/Game/Courtyard/SM_Kit17FGlebl.SM_Kit17FGlebl"
+      ],
+      [
+        "Kit17F_Glebr",
+        "hand_r",
+        "/Game/Courtyard/SM_Kit17FGlebr.SM_Kit17FGlebr"
+      ],
+      [
+        "Kit17F_Glebhat",
+        "head",
+        "/Game/Courtyard/SM_Kit17FGlebhat.SM_Kit17FGlebhat"
+      ]
+    ],
+    "look": [
+      [
+        0.022,
+        0.119,
+        0.06
+      ],
+      [
+        0.025,
+        0.069,
+        0.055
+      ],
+      0.73,
+      0.009
+    ]
+  },
+  "Igor": {
+    "actor": "MH17F_Igor",
+    "body": "/Game/MetaHumans/VictorEpic132/Body/SKM_VictorEpic132_BodyMesh.SKM_VictorEpic132_BodyMesh",
+    "face": "/Game/MetaHumans/VictorEpic132/Face/SKM_VictorEpic132_FaceMesh.SKM_VictorEpic132_FaceMesh",
+    "outfit": "/Game/Cast/Wardrobe17/SK_Courtyard17.SK_Courtyard17",
+    "legacy": [
+      "FloorIgorBody",
+      "FloorIgorHead",
+      "FloorIgorUpperL",
+      "FloorIgorGuardL",
+      "FloorIgorThighL",
+      "FloorIgorShinL",
+      "FloorIgorShoeL",
+      "FloorIgorUpperR",
+      "FloorIgorGuardR",
+      "FloorIgorThighR",
+      "FloorIgorShinR",
+      "FloorIgorShoeR"
+    ],
+    "clip": "/Game/Motion17/A17_IgorF.A17_IgorF",
+    "kit": [
+      [
+        "Kit17F_Igorl",
+        "hand_l",
+        "/Game/Courtyard/SM_Kit17FIgorl.SM_Kit17FIgorl"
+      ],
+      [
+        "Kit17F_Igorr",
+        "hand_r",
+        "/Game/Courtyard/SM_Kit17FIgorr.SM_Kit17FIgorr"
+      ],
+      [
+        "Kit17F_Igorhat",
+        "head",
+        "/Game/Courtyard/SM_Kit17FIgorhat.SM_Kit17FIgorhat"
+      ]
+    ],
+    "look": [
+      [
+        0.259,
+        0.141,
+        0.063
+      ],
+      [
+        0.077,
+        0.037,
+        0.021
+      ],
+      0.9,
+      0.03
+    ]
+  },
+  "Petr": {
+    "actor": "MH17F_Petr",
+    "body": "/Game/MetaHumans/VictorEpic132/Body/SKM_VictorEpic132_BodyMesh.SKM_VictorEpic132_BodyMesh",
+    "face": "/Game/MetaHumans/VictorEpic132/Face/SKM_VictorEpic132_FaceMesh.SKM_VictorEpic132_FaceMesh",
+    "outfit": "/Game/Cast/Wardrobe17/SK_Courtyard17.SK_Courtyard17",
+    "legacy": [
+      "FloorPetrBody",
+      "FloorPetrHead",
+      "FloorPetrUpperL",
+      "FloorPetrGuardL",
+      "FloorPetrThighL",
+      "FloorPetrShinL",
+      "FloorPetrShoeL",
+      "FloorPetrUpperR",
+      "FloorPetrGuardR",
+      "FloorPetrThighR",
+      "FloorPetrShinR",
+      "FloorPetrShoeR"
+    ],
+    "clip": "/Game/Motion17/A17_PetrF.A17_PetrF",
+    "kit": [
+      [
+        "Kit17F_Petrl",
+        "hand_l",
+        "/Game/Courtyard/SM_Kit17FPetrl.SM_Kit17FPetrl"
+      ],
+      [
+        "Kit17F_Petrr",
+        "hand_r",
+        "/Game/Courtyard/SM_Kit17FPetrr.SM_Kit17FPetrr"
+      ]
+    ],
+    "look": [
+      [
+        0.073,
+        0.099,
+        0.125
+      ],
+      [
+        0.032,
+        0.03,
+        0.037
+      ],
+      0.56,
+      0.171
+    ]
+  },
+  "Nikolay": {
+    "actor": "MH17F_Nikolay",
+    "body": "/Game/MetaHumans/VictorEpic132/Body/SKM_VictorEpic132_BodyMesh.SKM_VictorEpic132_BodyMesh",
+    "face": "/Game/MetaHumans/VictorEpic132/Face/SKM_VictorEpic132_FaceMesh.SKM_VictorEpic132_FaceMesh",
+    "outfit": "/Game/Cast/Wardrobe17/SK_Training17E.SK_Training17E",
+    "legacy": [
+      "Gatekeeper133",
+      "GateHead133"
+    ],
+    "clip": "/Game/Motion17/A17_Gasp_Rest.A17_Gasp_Rest",
+    "kit": [
+      [
+        "Kit17F_Nikolayhat",
+        "head",
+        "/Game/Courtyard/SM_Kit17FNikolayhat.SM_Kit17FNikolayhat"
+      ]
+    ],
+    "look": [
+      [
+        0.027,
+        0.049,
+        0.056
+      ],
+      [
+        0.026,
+        0.034,
+        0.033
+      ],
+      0.51,
+      0.64
+    ]
+  }
+}

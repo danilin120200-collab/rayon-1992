@@ -1,0 +1,123 @@
+{
+  "SergeyF": {
+    "asset": "/Game/Motion17/A17_SergeyF",
+    "rate": 30,
+    "frames": 291,
+    "seconds": 9.7,
+    "rotationDeltaMaxDeg": [
+      0.0001,
+      0.0001,
+      0.0001
+    ]
+  },
+  "AndreyF": {
+    "asset": "/Game/Motion17/A17_AndreyF",
+    "rate": 30,
+    "frames": 333,
+    "seconds": 11.1,
+    "rotationDeltaMaxDeg": [
+      0.0001,
+      0.0001,
+      0.0001
+    ]
+  },
+  "YuraF": {
+    "asset": "/Game/Motion17/A17_YuraF",
+    "rate": 30,
+    "frames": 528,
+    "seconds": 17.6,
+    "rotationDeltaMaxDeg": [
+      0.0001,
+      0.0001,
+      0.0001
+    ]
+  },
+  "GrigoryF": {
+    "asset": "/Game/Motion17/A17_GrigoryF",
+    "rate": 30,
+    "frames": 251,
+    "seconds": 8.36667,
+    "rotationDeltaMaxDeg": [
+      0.0001,
+      0.0001,
+      0.0001
+    ]
+  },
+  "BorisF": {
+    "asset": "/Game/Motion17/A17_BorisF",
+    "rate": 30,
+    "frames": 180,
+    "seconds": 6.0,
+    "rotationDeltaMaxDeg": [
+      0.0001,
+      0.0001,
+      0.0001
+    ]
+  },
+  "OlegF": {
+    "asset": "/Game/Motion17/A17_OlegF",
+    "rate": 30,
+    "frames": 180,
+    "seconds": 6.0,
+    "rotationDeltaMaxDeg": [
+      0.0001,
+      0.0001,
+      0.0001
+    ]
+  },
+  "SashaF": {
+    "asset": "/Game/Motion17/A17_SashaF",
+    "rate": 30,
+    "frames": 72,
+    "seconds": 2.4,
+    "rotationDeltaMaxDeg": [
+      0.0001,
+      0.0001,
+      0.0001
+    ]
+  },
+  "MishaF": {
+    "asset": "/Game/Motion17/A17_MishaF",
+    "rate": 30,
+    "frames": 60,
+    "seconds": 2.0,
+    "rotationDeltaMaxDeg": [
+      0.0001,
+      0.0001,
+      0.0001
+    ]
+  },
+  "GlebF": {
+    "asset": "/Game/Motion17/A17_GlebF",
+    "rate": 30,
+    "frames": 225,
+    "seconds": 7.5,
+    "rotationDeltaMaxDeg": [
+      0.0001,
+      0.0001,
+      0.0001
+    ]
+  },
+  "IgorF": {
+    "asset": "/Game/Motion17/A17_IgorF",
+    "rate": 30,
+    "frames": 225,
+    "seconds": 7.5,
+    "rotationDeltaMaxDeg": [
+      0.0001,
+      0.0001,
+      0.0001
+    ]
+  },
+  "PetrF": {
+    "asset": "/Game/Motion17/A17_PetrF",
+    "rate": 30,
+    "frames": 107,
+    "seconds": 3.56667,
+    "rotationDeltaMaxDeg": [
+      0.0001,
+      0.0001,
+      0.0001
+    ]
+  }
+}
