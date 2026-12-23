@@ -11,4 +11,4 @@ foreach($case in @("bench$Tag","bench$($Tag)2")){
   if($LASTEXITCODE){throw "Missing timing from $case"}
 }
 & "$PSScriptRoot\horn17n.ps1" -Tag $Tag -Name ($Run+"AudioCockpit")
-& "$PSScriptRoot\qa17n.ps1" -FromZip -Folder $Tag -Tag $Run -Modes Duel,Board,Pump14,Wash134,Apple17C,Parkour132,Stride133,Balcony134
+& "$PSScriptRoot\qa17n.ps1" -FromZip -Folder $Tag -Tag $Run -Modes Duel,Board,Pump14,Wash134,Apple17C,Parkour132,Stride133,Balcony134,Balcony133

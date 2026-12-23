@@ -1,0 +1,245 @@
+[
+ {
+  "case": "Duel",
+  "tag": "nz1",
+  "audio": false,
+  "sha256": "9f571f4c214e67eabd659d9f137572bba7c8537d7def2624ee3926eead26bec8",
+  "frames": 12,
+  "clips": [
+   "A17_GloveRopesN",
+   "A17_GloveRoundN",
+   "A17_LockerN",
+   "BS_Sample17"
+  ],
+  "sequence": [
+   "17N.Glove17N_L.Bound",
+   "17N.Glove17N_R.Bound",
+   "17N.Kit.Boxing",
+   "17N.Gloves.On",
+   "Practice.Ready",
+   "Hit.HeavyBag",
+   "Hit.HeavyBag",
+   "Ropes.South",
+   "Ropes.Enter",
+   "Pair.Begin",
+   "Pair.Finish",
+   "Pair.Return",
+   "Test.Duel"
+  ],
+  "tracked": {},
+  "issues": []
+ },
+ {
+  "case": "Board",
+  "tag": "nz1",
+  "audio": false,
+  "sha256": "2fd7a6ea3d97b7e12c52883c70763baa0dd87ae98f17773e56dc646492acf4e7",
+  "frames": 16,
+  "clips": [
+   "A17_BoardC",
+   "A17_BoardRC",
+   "A17_DriverC",
+   "BS_Sample17"
+  ],
+  "sequence": [
+   "17N.Glove17N_L.Bound",
+   "17N.Glove17N_R.Bound",
+   "Board.Left",
+   "Hero17.Anim.A17_BoardC",
+   "Car.Drive",
+   "Hero17.Anim.A17_BoardC",
+   "Car.Parked",
+   "Board.Right",
+   "Hero17.Anim.A17_BoardRC",
+   "Car.Drive",
+   "Hero17.Anim.A17_BoardC",
+   "Car.Parked",
+   "Test.Board"
+  ],
+  "tracked": {},
+  "issues": []
+ },
+ {
+  "case": "Pump14",
+  "tag": "nz1",
+  "audio": false,
+  "sha256": "ce07eb9561847065610aad6e948e5806b3b8302db6fa001a5ddc0878b0b1c954",
+  "frames": 68,
+  "clips": [
+   "A17_BoardC",
+   "A17_DriverC",
+   "A17_RefuelC",
+   "BS_Sample17"
+  ],
+  "sequence": [
+   "17N.Glove17N_L.Bound",
+   "17N.Glove17N_R.Bound",
+   "Car.Drive",
+   "Pump14.Begin",
+   "Hero17.Anim.A17_RefuelC",
+   "Pump14.End"
+  ],
+  "tracked": {},
+  "issues": []
+ },
+ {
+  "case": "Wash134",
+  "tag": "nz1",
+  "audio": false,
+  "sha256": "db97cec93b39031a86507a48ed12ed2740e86d4f594fdf7481d72b5268997dbe",
+  "frames": 46,
+  "clips": [
+   "A17_BrushC",
+   "A17_LeverN",
+   "A17_WashC",
+   "BS_Sample17"
+  ],
+  "sequence": [
+   "17N.Glove17N_L.Bound",
+   "17N.Glove17N_R.Bound",
+   "Wash134.Start",
+   "Hero17.Anim.A17_WashC",
+   "Hero17.Anim.A17_BrushC",
+   "Wash134.End",
+   "Test.Wash134"
+  ],
+  "tracked": {},
+  "issues": []
+ },
+ {
+  "case": "Apple17C",
+  "tag": "nz1",
+  "audio": false,
+  "sha256": "1b330e78c017dc3fa4ee0dacb8a669dc7981af33c25c1befc963577fd85fd82f",
+  "frames": 15,
+  "clips": [
+   "A17_BuyC",
+   "A17_GiveC",
+   "BS_Sample17"
+  ],
+  "sequence": [
+   "17N.Glove17N_L.Bound",
+   "17N.Glove17N_R.Bound",
+   "Sale.Apple3",
+   "Hero17.Anim.A17_BuyC",
+   "Fruit.Taken",
+   "Hero17.Anim.A17_GiveC",
+   "Fruit.Given",
+   "Test17C.Transfer"
+  ],
+  "tracked": {},
+  "issues": []
+ },
+ {
+  "case": "Parkour132",
+  "tag": "nz1",
+  "audio": false,
+  "sha256": "160fcb376cb7396aac2a2a4a75c71ec3fd0020a1fa5a06a5343196e7e36b89ce",
+  "frames": 48,
+  "clips": [
+   "A17_BenchC",
+   "A17_ClimbC",
+   "BS_Sample17"
+  ],
+  "sequence": [
+   "17N.Glove17N_L.Bound",
+   "17N.Glove17N_R.Bound",
+   "Climb.Start",
+   "Hero17.Anim.A17_ClimbC",
+   "Climb.Land",
+   "Climb.Start",
+   "Hero17.Anim.A17_ClimbC",
+   "Climb.Land",
+   "Hero17.Anim.A17_BenchC",
+   "Test.Parkour132"
+  ],
+  "tracked": {},
+  "issues": []
+ },
+ {
+  "case": "Stride133",
+  "tag": "nz1",
+  "audio": false,
+  "sha256": "62016e28ada0b33ae3b638d0c5a4e097819391d7fd08d8fe7b56fb58ef3ccab1",
+  "frames": 55,
+  "clips": [
+   "A17_BenchC",
+   "A17_SofaC",
+   "A17_StairsDown",
+   "A17_StairsUp",
+   "BS_Sample17"
+  ],
+  "sequence": [
+   "17N.Glove17N_L.Bound",
+   "17N.Glove17N_R.Bound",
+   "Hero17.Anim.A17_BenchC",
+   "Bench.Standing",
+   "Hero17.Anim.A17_SofaC",
+   "Bench.Standing",
+   "Test.Stride133"
+  ],
+  "tracked": {},
+  "issues": []
+ },
+ {
+  "case": "Balcony134",
+  "tag": "nz1",
+  "audio": false,
+  "sha256": "3e19b359da107df0f8639b898e1b87c35c1d0fac2e25d68009ec0ad9e3973089",
+  "frames": 32,
+  "clips": [
+   "A17_ClimbC",
+   "A17_FallC",
+   "A17_JumpC",
+   "A17_LandC",
+   "BS_Sample17"
+  ],
+  "sequence": [
+   "17N.Glove17N_L.Bound",
+   "17N.Glove17N_R.Bound",
+   "Motion134.SideStart",
+   "Balcony133.Catch",
+   "Motion134.Grip",
+   "Motion134.Pull",
+   "Motion134.Over",
+   "Motion134.Release",
+   "Climb.Land",
+   "Motion134.Inside",
+   "Motion134.Perched",
+   "Motion134.Tuck",
+   "Motion134.Recovered",
+   "Test.Balcony134"
+  ],
+  "tracked": {},
+  "issues": []
+ },
+ {
+  "case": "Balcony133",
+  "tag": "nz1",
+  "audio": false,
+  "sha256": "12d586e107d2c75437e6c16749cb203759aca53c6dcaa0d788bc2f04de34a112",
+  "frames": 44,
+  "clips": [
+   "A17_ClimbC",
+   "A17_FallC",
+   "A17_LandC",
+   "BS_Sample17"
+  ],
+  "sequence": [
+   "17N.Glove17N_L.Bound",
+   "17N.Glove17N_R.Bound",
+   "Deck133.Roof",
+   "Balcony133.Catch",
+   "Climb.Land",
+   "Deck133.In",
+   "Deck133.Guarded",
+   "Balcony133.Leave",
+   "Balcony133.Free",
+   "Climb.Land",
+   "Deck133.Outside",
+   "Test.Balcony133"
+  ],
+  "tracked": {},
+  "issues": []
+ }
+]

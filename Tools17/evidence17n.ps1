@@ -30,3 +30,8 @@ Save-RayonProof bag mn0Duel 3 n1Duel 3
 Save-RayonProof gauges mn0Cockpit 23 n1Cockpit 23
 Save-RayonProof angles n1Cockpit 46 n1Cockpit 51
 Save-RayonProof repair n1Repair 6 n1Repair 8
+
+Save-RayonProof boarding nz1Board 3 nz1Board 13
+Save-RayonProof hygiene nz1Wash134 16 nz1Wash134 29
+Save-RayonProof transfer nz1Apple17C 3 nz1Apple17C 10
+Save-RayonProof climb nz1Parkour132 4 nz1Parkour132 24
