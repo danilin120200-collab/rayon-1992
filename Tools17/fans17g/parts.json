@@ -1,0 +1,112 @@
+{
+  "meshes": {
+    "DrillDrop17G": [
+      [
+        "Powder17F",
+        1192,
+        1560
+      ],
+      [
+        "Nickel",
+        804,
+        1944
+      ],
+      [
+        "Iron",
+        1761,
+        5364
+      ]
+    ],
+    "MillDrop17G": [
+      [
+        "Powder17F",
+        770,
+        960
+      ],
+      [
+        "Nickel",
+        460,
+        1092
+      ],
+      [
+        "Iron",
+        1089,
+        3888
+      ]
+    ],
+    "Lathe17G": [
+      [
+        "Oxide",
+        1244,
+        4512
+      ],
+      [
+        "Iron",
+        6689,
+        16788
+      ],
+      [
+        "Nickel",
+        6636,
+        16932
+      ],
+      [
+        "VectorWorks133",
+        16,
+        24
+      ],
+      [
+        "Lamp",
+        50,
+        132
+      ],
+      [
+        "VectorPrint15",
+        4,
+        6
+      ]
+    ]
+  },
+  "assignments": {
+    "Tools17FM0": [
+      "Control17F0",
+      "DrillDrop17G"
+    ],
+    "Tools17FM2": [
+      "Control17F0",
+      "DrillDrop17G"
+    ],
+    "Tools17FM1": [
+      "Control17F1",
+      "MillDrop17G"
+    ],
+    "Tools17FM3": [
+      "Control17F1",
+      "MillDrop17G"
+    ],
+    "Lathe133_0": [
+      "Lathe15",
+      "Lathe17G"
+    ],
+    "Lathe133_1": [
+      "Lathe15",
+      "Lathe17G"
+    ],
+    "Lathe133_2": [
+      "Lathe15",
+      "Lathe17G"
+    ],
+    "Lathe133_3": [
+      "Lathe15",
+      "Lathe17G"
+    ],
+    "Lathe133_4": [
+      "Lathe15",
+      "Lathe17G"
+    ],
+    "Lathe133_5": [
+      "Lathe15",
+      "Lathe17G"
+    ]
+  }
+}
