@@ -1,0 +1,32 @@
+{
+  "Boris": {
+    "oldMaxWrist": 53.6593,
+    "maxWrist": 0.0,
+    "maxDriftCm": 0.0
+  },
+  "Oleg": {
+    "oldMaxWrist": 55.5676,
+    "maxWrist": 0.0,
+    "maxDriftCm": 0.0
+  },
+  "Sasha": {
+    "oldMaxWrist": 68.3943,
+    "maxWrist": 0.0,
+    "maxDriftCm": 0.0
+  },
+  "Misha": {
+    "oldMaxWrist": 64.088,
+    "maxWrist": 0.0,
+    "maxDriftCm": 0.0
+  },
+  "Gleb": {
+    "oldMaxWrist": 48.2413,
+    "maxWrist": 0.0,
+    "maxDriftCm": 0.0
+  },
+  "Igor": {
+    "oldMaxWrist": 52.7614,
+    "maxWrist": 0.0,
+    "maxDriftCm": 0.0
+  }
+}

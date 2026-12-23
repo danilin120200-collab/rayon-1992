@@ -1,0 +1,288 @@
+{
+  "SergeyF": {
+    "deltaDeg": 2.075,
+    "track": "hand_l",
+    "frame": 40,
+    "hand_r": [
+      0.36,
+      222
+    ],
+    "hand_l": [
+      0.67,
+      132
+    ],
+    "foot_r": [
+      0.0,
+      131
+    ],
+    "foot_l": [
+      0.0,
+      192
+    ],
+    "n": 291,
+    "contactMaxCm": {
+      "Sergeyl": 0.0,
+      "Sergeyr": 0.0
+    }
+  },
+  "AndreyF": {
+    "deltaDeg": 1.563,
+    "track": "hand_r",
+    "frame": 19,
+    "hand_r": [
+      0.53,
+      69
+    ],
+    "hand_l": [
+      0.41,
+      146
+    ],
+    "foot_r": [
+      0.0,
+      133
+    ],
+    "foot_l": [
+      0.0,
+      1
+    ],
+    "n": 333,
+    "contactMaxCm": {
+      "Andreyl": 0.0,
+      "Andreyr": 0.0
+    }
+  },
+  "YuraF": {
+    "deltaDeg": 1.67,
+    "track": "hand_l",
+    "frame": 339,
+    "hand_r": [
+      0.19,
+      94
+    ],
+    "hand_l": [
+      0.56,
+      510
+    ],
+    "foot_r": [
+      0.0,
+      368
+    ],
+    "foot_l": [
+      0.0,
+      522
+    ],
+    "n": 528,
+    "contactMaxCm": {
+      "Yural": 0.0,
+      "Yurar": 0.0
+    }
+  },
+  "GrigoryF": {
+    "deltaDeg": 3.236,
+    "track": "hand_r",
+    "frame": 160,
+    "hand_r": [
+      1.0,
+      82
+    ],
+    "hand_l": [
+      0.56,
+      19
+    ],
+    "foot_r": [
+      0.0,
+      209
+    ],
+    "foot_l": [
+      0.0,
+      52
+    ],
+    "n": 251,
+    "contactMaxCm": {
+      "Grigoryl": 0.0,
+      "Grigoryr": 0.0
+    }
+  },
+  "BorisF": {
+    "deltaDeg": 16.353,
+    "track": "upperarm_l",
+    "frame": 120,
+    "hand_r": [
+      9.41,
+      29
+    ],
+    "hand_l": [
+      8.86,
+      119
+    ],
+    "foot_r": [
+      0.83,
+      36
+    ],
+    "foot_l": [
+      0.0,
+      41
+    ],
+    "n": 180,
+    "contactMaxCm": {
+      "Borisl": 0.0,
+      "Borisr": 0.0
+    }
+  },
+  "OlegF": {
+    "deltaDeg": 16.256,
+    "track": "upperarm_r",
+    "frame": 74,
+    "hand_r": [
+      9.14,
+      74
+    ],
+    "hand_l": [
+      8.17,
+      65
+    ],
+    "foot_r": [
+      0.83,
+      74
+    ],
+    "foot_l": [
+      0.0,
+      112
+    ],
+    "n": 180,
+    "contactMaxCm": {
+      "Olegl": 0.0,
+      "Olegr": 0.0
+    }
+  },
+  "SashaF": {
+    "deltaDeg": 15.716,
+    "track": "upperarm_r",
+    "frame": 65,
+    "hand_r": [
+      8.47,
+      58
+    ],
+    "hand_l": [
+      7.56,
+      21
+    ],
+    "foot_r": [
+      0.92,
+      64
+    ],
+    "foot_l": [
+      0.0,
+      58
+    ],
+    "n": 72,
+    "contactMaxCm": {
+      "Sashal": 0.0,
+      "Sashar": 0.0
+    }
+  },
+  "MishaF": {
+    "deltaDeg": 3.509,
+    "track": "upperarm_r",
+    "frame": 31,
+    "hand_r": [
+      1.49,
+      60
+    ],
+    "hand_l": [
+      1.35,
+      1
+    ],
+    "foot_r": [
+      0.14,
+      52
+    ],
+    "foot_l": [
+      0.0,
+      56
+    ],
+    "n": 60,
+    "contactMaxCm": {
+      "Mishal": 0.0,
+      "Mishar": 0.0
+    }
+  },
+  "GlebF": {
+    "deltaDeg": 21.752,
+    "track": "upperarm_r",
+    "frame": 26,
+    "hand_r": [
+      10.68,
+      27
+    ],
+    "hand_l": [
+      10.39,
+      12
+    ],
+    "foot_r": [
+      0.91,
+      34
+    ],
+    "foot_l": [
+      0.0,
+      193
+    ],
+    "n": 225,
+    "contactMaxCm": {
+      "Glebl": 0.0,
+      "Glebr": 0.0
+    }
+  },
+  "IgorF": {
+    "deltaDeg": 15.45,
+    "track": "upperarm_l",
+    "frame": 172,
+    "hand_r": [
+      9.52,
+      84
+    ],
+    "hand_l": [
+      8.54,
+      173
+    ],
+    "foot_r": [
+      0.91,
+      84
+    ],
+    "foot_l": [
+      0.0,
+      27
+    ],
+    "n": 225,
+    "contactMaxCm": {
+      "Igorl": 0.0,
+      "Igorr": 0.0
+    }
+  },
+  "PetrF": {
+    "deltaDeg": 3.062,
+    "track": "lowerarm_l",
+    "frame": 77,
+    "hand_r": [
+      1.33,
+      81
+    ],
+    "hand_l": [
+      1.33,
+      27
+    ],
+    "foot_r": [
+      0.0,
+      39
+    ],
+    "foot_l": [
+      0.0,
+      33
+    ],
+    "n": 107,
+    "contactMaxCm": {
+      "Petrl": 0.0,
+      "Petrr": 0.0
+    }
+  }
+}
