@@ -1,0 +1,10 @@
+{
+  "clips": {
+    "CrossRailR": {
+      "path": "/Game/Motion17/A17_CrossRailR",
+      "keys": 61,
+      "changedTracks": 64,
+      "maxSampledErrorDeg": 8e-05
+    }
+  }
+}

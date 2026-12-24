@@ -1,0 +1,160 @@
+{
+  "Stairwell13417R": {
+    "label": "Stairwell11_117",
+    "base": "SM_Stairwell134",
+    "layers": [
+      [
+        "Panel",
+        7632,
+        11448
+      ],
+      [
+        "Wood",
+        8016,
+        12564
+      ],
+      [
+        "Oxide",
+        6840,
+        15204
+      ],
+      [
+        "Iron",
+        10065,
+        26898
+      ],
+      [
+        "FlatIDs",
+        120,
+        180
+      ],
+      [
+        "Sole",
+        3610,
+        12492
+      ],
+      [
+        "Linen",
+        1400,
+        5052
+      ],
+      [
+        "Nickel",
+        6774,
+        25020
+      ],
+      [
+        "Porcelain",
+        680,
+        2352
+      ],
+      [
+        "Lamp",
+        948,
+        4860
+      ],
+      [
+        "Love",
+        4,
+        6
+      ],
+      [
+        "PantryPane",
+        16,
+        24
+      ],
+      [
+        "CoffeeTin11",
+        106,
+        312
+      ]
+    ],
+    "digest": "5cf6b0d24d2ee573130f33734685e7eff606509b8490a12ef9a398dccdbfe225"
+  },
+  "DoorStops13417R": {
+    "label": "DoorStops134",
+    "base": "SM_DoorStops134",
+    "layers": [
+      [
+        "Wood",
+        600,
+        900
+      ],
+      [
+        "Sole",
+        216,
+        324
+      ],
+      [
+        "Nickel",
+        72,
+        108
+      ]
+    ],
+    "digest": "11b0bfd57b3f3edfe48324d8e7162b560324449927383a5a7636271813000286"
+  },
+  "FlatReturn13317R": {
+    "label": "FlatReturn133",
+    "base": "SM_FlatReturn133",
+    "layers": [
+      [
+        "Brocade",
+        12,
+        18
+      ],
+      [
+        "Wood",
+        264,
+        396
+      ],
+      [
+        "Panel",
+        24,
+        36
+      ],
+      [
+        "Iron",
+        96,
+        144
+      ],
+      [
+        "Nickel",
+        72,
+        168
+      ]
+    ],
+    "digest": "f1238d4372981948a938a1e4a038f8c206b5c29dcf844d16f3b99911fbfddc45"
+  },
+  "WorkshopDressing17R": {
+    "label": "WorkshopDressing15",
+    "base": "SM_WorkshopDressing17Q",
+    "layers": [
+      [
+        "VectorPrint15",
+        2400,
+        3600
+      ],
+      [
+        "Nickel",
+        23532,
+        50604
+      ],
+      [
+        "Iron",
+        27056,
+        50250
+      ],
+      [
+        "Oxide",
+        10896,
+        22698
+      ],
+      [
+        "Wood",
+        1080,
+        2556
+      ]
+    ],
+    "digest": "d53181e8cf533afb56b88f3169f0ef18d3938237a1335c1934f4a4c8f5ab4fb0"
+  }
+}

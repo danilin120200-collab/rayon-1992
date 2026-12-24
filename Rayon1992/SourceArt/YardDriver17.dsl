@@ -4,7 +4,7 @@
    (bind pawn (`GameplayStatics.GetPlayerCharacter` 0))
    (bind (session works) (cast `/Game/Logic/BP_BlockHUD` (`PlayerController.GetHUD` pc17) :!pure true))
    (if (and works (`KismetSystemLibrary.IsValid` pawn))
-    (if (and (`/Game/Logic/BP_BlockHUD.Ready` session) (`KismetSystemLibrary.IsValid` (`/Game/Logic/BP_BlockHUD.Denis` session)) (`KismetSystemLibrary.IsValid` (`/Game/Logic/BP_BlockHUD.Viktor` session)))
+(if (and (`/Game/Logic/BP_BlockHUD.Ready` session) (`KismetSystemLibrary.IsValid` (`/Game/Logic/BP_BlockHUD.Ivan` session)))
      (bind pos (`Actor.K2_GetActorLocation` pawn))
      (bind (xx yy zz) (`KismetMathLibrary.BreakVector` pos))
      (bind dt (`KismetMathLibrary.FMin` DeltaSeconds 0.065))
@@ -13,7 +13,7 @@
         (`KismetSystemLibrary.PrintString` "17Q.SlowFrame.Ms.Mode.State" false true)
         (`KismetSystemLibrary.PrintString` (`KismetStringLibrary.Conv_VectorToString` (`KismetMathLibrary.MakeVector` (* DeltaSeconds 1000.0) (`/Game/Logic/BP_BlockHUD.UseMode` session) (`self.HeroState17`))) false true)
         (`KismetSystemLibrary.PrintString` (`KismetStringLibrary.Conv_VectorToString` pos) false true))
-     (set `/Game/Logic/BP_BlockHUD.ToneAt14` session (+ now 10.0))
+
      (bind canHorn17N (and (== (`/Game/Logic/BP_BlockHUD.UseMode` session) 3)
                           (not (`/Game/Logic/BP_BlockHUD.NavOpen` session))
                           (<= (`/Game/Logic/BP_BlockHUD.PumpTime14` session) 0.0)
@@ -30,31 +30,6 @@
          (set `/Game/Logic/BP_BlockHUD.LookSide` session (`KismetMathLibrary.SelectFloat` panSide17N 0.0 turnSide17N))
          (set `/Game/Logic/BP_BlockHUD.LookUp` session (`KismetMathLibrary.SelectFloat` (`KismetMathLibrary.SelectFloat` -15.0 -36.0 turnSide17N) 0.0 (< testPhase17N 4.40))))
      (bind testPress17N (and (> (`self.ToneTest17N`) 0.0) (`KismetSystemLibrary.ParseParam` (`KismetSystemLibrary.GetCommandLine`) "RayonHorn17N") (or (< testPhase17N 2.45) (and (> testPhase17N 3.0) (< testPhase17N 3.12)))))
-     (bind hornKey17Q (and (not (`/Game/Logic/BP_BlockHUD.NavOpen` session)) (or testPress17N (`/Game/Logic/BP_BlockHUD.FakeHorn14` session)
-              (`PlayerController.IsInputKeyDown` pc17 (`/Game/Logic/BP_BlockHUD.BindG134` session))
-              (`PlayerController.WasInputKeyJustPressed` pc17 (`/Game/Logic/BP_BlockHUD.BindG134` session)))))
-     (if (and canHorn17N hornKey17Q)
-        (set `/Game/Logic/BP_BlockHUD.FakeHorn14` session false)
-        (set `self.ToneUntil17N` (`KismetMathLibrary.FMax` (`self.ToneUntil17N`) (+ now (`KismetMathLibrary.SelectFloat` 0.037 0.34 (`self.ToneOpen17N`))))))
-     (if (and canHorn17N (< now (`self.ToneUntil17N`)))
-        (if (not (`self.ToneOpen17N`))
-            (if (not (`KismetSystemLibrary.IsValid` (`self.Tone17N`)))
-                (bind hornVoice17N (`GameplayStatics.SpawnSoundAtLocation` "/Game/Sound/Horn17N.Horn17N" pos (struct :`Yaw` 0.0) (* (`/Game/Logic/BP_BlockHUD.Gain134` session) 0.52) 1.0))
-                (set `self.Tone17N` hornVoice17N))
-            (if (`KismetSystemLibrary.IsValid` (`self.Tone17N`))
-                (`AudioComponent.AdjustVolume` :`self` (`self.Tone17N`) :`AdjustVolumeDuration` 0.015 :`AdjustVolumeLevel` 1.0)
-                (`KismetSystemLibrary.PrintString` "17N.Horn.On" false true))
-            (set `self.ToneOpen17N` true))
-        (else
-            (if (`self.ToneOpen17N`)
-                (set `self.ToneOpen17N` false)
-                (set `self.ToneUntil17N` now)
-                (if (`KismetSystemLibrary.IsValid` (`self.Tone17N`))
-                    (`AudioComponent.AdjustVolume` :`self` (`self.Tone17N`) :`AdjustVolumeDuration` 0.067 :`AdjustVolumeLevel` 0.0)
-                    (`KismetSystemLibrary.PrintString` "17N.Horn.Release" false true)))
-            (if (and (> now (+ (`self.ToneUntil17N`) 0.085)) (`KismetSystemLibrary.IsValid` (`self.Tone17N`)))
-                (`AudioComponent.Stop` :`self` (`self.Tone17N`)))))
-
      (bind (r17 p17 headYaw) (`KismetMathLibrary.BreakRotator` (`Controller.GetControlRotation` pc17)))
      (bind half134 (`CapsuleComponent.GetScaledCapsuleHalfHeight` (`Character.CapsuleComponent` pawn)))
      (bind folded134 (< half134 75.0))
@@ -229,9 +204,13 @@
    (bind (castF7 foundF7) (cast `/Game/Logic/BP_MH17` (`self.ArtistFMisha`) :!pure true))
    (if foundF7
     (set `self.BonesFMisha` (`/Game/Logic/BP_MH17.Body17` castF7))
-    (`SkeletalMeshComponent.PlayAnimation` (`self.BonesFMisha`) "/Game/Motion17/A17_GlovePartnerN.A17_GlovePartnerN" false)
+    (`SkeletalMeshComponent.PlayAnimation` (`self.BonesFMisha`) "/Game/Motion17/A17_GlovePartnerR.A17_GlovePartnerR" false)
     (`SkeletalMeshComponent.SetPlayRate` (`self.BonesFMisha`) 0.0)
     (`KismetSystemLibrary.PrintString` "17F.Misha.Bound" false true)
+           (bind foundPartnerCollider17R (`GameplayStatics.GetAllActorsWithTag` "PartnerCollider17R"))
+           (if (== (KismetArrayLibrary.Array_Length foundPartnerCollider17R) 1)
+              (set `self.PartnerCollider17R` (KismetArrayLibrary.Array_Get foundPartnerCollider17R 0))
+              (`KismetSystemLibrary.PrintString` "17R.PartnerCollider17R.Bound" false true))
 
     (bind gearListF7z0 (`GameplayStatics.GetAllActorsWithTag` "Kit17F_Mishal"))
     (if (== (KismetArrayLibrary.Array_Length gearListF7z0) 1)
@@ -381,22 +360,22 @@
        (if (== (KismetArrayLibrary.Array_Length dropsList5) 1) (set `self.DripC5` (KismetArrayLibrary.Array_Get dropsList5 0)))
        (bind caps17 (`GameplayStatics.GetAllActorsWithTag` "Cap17C"))
        (if (== (KismetArrayLibrary.Array_Length caps17) 1) (set `self.CapActor17` (KismetArrayLibrary.Array_Get caps17 0)) (`KismetSystemLibrary.PrintString` "17C.Fuel.Seam" false true))
- (bind neighborList17 (`GameplayStatics.GetAllActorsWithTag` "MH17.NPC"))
- (if (== (KismetArrayLibrary.Array_Length neighborList17) 1)
-   (set `self.NeighborActor17` (KismetArrayLibrary.Array_Get neighborList17 0))
-   (bind (neighborCast17 neighborOk17) (cast `/Game/Logic/BP_MH17` (`self.NeighborActor17`) :!pure true))
-   (if neighborOk17
-     (set `self.NeighborBody17` (`/Game/Logic/BP_MH17.Body17` neighborCast17))
-     (if (`KismetSystemLibrary.IsValid` (`self.NeighborBody17`))
-       (set `self.NeighborHeading17` 129.0)
-       (set `self.NeighborActive17` true)
-       (`SkeletalMeshComponent.PlayAnimation` (`self.NeighborBody17`) "/Game/Motion17/A17_Idle.A17_Idle" true)
-       (`Actor.SetActorHiddenInGame` (`/Game/Logic/BP_BlockHUD.Viktor` session) true)
-       (`Actor.SetActorHiddenInGame` (`self.NeighborActor17`) false)
-       (`KismetSystemLibrary.PrintString` "NPC17.Viktor.Bound" false true)
-       (else (`Actor.SetActorHiddenInGame` (`self.NeighborActor17`) true)))
-     (else (`Actor.SetActorHiddenInGame` (`self.NeighborActor17`) true)))
-   (else (`KismetSystemLibrary.PrintString` "NPC17.Viktor.Missing" false true)))
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
  (bind hero17list (`GameplayStatics.GetAllActorsWithTag` "MH17.Hero"))
@@ -418,14 +397,68 @@
         (if (`Actor.K2_AttachToComponent` objectLaceR17N (`self.HeroMesh17`) "hand_r" "SnapToTarget" "SnapToTarget" "SnapToTarget" false)
            (set `self.LaceR17N` objectLaceR17N)
            (`KismetSystemLibrary.PrintString` "17N.Glove17N_R.Bound" false true)))
+     (bind listNailThumbL17R (`GameplayStatics.GetAllActorsWithTag` "Nail17R_thumb_03_l"))
+     (if (== (KismetArrayLibrary.Array_Length listNailThumbL17R) 1)
+         (bind objNailThumbL17R (KismetArrayLibrary.Array_Get listNailThumbL17R 0))
+         (if (not (`Actor.K2_AttachToComponent` objNailThumbL17R (`self.HeroMesh17`) "thumb_03_l" "SnapToTarget" "SnapToTarget" "SnapToTarget" false))
+             (`KismetSystemLibrary.PrintString` "17R.Nail.AttachFailed.thumb_03_l" false true)))
+     (bind listNailIndexL17R (`GameplayStatics.GetAllActorsWithTag` "Nail17R_index_03_l"))
+     (if (== (KismetArrayLibrary.Array_Length listNailIndexL17R) 1)
+         (bind objNailIndexL17R (KismetArrayLibrary.Array_Get listNailIndexL17R 0))
+         (if (not (`Actor.K2_AttachToComponent` objNailIndexL17R (`self.HeroMesh17`) "index_03_l" "SnapToTarget" "SnapToTarget" "SnapToTarget" false))
+             (`KismetSystemLibrary.PrintString` "17R.Nail.AttachFailed.index_03_l" false true)))
+     (bind listNailMiddleL17R (`GameplayStatics.GetAllActorsWithTag` "Nail17R_middle_03_l"))
+     (if (== (KismetArrayLibrary.Array_Length listNailMiddleL17R) 1)
+         (bind objNailMiddleL17R (KismetArrayLibrary.Array_Get listNailMiddleL17R 0))
+         (if (not (`Actor.K2_AttachToComponent` objNailMiddleL17R (`self.HeroMesh17`) "middle_03_l" "SnapToTarget" "SnapToTarget" "SnapToTarget" false))
+             (`KismetSystemLibrary.PrintString` "17R.Nail.AttachFailed.middle_03_l" false true)))
+     (bind listNailRingL17R (`GameplayStatics.GetAllActorsWithTag` "Nail17R_ring_03_l"))
+     (if (== (KismetArrayLibrary.Array_Length listNailRingL17R) 1)
+         (bind objNailRingL17R (KismetArrayLibrary.Array_Get listNailRingL17R 0))
+         (if (not (`Actor.K2_AttachToComponent` objNailRingL17R (`self.HeroMesh17`) "ring_03_l" "SnapToTarget" "SnapToTarget" "SnapToTarget" false))
+             (`KismetSystemLibrary.PrintString` "17R.Nail.AttachFailed.ring_03_l" false true)))
+     (bind listNailPinkyL17R (`GameplayStatics.GetAllActorsWithTag` "Nail17R_pinky_03_l"))
+     (if (== (KismetArrayLibrary.Array_Length listNailPinkyL17R) 1)
+         (bind objNailPinkyL17R (KismetArrayLibrary.Array_Get listNailPinkyL17R 0))
+         (if (not (`Actor.K2_AttachToComponent` objNailPinkyL17R (`self.HeroMesh17`) "pinky_03_l" "SnapToTarget" "SnapToTarget" "SnapToTarget" false))
+             (`KismetSystemLibrary.PrintString` "17R.Nail.AttachFailed.pinky_03_l" false true)))
+     (bind listNailThumbR17R (`GameplayStatics.GetAllActorsWithTag` "Nail17R_thumb_03_r"))
+     (if (== (KismetArrayLibrary.Array_Length listNailThumbR17R) 1)
+         (bind objNailThumbR17R (KismetArrayLibrary.Array_Get listNailThumbR17R 0))
+         (if (not (`Actor.K2_AttachToComponent` objNailThumbR17R (`self.HeroMesh17`) "thumb_03_r" "SnapToTarget" "SnapToTarget" "SnapToTarget" false))
+             (`KismetSystemLibrary.PrintString` "17R.Nail.AttachFailed.thumb_03_r" false true)))
+     (bind listNailIndexR17R (`GameplayStatics.GetAllActorsWithTag` "Nail17R_index_03_r"))
+     (if (== (KismetArrayLibrary.Array_Length listNailIndexR17R) 1)
+         (bind objNailIndexR17R (KismetArrayLibrary.Array_Get listNailIndexR17R 0))
+         (if (not (`Actor.K2_AttachToComponent` objNailIndexR17R (`self.HeroMesh17`) "index_03_r" "SnapToTarget" "SnapToTarget" "SnapToTarget" false))
+             (`KismetSystemLibrary.PrintString` "17R.Nail.AttachFailed.index_03_r" false true)))
+     (bind listNailMiddleR17R (`GameplayStatics.GetAllActorsWithTag` "Nail17R_middle_03_r"))
+     (if (== (KismetArrayLibrary.Array_Length listNailMiddleR17R) 1)
+         (bind objNailMiddleR17R (KismetArrayLibrary.Array_Get listNailMiddleR17R 0))
+         (if (not (`Actor.K2_AttachToComponent` objNailMiddleR17R (`self.HeroMesh17`) "middle_03_r" "SnapToTarget" "SnapToTarget" "SnapToTarget" false))
+             (`KismetSystemLibrary.PrintString` "17R.Nail.AttachFailed.middle_03_r" false true)))
+     (bind listNailRingR17R (`GameplayStatics.GetAllActorsWithTag` "Nail17R_ring_03_r"))
+     (if (== (KismetArrayLibrary.Array_Length listNailRingR17R) 1)
+         (bind objNailRingR17R (KismetArrayLibrary.Array_Get listNailRingR17R 0))
+         (if (not (`Actor.K2_AttachToComponent` objNailRingR17R (`self.HeroMesh17`) "ring_03_r" "SnapToTarget" "SnapToTarget" "SnapToTarget" false))
+             (`KismetSystemLibrary.PrintString` "17R.Nail.AttachFailed.ring_03_r" false true)))
+     (bind listNailPinkyR17R (`GameplayStatics.GetAllActorsWithTag` "Nail17R_pinky_03_r"))
+     (if (== (KismetArrayLibrary.Array_Length listNailPinkyR17R) 1)
+         (bind objNailPinkyR17R (KismetArrayLibrary.Array_Get listNailPinkyR17R 0))
+         (if (not (`Actor.K2_AttachToComponent` objNailPinkyR17R (`self.HeroMesh17`) "pinky_03_r" "SnapToTarget" "SnapToTarget" "SnapToTarget" false))
+             (`KismetSystemLibrary.PrintString` "17R.Nail.AttachFailed.pinky_03_r" false true)))
      (set `self.HeroFace17` (`/Game/Logic/BP_MH17.Face17` hero17cast))
      (set `self.HeroValid17` (and (`KismetSystemLibrary.IsValid` (`self.HeroMesh17`)) (`KismetSystemLibrary.IsValid` (`self.HeroFace17`))))
      (if (`self.HeroValid17`)
-        (`Actor.SetActorHiddenInGame` (`/Game/Logic/BP_BlockHUD.Denis` session) true)
+        (`Actor.SetActorHiddenInGame` (`/Game/Logic/BP_BlockHUD.Ivan` session) true)
         (bind bundlesQ (`GameplayStatics.GetAllActorsWithTag` "Bundle17Q"))
         (if (== (`KismetArrayLibrary.Array_Length` bundlesQ) 1)
            (set `self.Bundle17Q` (KismetArrayLibrary.Array_Get bundlesQ 0))
-           (`KismetSystemLibrary.PrintString` "17Q.Bundle.Bound" false true))
+           (`KismetSystemLibrary.PrintString` "17Q.Bundle.Bound" false true)
+           (bind foundHook17R (`GameplayStatics.GetAllActorsWithTag` "Hook17R"))
+           (if (== (KismetArrayLibrary.Array_Length foundHook17R) 1)
+              (set `self.Hook17R` (KismetArrayLibrary.Array_Get foundHook17R 0))
+              (`KismetSystemLibrary.PrintString` "17R.Hook17R.Bound" false true)))
         (`KismetSystemLibrary.PrintString` "Hero17.Bound.Victor" false true))))
 
 
@@ -485,20 +518,22 @@
         (set `self.ProbeSignals17N` false)
         (`KismetSystemLibrary.PrintString` "17N.Indicator.Cancelled" false true))
     (if (`self.HeroValid17`)
-       (`Actor.SetActorHiddenInGame` (`/Game/Logic/BP_BlockHUD.Denis` session) true)
-       (`Actor.SetActorHiddenInGame` (`self.HeroActor17`) (and (not (`/Game/Logic/BP_BlockHUD.Cabin` session)) (`/Game/Logic/BP_BlockHUD.TightCam` session) (not (`self.Reel17`))))
+       (`Actor.SetActorHiddenInGame` (`/Game/Logic/BP_BlockHUD.Ivan` session) true)
+       (`Actor.SetActorHiddenInGame` (`self.HeroActor17`) false)
        (bind kit17n (`/Game/Logic/BP_BlockHUD.Kit` session))
        (bind locker17n (`/Game/Logic/BP_BlockHUD.Changing` session))
        (if (and (not locker17n) (== (`self.HeroState17`) 35) (`KismetSystemLibrary.IsValid` (`self.Bundle17Q`)))
-          (`Actor.SetActorHiddenInGame` (`self.Bundle17Q`) true))
+          (`Actor.SetActorHiddenInGame` (`self.Bundle17Q`) true)
+      (if (`KismetSystemLibrary.IsValid` (`self.Hook17R`))
+         (`Actor.SetActorHiddenInGame` (`self.Hook17R`) true)))
        (if (and locker17n (`KismetSystemLibrary.IsValid` (`/Game/Logic/BP_BlockHUD.LockerPair133` session)))
           (`Actor.SetActorHiddenInGame` (`/Game/Logic/BP_BlockHUD.LockerPair133` session) true))
        (if (and (!= kit17n (`self.KitWorn17N`)) (`KismetSystemLibrary.IsValid` (`self.RingOutfit17N`)))
           (set `self.KitWorn17N` kit17n)
           (if kit17n
            (`SkinnedMeshComponent.SetSkinnedAssetAndUpdate` (`self.RingOutfit17N`) "/Game/Cast/Wardrobe17/SK_Courtyard17H.SK_Courtyard17H" true)
-           (`PrimitiveComponent.SetMaterial` (`self.RingOutfit17N`) 0 "/Game/Cast/Wardrobe17/MI_Denis17N_Top.MI_Denis17N_Top")
-           (`PrimitiveComponent.SetMaterial` (`self.RingOutfit17N`) 1 "/Game/Cast/Wardrobe17/MI_Denis17N_Leg.MI_Denis17N_Leg")
+           (`PrimitiveComponent.SetMaterial` (`self.RingOutfit17N`) 0 "/Game/Cast/Wardrobe17/MI_Ivan17R_Top.MI_Ivan17R_Top")
+           (`PrimitiveComponent.SetMaterial` (`self.RingOutfit17N`) 1 "/Game/Cast/Wardrobe17/MI_Ivan17R_Leg.MI_Ivan17R_Leg")
            (`PrimitiveComponent.SetMaterial` (`self.RingOutfit17N`) 2 "/Game/Cast/Wardrobe17/MI_Track_Ivory17.MI_Track_Ivory17")
            (`PrimitiveComponent.SetMaterial` (`self.RingOutfit17N`) 3 "/Game/Cast/Wardrobe17/MI_Track_Rib17.MI_Track_Rib17")
            (`PrimitiveComponent.SetMaterial` (`self.RingOutfit17N`) 4 "/Game/Cast/Wardrobe17/MI_Track_Panel17.MI_Track_Panel17")
@@ -520,7 +555,7 @@
            (`PrimitiveComponent.SetMaterial` (`self.RingOutfit17N`) 8 "/Game/Cast/Wardrobe17/MI_Track_Midsole17.MI_Track_Midsole17")
            (`SkinnedMeshComponent.SetLeaderPoseComponent` (`self.RingOutfit17N`) (`self.HeroMesh17`) true false)
            (`KismetSystemLibrary.PrintString` "17N.Kit.Street" false true))))
-       (bind needGloves17n (and kit17n (not locker17n) (or (not (`/Game/Logic/BP_BlockHUD.TightCam` session)) (`self.Reel17`) (`/Game/Logic/BP_BlockHUD.Practice` session) (`/Game/Logic/BP_BlockHUD.Threading` session))))
+       (bind needGloves17n (and kit17n (not locker17n)))
        (if (and (!= needGloves17n (`self.Laced17N`)) (`KismetSystemLibrary.IsValid` (`self.LaceL17N`)) (`KismetSystemLibrary.IsValid` (`self.LaceR17N`)))
           (set `self.Laced17N` needGloves17n)
           (`Actor.SetActorHiddenInGame` (`self.LaceL17N`) (not needGloves17n))
@@ -788,11 +823,49 @@
              (set `self.ShiftEnd17P` 0.0)
              (if (not driving17) (set `self.Slot17P` 0))))
        (bind shifting17P (> (`self.ShiftEnd17P`) now))
+       (bind rawHorn17R (or testPress17N (`/Game/Logic/BP_BlockHUD.FakeHorn14` session)
+              (`PlayerController.IsInputKeyDown` pc17 (`/Game/Logic/BP_BlockHUD.BindG134` session))
+              (`PlayerController.WasInputKeyJustPressed` pc17 (`/Game/Logic/BP_BlockHUD.BindG134` session))))
+       (bind hornBusy17R (or (not driving17) radio17P shifting17P (`self.QueueFM17P`) (`/Game/Logic/BP_BlockHUD.NavOpen` session)))
+       (if (not rawHorn17R) (set `self.HornBlocked17R` false))
+       (if hornBusy17R
+           (if rawHorn17R (set `self.HornBlocked17R` true))
+           (if (or (`self.ToneOpen17N`) (> (`self.ToneUntil17N`) 0.0) (> (`self.HornPose17Q`) 0.0))
+               (if (`KismetSystemLibrary.IsValid` (`self.Tone17N`))
+                   (`AudioComponent.Stop` :`self` (`self.Tone17N`)))
+               (if (`self.ToneOpen17N`) (`KismetSystemLibrary.PrintString` "17R.Horn.Cancel" false true))
+               (set `self.ToneOpen17N` false)
+               (set `self.ToneUntil17N` 0.0)
+               (set `self.HornPose17Q` 0.0)
+               (set `self.HornUntil17Q` 0.0)))
+       (bind hornKey17Q (and rawHorn17R (not hornBusy17R) (not (`self.HornBlocked17R`))))
+       (if (not hornBusy17R)
+     (if (and canHorn17N hornKey17Q)
+
+        (set `self.ToneUntil17N` (`KismetMathLibrary.FMax` (`self.ToneUntil17N`) (+ now (`KismetMathLibrary.SelectFloat` 0.037 0.34 (`self.ToneOpen17N`))))))
+     (if (and canHorn17N (< now (`self.ToneUntil17N`)))
+        (if (not (`self.ToneOpen17N`))
+            (if (not (`KismetSystemLibrary.IsValid` (`self.Tone17N`)))
+                (bind hornVoice17N (`GameplayStatics.SpawnSoundAtLocation` "/Game/Sound/Horn17N.Horn17N" pos (struct :`Yaw` 0.0) (* (`/Game/Logic/BP_BlockHUD.Gain134` session) 0.52) 1.0))
+                (set `self.Tone17N` hornVoice17N))
+            (if (`KismetSystemLibrary.IsValid` (`self.Tone17N`))
+                (`AudioComponent.AdjustVolume` :`self` (`self.Tone17N`) :`AdjustVolumeDuration` 0.015 :`AdjustVolumeLevel` 1.0)
+                (`KismetSystemLibrary.PrintString` "17N.Horn.On" false true))
+            (set `self.ToneOpen17N` true))
+        (else
+            (if (`self.ToneOpen17N`)
+                (set `self.ToneOpen17N` false)
+                (set `self.ToneUntil17N` now)
+                (if (`KismetSystemLibrary.IsValid` (`self.Tone17N`))
+                    (`AudioComponent.AdjustVolume` :`self` (`self.Tone17N`) :`AdjustVolumeDuration` 0.067 :`AdjustVolumeLevel` 0.0)
+                    (`KismetSystemLibrary.PrintString` "17N.Horn.Release" false true)))
+            (if (and (> now (+ (`self.ToneUntil17N`) 0.085)) (`KismetSystemLibrary.IsValid` (`self.Tone17N`)))
+                (`AudioComponent.Stop` :`self` (`self.Tone17N`))))))
        (if driving17
            (if hornKey17Q
                (set `self.HornUntil17Q` (`KismetMathLibrary.FMax` (`self.HornUntil17Q`) (+ now (`KismetMathLibrary.SelectFloat` 0.255 0.045 (<= (`self.HornPose17Q`) 0.0))))))
-           (if (or shifting17P radio17P)
-               (if (> (`self.HornUntil17Q`) now) (set `self.HornUntil17Q` (+ now 0.255)))
+           (if hornBusy17R
+               (set `self.HornUntil17Q` 0.0)
                (set `self.HornPose17Q` 0.0)
                (else
                   (if (or (> (`self.HornPose17Q`) 0.0) (> (`self.HornUntil17Q`) now))
@@ -801,6 +874,7 @@
                           (set `self.HornSteer17Q` (`KismetMathLibrary.SelectFloat` 0.0 (`KismetMathLibrary.SelectFloat` 10.0 (`KismetMathLibrary.SelectFloat` 20.0 (`KismetMathLibrary.SelectFloat` 30.0 40.0 (< hornAngle17Q 0.75)) (< hornAngle17Q 0.25)) (< hornAngle17Q -0.25)) (< hornAngle17Q -0.75))))
                       (set `self.HornPose17Q` (`KismetMathLibrary.FClamp` (+ (`self.HornPose17Q`) (* dt (`KismetMathLibrary.SelectFloat` 5.85 -5.0 (> (`self.HornUntil17Q`) now)))) 0.0 1.0)))))
            (else (if (> (`self.HornUntil17Q`) 0.0) (set `self.HornPose17Q` 0.0) (set `self.HornUntil17Q` 0.0))))
+       (if (`/Game/Logic/BP_BlockHUD.FakeHorn14` session) (set `/Game/Logic/BP_BlockHUD.FakeHorn14` session false))
        (bind remain17P (- (`self.ShiftEnd17P`) now))
        (bind slot17P (`KismetMathLibrary.SelectInt` (`self.NextSlot17P`) (`self.Slot17P`) (and shifting17P (< remain17P 0.26))))
        (bind travel17P (`KismetMathLibrary.FClamp` (* 42.307692 (`KismetMathLibrary.FMin` remain17P (- 0.52 remain17P))) 0.0 11.0))
@@ -822,7 +896,7 @@
            (set `/Game/Logic/BP_BlockHUD.TestSteer` session false)
            (set `/Game/Logic/BP_BlockHUD.Steer` session 0.0)
            (if (`self.DemoGate17P`)
-              (bind testY17P (`KismetMathLibrary.SelectFloat` -12153.0 (`KismetMathLibrary.SelectFloat` -12198.0 (`KismetMathLibrary.SelectFloat` -12543.0 (`KismetMathLibrary.SelectFloat` -12883.0 -12934.0 (< demoTime17P 3.5)) (< demoTime17P 2.8)) (< demoTime17P 2.1)) (< demoTime17P 0.68)))
+              (bind testY17P (`KismetMathLibrary.SelectFloat` -11700.0 (`KismetMathLibrary.SelectFloat` -11913.0 (`KismetMathLibrary.SelectFloat` -12543.0 (`KismetMathLibrary.SelectFloat` -13150.0 -13380.0 (< demoTime17P 3.5)) (< demoTime17P 2.8)) (< demoTime17P 2.1)) (< demoTime17P 0.68)))
               (`Actor.K2_SetActorLocationAndRotation` (`/Game/Logic/BP_BlockHUD.Saloon` session) (`KismetMathLibrary.MakeVector` -3609.0 testY17P -0.2) (`KismetMathLibrary.MakeRotator` 0.0 0.0 90.0) false true)
               (set `/Game/Logic/BP_BlockHUD.EngineSpeed` session 0.0))
            (if (`self.DemoDeck17P`)
@@ -830,24 +904,24 @@
                    (`Actor.K2_SetActorLocationAndRotation` (`/Game/Logic/BP_BlockHUD.Saloon` session) (-4220.0 23568.0 -0.2) (`KismetMathLibrary.MakeRotator` 0.0 0.0 0.0) false true))
               (set `/Game/Logic/BP_BlockHUD.EngineSpeed` session (`KismetMathLibrary.SelectFloat` 200.0 0.0 (< demoTime17P 3.86)))))
        (bind car17P (`/Game/Logic/BP_BlockHUD.Saloon` session))
-       (if (and (`KismetSystemLibrary.IsValid` car17P) (`KismetSystemLibrary.IsValid` (`/Game/Logic/BP_BlockHUD.GateBeam14` session)) (or driving17 (> (`self.Boom17P`) 0.0)))
-           (bind (beamX17P beamY17P beamZ17P) (`KismetMathLibrary.BreakVector` (`Actor.K2_GetActorLocation` car17P)))
-           (bind (roll17P pitch17P theta17P) (`KismetMathLibrary.BreakRotator` (`Actor.K2_GetActorRotation` car17P)))
-           (bind c17P (`KismetMathLibrary.DegCos` theta17P))
-           (bind s17P (`KismetMathLibrary.DegSin` theta17P))
-           (bind center17P (* 0.5 (+ -1.0 (- (`/Game/Logic/BP_BlockHUD.FrontLoss133` session) (`/Game/Logic/BP_BlockHUD.RearLoss133` session)))))
-           (bind half17P (- 209.5 (* 0.5 (+ (`/Game/Logic/BP_BlockHUD.FrontLoss133` session) (`/Game/Logic/BP_BlockHUD.RearLoss133` session)))))
-           (bind gap17P (- (`KismetMathLibrary.Abs` (+ beamY17P 12540.8 (* center17P s17P))) (+ 4.45 (* 82.1 (`KismetMathLibrary.Abs` c17P)) (* half17P (`KismetMathLibrary.Abs` s17P)))))
-           (bind inside17P (< (`KismetMathLibrary.Abs` (+ beamX17P 3609.0 (* center17P c17P))) (+ 208.0 (* 82.1 (`KismetMathLibrary.Abs` s17P)) (* half17P (`KismetMathLibrary.Abs` c17P)))))
-           (bind keepOpen17P (and inside17P (or (and driving17 (<= gap17P (`KismetMathLibrary.SelectFloat` 157.0 150.0 (`self.BeamOpen17P`))) (> (`KismetMathLibrary.Abs` s17P) 0.41)) (and (<= gap17P 8.0) (or driving17 (> (`self.Boom17P`) 0.0))))))
-           (if (!= keepOpen17P (`self.BeamOpen17P`))
-              (`KismetSystemLibrary.PrintString` "17P.Beam.ThresholdCm" false true)
-              (`KismetSystemLibrary.PrintString` (`KismetStringLibrary.Conv_VectorToString` (`KismetMathLibrary.MakeVector` gap17P beamX17P beamY17P)) false true)
-              (set `self.BeamOpen17P` keepOpen17P))
-           (if (or (`self.BeamOpen17P`) (> (`self.Boom17P`) 0.0))
-             (set `self.Boom17P` (`KismetMathLibrary.FClamp` (+ (`self.Boom17P`) (* dt (`KismetMathLibrary.SelectFloat` 1.14 -1.12 (`self.BeamOpen17P`)))) 0.0 1.0))
-             (set `/Game/Logic/BP_BlockHUD.GateRise14` session (`self.Boom17P`))
-             (`Actor.K2_SetActorRotation` (`/Game/Logic/BP_BlockHUD.GateBeam14` session) (`KismetMathLibrary.MakeRotator` 0.0 (* -82.0 (`self.Boom17P`) (`self.Boom17P`) (- 3.0 (* 2.0 (`self.Boom17P`)))) 0.0) true)))
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
        (if (and driving17 (`KismetSystemLibrary.IsValid` car17P))
            (bind deckMask17P (`GameplayStatics.GetAllActorsWithTag` "Saloon"))
            (bind (castFrontR17P hitFrontR17P)
@@ -964,7 +1038,56 @@
        (bind seatDepth17 (`KismetMathLibrary.SelectFloat` (`KismetMathLibrary.SelectFloat` 64.8 62.0 (== (`/Game/Logic/BP_BlockHUD.BenchId` session) -1)) 55.0 bench17))
        (bind hipDepth17 (`KismetMathLibrary.SelectFloat` 93.0 (`KismetMathLibrary.Lerp` (`KismetMathLibrary.SelectFloat` 95.35 96.08 board17) seatDepth17 (`/Game/Logic/BP_BlockHUD.SitRatio` session)) pumping17))
        (bind onLegs17 (or ordinary17 vault17))
-       (bind floor17 (`KismetMathLibrary.SelectVector` feet17 (- (`/Game/Logic/BP_BlockHUD.BodyPos` session) (`KismetMathLibrary.MakeVector` 0.0 0.0 hipDepth17)) onLegs17))
+
+       (bind canStepR (and ordinary17 ground16 (not folded134) (> velocity17 12.0) (== (`/Game/Logic/BP_BlockHUD.ReachKey` session) 0) (not (`/Game/Logic/BP_BlockHUD.Practice` session)) (not (`/Game/Logic/BP_BlockHUD.Threading` session))))
+       (if (and canStepR (> now (`self.ProbeAgainR`)))
+         (set `self.ProbeAgainR` (+ now 0.045))
+         (bind (stepVXR stepVYR stepVZR) (`KismetMathLibrary.BreakVector` (`Actor.GetVelocity` pawn)))
+         (bind strideDirR (`KismetMathLibrary.Normal` (`KismetMathLibrary.MakeVector` stepVXR stepVYR 0.0)))
+         (bind toeR (+ feet17 (* strideDirR 31.0)))
+         (bind toeNextR (+ feet17 (* strideDirR 62.0)))
+
+        (bind (heelRHit heelROk) (`KismetSystemLibrary.LineTraceSingle` :`Start` (+ toeR (0.0 0.0 18.0)) :`End` (- toeR (0.0 0.0 50.0)) :`TraceChannel` "TraceTypeQuery1" :`bTraceComplex` false :`DrawDebugType` "None" :`bIgnoreSelf` true))
+        (bind (heelRBlock heelRInside heelRT heelRDist heelRPos heelRPoint heelRNorm heelRUp heelRMat heelRActor) (`GameplayStatics.BreakHitResult` heelRHit))
+
+        (bind (heelNextRHit heelNextROk) (`KismetSystemLibrary.LineTraceSingle` :`Start` (+ toeNextR (0.0 0.0 18.0)) :`End` (- toeNextR (0.0 0.0 72.0)) :`TraceChannel` "TraceTypeQuery1" :`bTraceComplex` false :`DrawDebugType` "None" :`bIgnoreSelf` true))
+        (bind (heelNextRBlock heelNextRInside heelNextRT heelNextRDist heelNextRPos heelNextRPoint heelNextRNorm heelNextRUp heelNextRMat heelNextRActor) (`GameplayStatics.BreakHitResult` heelNextRHit))
+         (bind dropTreadR (- heelNextRDist heelRDist))
+         (if (and heelROk heelNextROk (not heelRInside) (not heelNextRInside) (> heelRDist 15.0) (< heelRDist 64.0) (> dropTreadR 8.0) (< dropTreadR 25.0)
+                (> (`KismetMathLibrary.Dot_VectorVector` heelRUp (0.0 0.0 1.0)) 0.70) (> (`KismetMathLibrary.Dot_VectorVector` heelNextRUp (0.0 0.0 1.0)) 0.70))
+           (set `self.DescendUntilR` (+ now 0.465))))
+       (if (and canStepR riser16 (< dz16 -3.0) (`self.WalkLimitR`))
+           (set `self.DescendUntilR` (`KismetMathLibrary.FMax` (`self.DescendUntilR`) (+ now 0.246))))
+       (if (or (not canStepR) (and riser16 (> dz16 2.0))) (set `self.DescendUntilR` 0.0))
+       (bind descendingR (and canStepR (> (`self.DescendUntilR`) now)))
+       (bind walkerR (`Character.CharacterMovement` pawn))
+       (bind configuredR (`CharacterMovementComponent.MaxWalkSpeed` walkerR))
+       (if descendingR
+          (if (or (not (`self.WalkLimitR`)) (> (`KismetMathLibrary.Abs` (- configuredR (`self.LimitSpeedR`))) 0.1))
+            (set `self.WalkSpeedR` configuredR))
+          (if (not (`self.WalkLimitR`))
+            (set `self.LastStepPosR` pos)
+            (set `self.TravelCycleR` 0.0)
+            (set `self.WalkLimitR` true)
+            (`KismetSystemLibrary.PrintString` "17R.Descend.Begin" false true))
+          (set `self.LimitSpeedR` (`KismetMathLibrary.FMin` (`self.WalkSpeedR`) (`KismetMathLibrary.SelectFloat` 116.0 86.0 (> (`self.WalkSpeedR`) 248.0))))
+          (set `CharacterMovementComponent.MaxWalkSpeed` walkerR (`self.LimitSpeedR`))
+          (set `self.TravelCycleR` (+ (`self.TravelCycleR`) (/ (`KismetMathLibrary.FMin` 24.0 (`KismetMathLibrary.Vector_Distance2D` pos (`self.LastStepPosR`))) 60.0)))
+          (if (>= (`self.TravelCycleR`) 1.0) (set `self.TravelCycleR` (- (`self.TravelCycleR`) 1.0)))
+          (set `self.LastStepPosR` pos)
+          (set `self.StairUntil17` (+ now 0.06))
+          (set `self.Stair17` 3)
+          (set `self.DampenStepR` (`KismetMathLibrary.FClamp` (- (`self.DampenStepR`) dz16) -2.0 16.0))
+          (else
+            (if (`self.WalkLimitR`)
+              (if (< (`KismetMathLibrary.Abs` (- configuredR (`self.LimitSpeedR`))) 0.1)
+                  (set `CharacterMovementComponent.MaxWalkSpeed` walkerR (`self.WalkSpeedR`)))
+              (set `self.WalkLimitR` false)
+              (`KismetSystemLibrary.PrintString` "17R.Descend.End" false true))))
+       (set `self.DampenStepR` (`KismetMathLibrary.FInterpTo` (`self.DampenStepR`) 0.0 dt 13.0))
+       (if (not ordinary17) (set `self.DampenStepR` 0.0))
+
+       (bind floor17 (`KismetMathLibrary.SelectVector` (+ feet17 (`KismetMathLibrary.MakeVector` 0.0 0.0 (`self.DampenStepR`))) (- (`/Game/Logic/BP_BlockHUD.BodyPos` session) (`KismetMathLibrary.MakeVector` 0.0 0.0 hipDepth17)) onLegs17))
        (bind homeBaseFight17 (`KismetMathLibrary.SelectVector` (`KismetMathLibrary.TransformLocation` (`Actor.GetTransform` (`self.Shell17C`)) (-4.0 34.0 0.0)) floor17 driving17))
        (bind (ar17 ap17 ay17) (`KismetMathLibrary.BreakRotator` (`KismetMathLibrary.FindLookAtRotation` pos (`/Game/Logic/BP_BlockHUD.HandAim` session))))
        (bind aim17 (`KismetMathLibrary.SelectFloat` ay17 (- ay17 8.8) (== (`/Game/Logic/BP_BlockHUD.ReachKey` session) 7)))
@@ -1046,6 +1169,7 @@
        (set `self.HeroRate17` (`KismetMathLibrary.SelectFloat` (`KismetMathLibrary.FClamp` (/ speed17 (`KismetMathLibrary.Lerp` walkRate17 runRate17 sprint17)) 0.56 1.38) 1.0 (> speed17 40.0)))
         (if (and ordinary17 (< now (`self.StairUntil17`)) (== (`self.Stair17`) 2) (> speed17 20.0)) (set `self.Goal17` 2) (set `self.HeroRate17` (`KismetMathLibrary.FClamp` (/ speed17 60.0) 0.8 2.45)))
        (if (and ordinary17 (< now (`self.StairUntil17`)) (== (`self.Stair17`) 3) (> speed17 20.0)) (set `self.Goal17` 3) (set `self.HeroRate17` (`KismetMathLibrary.FClamp` (/ speed17 60.0) 0.8 2.45)))
+       (if descendingR (set `self.Goal17` 3) (set `self.HeroRate17` 0.0))
        (if (and ordinary17 folded134) (set `self.Goal17` 4) (set `self.HeroRate17` 1.0))
        (if (and ordinary17 folded134 (> speed17 18.0)) (set `self.Goal17` 5) (set `self.HeroRate17` (`KismetMathLibrary.FClamp` (/ speed17 72.0) 0.7 1.48)))
        (if (or (<= (`self.Bend17P`) 0.0) (>= (`self.Bend17P`) 1.0))
@@ -1072,9 +1196,9 @@
           (set `self.Goal17` 52) (set `self.GripUntilP` 0.0) (set `self.GripAfterP` (+ now 0.45)))
        (if (`/Game/Logic/BP_BlockHUD.Washing134` session) (set `self.Goal17` 22) (set `self.HeroRate17` 0.0))
        (if (and (`/Game/Logic/BP_BlockHUD.Washing134` session) (>= (`/Game/Logic/BP_BlockHUD.WashTime134` session) 1.8)) (set `self.Goal17` 23) (set `self.HeroRate17` 0.0))
-       (if (and ordinary17 (== (`/Game/Logic/BP_BlockHUD.ReachKey` session) 5)) (set `self.Goal17` 24) (set `self.HeroRate17` 0.0))
-       (if (and ordinary17 (== (`/Game/Logic/BP_BlockHUD.ReachKey` session) 6)) (set `self.Goal17` 25) (set `self.HeroRate17` 0.0))
-       (if (and ordinary17 (== (`/Game/Logic/BP_BlockHUD.ReachKey` session) 7)) (set `self.Goal17` 10) (set `self.HeroRate17` 0.0))
+
+
+
        (if (`/Game/Logic/BP_BlockHUD.Practice` session) (set `self.Goal17` 9) (set `self.HeroRate17` 0.0))
        (if (`/Game/Logic/BP_BlockHUD.Threading` session) (set `self.Goal17` 36) (set `self.HeroRate17` 0.0))
 
@@ -1108,6 +1232,7 @@
           (set `self.Goal17` (`self.Turn17`)) (set `self.HeroRate17` 1.694915))
 
 
+       (if (and vault17 (`/Game/Logic/BP_BlockHUD.BalconyCrossR` session)) (set `self.Goal17` 67) (set `self.HeroRate17` 0.0) (set `self.GripUntilP` 0.0) (set `self.GripAfterP` (+ now 0.32)))
        (bind leavingQ (and vault17 (`/Game/Logic/BP_BlockHUD.BalconyDrop133` session)))
        (if (and leavingQ (< (`/Game/Logic/BP_BlockHUD.VaultT` session) 0.06) (`KismetSystemLibrary.ParseParam` (`KismetSystemLibrary.GetCommandLine`) "RayonClear17Q"))
           (`Actor.K2_SetActorLocationAndRotation` (`/Game/Logic/BP_BlockHUD.Saloon` session) (-130.0 626.0 -0.2) (`KismetMathLibrary.MakeRotator` 0.0 0.0 -90.0) false true)
@@ -1141,25 +1266,26 @@
            (if (== (`self.HeroState17`) 14) (`SkeletalMeshComponent.PlayAnimation` (`self.HeroMesh17`) "/Game/Motion17/A17_LandC.A17_LandC" false) (`KismetSystemLibrary.PrintString` "Hero17.Anim.A17_LandC" false true))
            (if (== (`self.HeroState17`) 7) (`SkeletalMeshComponent.PlayAnimation` (`self.HeroMesh17`) "/Game/Motion17/A17_BenchC.A17_BenchC" false) (`KismetSystemLibrary.PrintString` "Hero17.Anim.A17_BenchC" false true))
            (if (== (`self.HeroState17`) 15) (`SkeletalMeshComponent.PlayAnimation` (`self.HeroMesh17`) "/Game/Motion17/A17_SofaC.A17_SofaC" false) (`KismetSystemLibrary.PrintString` "Hero17.Anim.A17_SofaC" false true))
-           (if (== (`self.HeroState17`) 47) (`SkeletalMeshComponent.PlayAnimation` (`self.HeroMesh17`) "/Game/Motion17/A17_ShiftP.A17_ShiftP" false) (`KismetSystemLibrary.PrintString` "Hero17.Anim.A17_ShiftP" false true))
-           (if (== (`self.HeroState17`) 48) (`SkeletalMeshComponent.PlayAnimation` (`self.HeroMesh17`) "/Game/Motion17/A17_HornQ.A17_HornQ" false) (`KismetSystemLibrary.PrintString` "Hero17.Anim.A17_HornQ" false true))
-           (if (== (`self.HeroState17`) 8) (`SkeletalMeshComponent.PlayAnimation` (`self.HeroMesh17`) "/Game/Motion17/A17_DriverC.A17_DriverC" false) (`KismetSystemLibrary.PrintString` "Hero17.Anim.A17_DriverC" false true))
-           (if (== (`self.HeroState17`) 16) (`SkeletalMeshComponent.PlayAnimation` (`self.HeroMesh17`) "/Game/Motion17/A17_RadioC.A17_RadioC" false) (`KismetSystemLibrary.PrintString` "Hero17.Anim.A17_RadioC" false true))
-           (if (== (`self.HeroState17`) 17) (`SkeletalMeshComponent.PlayAnimation` (`self.HeroMesh17`) "/Game/Motion17/A17_BoardC.A17_BoardC" false) (`KismetSystemLibrary.PrintString` "Hero17.Anim.A17_BoardC" false true))
-           (if (== (`self.HeroState17`) 18) (`SkeletalMeshComponent.PlayAnimation` (`self.HeroMesh17`) "/Game/Motion17/A17_BoardRC.A17_BoardRC" false) (`KismetSystemLibrary.PrintString` "Hero17.Anim.A17_BoardRC" false true))
+           (if (== (`self.HeroState17`) 47) (`SkeletalMeshComponent.PlayAnimation` (`self.HeroMesh17`) "/Game/Motion17/A17_ShiftR.A17_ShiftR" false) (`KismetSystemLibrary.PrintString` "Hero17.Anim.A17_ShiftR" false true))
+           (if (== (`self.HeroState17`) 48) (`SkeletalMeshComponent.PlayAnimation` (`self.HeroMesh17`) "/Game/Motion17/A17_HornR.A17_HornR" false) (`KismetSystemLibrary.PrintString` "Hero17.Anim.A17_HornR" false true))
+           (if (== (`self.HeroState17`) 8) (`SkeletalMeshComponent.PlayAnimation` (`self.HeroMesh17`) "/Game/Motion17/A17_DriverR.A17_DriverR" false) (`KismetSystemLibrary.PrintString` "Hero17.Anim.A17_DriverR" false true))
+           (if (== (`self.HeroState17`) 16) (`SkeletalMeshComponent.PlayAnimation` (`self.HeroMesh17`) "/Game/Motion17/A17_RadioR.A17_RadioR" false) (`KismetSystemLibrary.PrintString` "Hero17.Anim.A17_RadioR" false true))
+           (if (== (`self.HeroState17`) 17) (`SkeletalMeshComponent.PlayAnimation` (`self.HeroMesh17`) "/Game/Motion17/A17_BoardLeftR.A17_BoardLeftR" false) (`KismetSystemLibrary.PrintString` "Hero17.Anim.A17_BoardLeftR" false true))
+           (if (== (`self.HeroState17`) 18) (`SkeletalMeshComponent.PlayAnimation` (`self.HeroMesh17`) "/Game/Motion17/A17_BoardRightR.A17_BoardRightR" false) (`KismetSystemLibrary.PrintString` "Hero17.Anim.A17_BoardRightR" false true))
            (if (== (`self.HeroState17`) 19) (`SkeletalMeshComponent.PlayAnimation` (`self.HeroMesh17`) "/Game/Motion17/A17_RefuelC.A17_RefuelC" false) (`KismetSystemLibrary.PrintString` "Hero17.Anim.A17_RefuelC" false true))
            (if (== (`self.HeroState17`) 20) (`SkeletalMeshComponent.PlayAnimation` (`self.HeroMesh17`) "/Game/Motion17/A17_VaultC.A17_VaultC" false) (`KismetSystemLibrary.PrintString` "Hero17.Anim.A17_VaultC" false true))
            (if (== (`self.HeroState17`) 21) (`SkeletalMeshComponent.PlayAnimation` (`self.HeroMesh17`) "/Game/Motion17/A17_ClimbQ.A17_ClimbQ" false) (`KismetSystemLibrary.PrintString` "Hero17.Anim.A17_ClimbQ" false true))
            (if (== (`self.HeroState17`) 52) (`SkeletalMeshComponent.PlayAnimation` (`self.HeroMesh17`) "/Game/Motion17/A17_DismountQ.A17_DismountQ" false) (`KismetSystemLibrary.PrintString` "Hero17.Anim.A17_DismountQ" false true))
+           (if (== (`self.HeroState17`) 67) (`SkeletalMeshComponent.PlayAnimation` (`self.HeroMesh17`) "/Game/Motion17/A17_CrossRailR.A17_CrossRailR" false) (`KismetSystemLibrary.PrintString` "Hero17.Anim.A17_CrossRailR" false true))
            (if (== (`self.HeroState17`) 22) (`SkeletalMeshComponent.PlayAnimation` (`self.HeroMesh17`) "/Game/Motion17/A17_WashCP.A17_WashCP" false) (`KismetSystemLibrary.PrintString` "Hero17.Anim.A17_WashCP" false true))
            (if (== (`self.HeroState17`) 23) (`SkeletalMeshComponent.PlayAnimation` (`self.HeroMesh17`) "/Game/Motion17/A17_BrushCP.A17_BrushCP" false) (`KismetSystemLibrary.PrintString` "Hero17.Anim.A17_BrushCP" false true))
-           (if (== (`self.HeroState17`) 24) (`SkeletalMeshComponent.PlayAnimation` (`self.HeroMesh17`) "/Game/Motion17/A17_BuyC.A17_BuyC" false) (`KismetSystemLibrary.PrintString` "Hero17.Anim.A17_BuyC" false true))
-           (if (== (`self.HeroState17`) 25) (`SkeletalMeshComponent.PlayAnimation` (`self.HeroMesh17`) "/Game/Motion17/A17_ReturnC.A17_ReturnC" false) (`KismetSystemLibrary.PrintString` "Hero17.Anim.A17_ReturnC" false true))
-           (if (== (`self.HeroState17`) 10) (`SkeletalMeshComponent.PlayAnimation` (`self.HeroMesh17`) "/Game/Motion17/A17_GiveC.A17_GiveC" false) (`KismetSystemLibrary.PrintString` "Hero17.Anim.A17_GiveC" false true))
+
+
+
            (if (== (`self.HeroState17`) 9) (`SkeletalMeshComponent.PlayAnimation` (`self.HeroMesh17`) "/Game/Motion17/A17_GloveRoundN.A17_GloveRoundN" false) (`KismetSystemLibrary.PrintString` "Hero17.Anim.A17_GloveRoundN" false true))
            (if (== (`self.HeroState17`) 37) (`SkeletalMeshComponent.PlayAnimation` (`self.HeroMesh17`) "/Game/Motion17/A17_ServiceLN.A17_ServiceLN" false) (`KismetSystemLibrary.PrintString` "Hero17.Anim.A17_ServiceLN" false true))
            (if (== (`self.HeroState17`) 38) (`SkeletalMeshComponent.PlayAnimation` (`self.HeroMesh17`) "/Game/Motion17/A17_ServiceRN.A17_ServiceRN" false) (`KismetSystemLibrary.PrintString` "Hero17.Anim.A17_ServiceRN" false true))
-           (if (== (`self.HeroState17`) 36) (`SkeletalMeshComponent.PlayAnimation` (`self.HeroMesh17`) "/Game/Motion17/A17_GloveRopesN.A17_GloveRopesN" false) (`KismetSystemLibrary.PrintString` "Hero17.Anim.A17_GloveRopesN" false true))
+           (if (== (`self.HeroState17`) 36) (`SkeletalMeshComponent.PlayAnimation` (`self.HeroMesh17`) "/Game/Motion17/A17_GloveRopesR.A17_GloveRopesR" false) (`KismetSystemLibrary.PrintString` "Hero17.Anim.A17_GloveRopesR" false true))
 
            (if (== (`self.HeroState17`) 39)
               (`SkeletalMeshComponent.PlayAnimation` (`self.HeroMesh17`) "/Game/Motion17/A17_LeverN.A17_LeverN" false)
@@ -1172,11 +1298,11 @@
               (`KismetSystemLibrary.PrintString` "Hero17.Anim.A17_LowerWalkP" false true))
            (if (== (`self.HeroState17`) 35)
               (if kit17n
-                 (`SkeletalMeshComponent.PlayAnimation` (`self.HeroMesh17`) "/Game/Motion17/A17_LockerStoreQ.A17_LockerStoreQ" false)
-                 (`KismetSystemLibrary.PrintString` "Hero17.Anim.A17_LockerStoreQ" false true)
+                 (`SkeletalMeshComponent.PlayAnimation` (`self.HeroMesh17`) "/Game/Motion17/A17_LockerStoreR.A17_LockerStoreR" false)
+                 (`KismetSystemLibrary.PrintString` "Hero17.Anim.A17_LockerStoreR" false true)
                  (else
-                   (`SkeletalMeshComponent.PlayAnimation` (`self.HeroMesh17`) "/Game/Motion17/A17_LockerTakeQ.A17_LockerTakeQ" false)
-                   (`KismetSystemLibrary.PrintString` "Hero17.Anim.A17_LockerTakeQ" false true))))
+                   (`SkeletalMeshComponent.PlayAnimation` (`self.HeroMesh17`) "/Game/Motion17/A17_LockerTakeR.A17_LockerTakeR" false)
+                   (`KismetSystemLibrary.PrintString` "Hero17.Anim.A17_LockerTakeR" false true))))
            (if (== (`self.HeroState17`) 11) (`SkeletalMeshComponent.PlayAnimation` (`self.HeroMesh17`) "/Game/Motion17/A17_Gasp_TurnL.A17_Gasp_TurnL" false) (`KismetSystemLibrary.PrintString` "Hero17.Anim.A17_Gasp_TurnL" false true))
            (if (== (`self.HeroState17`) 12) (`SkeletalMeshComponent.PlayAnimation` (`self.HeroMesh17`) "/Game/Motion17/A17_Gasp_TurnR.A17_Gasp_TurnR" false) (`KismetSystemLibrary.PrintString` "Hero17.Anim.A17_Gasp_TurnR" false true))
 
@@ -1207,14 +1333,20 @@
             (bind rowQ (`/Game/Logic/BP_BlockHUD.FarLockers` session))
             (bind takingQ (or (and kit17n (`/Game/Logic/BP_BlockHUD.Switched` session)) (and (not kit17n) (not (`/Game/Logic/BP_BlockHUD.Switched` session)))))
             (bind heldQ (or (and takingQ (>= bundleTimeQ 2.05)) (and (not takingQ) (< bundleTimeQ 2.05))))
-            (bind shelfQ (+ (`/Game/Logic/BP_BlockHUD.KitPoint` session) (`KismetMathLibrary.SelectVector` (-7.4 67.6 45.27) (-67.6 -7.4 45.27) rowQ)))
-            (bind palmQ (`SceneComponent.GetSocketLocation` (`self.HeroMesh17`) "middle_01_l"))
-            (bind placeQ (`KismetMathLibrary.SelectVector` palmQ shelfQ heldQ))
+            (bind shelfQ (+ (`/Game/Logic/BP_BlockHUD.KitPoint` session) (`KismetMathLibrary.SelectVector` (-11.8 70.7 45.27) (-70.7 -11.8 45.27) rowQ)))
+            (bind palmQ (`KismetMathLibrary.VLerp` (`SceneComponent.GetSocketLocation` (`self.HeroMesh17`) "middle_02_l") (`SceneComponent.GetSocketLocation` (`self.HeroMesh17`) "thumb_03_l") 0.5))
+            (bind transferR (`KismetMathLibrary.FClamp` (* (- bundleTimeQ 1.95) 6.25) 0.0 1.0))
+            (bind smoothR (* transferR transferR (- 3.0 (* 2.0 transferR))))
+            (bind weightR (`KismetMathLibrary.SelectFloat` smoothR (- 1.0 smoothR) takingQ))
+            (bind placeQ (`KismetMathLibrary.VLerp` shelfQ palmQ weightR))
             (bind facingQ (`KismetMathLibrary.SelectFloat` 0.0 90.0 rowQ))
-            (bind swingQ (* (`KismetMathLibrary.DegSin` (* bundleTimeQ 337.0)) (`KismetMathLibrary.SelectFloat` 4.2 0.0 heldQ)))
+            (bind swingQ (* (`KismetMathLibrary.DegSin` (* bundleTimeQ 337.0)) (* 3.7 weightR)))
             (`Actor.K2_SetActorLocationAndRotation` (`self.Bundle17Q`) placeQ (`KismetMathLibrary.MakeRotator` swingQ 0.0 facingQ) false true)
             (bind showBundleQ (or (and takingQ (> bundleTimeQ 0.68) (< bundleTimeQ 3.30)) (and (not takingQ) (< bundleTimeQ 4.80))))
             (`Actor.SetActorHiddenInGame` (`self.Bundle17Q`) (not showBundleQ))
+            (if (`KismetSystemLibrary.IsValid` (`self.Hook17R`))
+               (`Actor.K2_SetActorLocationAndRotation` (`self.Hook17R`) shelfQ (`KismetMathLibrary.MakeRotator` 0.0 0.0 facingQ) false true)
+               (`Actor.SetActorHiddenInGame` (`self.Hook17R`) false))
             (if (and (`/Game/Logic/BP_BlockHUD.LockerReview133` session) heldQ showBundleQ)
                (`KismetSystemLibrary.PrintString` "17Q.Locker.Grip" false true)
                (`KismetSystemLibrary.PrintString` (`KismetStringLibrary.Conv_VectorToString` (- palmQ (`Actor.K2_GetActorLocation` (`self.Bundle17Q`)))) false true)))
@@ -1242,21 +1374,25 @@
              (set `/Game/Logic/BP_BlockHUD.LookUp` session -27.0)
              (if (and (>= (`self.HornPose17Q`) 0.998) (>= testPhase17N 0.38) (or (<= (`self.HornShot17Q`) 0.0) (and (< (`self.HornShot17Q`) 2.0) (> testPhase17N 3.0))))
                 (set `self.HornShot17Q` (+ 1.0 (`self.HornShot17Q`)))
-                (`KismetSystemLibrary.PrintString` "17Q.Horn.IndexDelta" false true)
-                (`KismetSystemLibrary.PrintString` (`KismetStringLibrary.Conv_VectorToString` (- (`SceneComponent.GetSocketLocation` (`self.HeroMesh17`) "index_03_r") (`KismetMathLibrary.TransformLocation` (`Actor.GetTransform` (`self.Shell17C`)) (-31.8 39.4 94.6)))) false true)
+                (`KismetSystemLibrary.PrintString` "17R.Horn.PalmDelta" false true)
+                (`KismetSystemLibrary.PrintString` (`KismetStringLibrary.Conv_VectorToString` (- (`KismetMathLibrary.TransformLocation` (`SceneComponent.GetSocketTransform` (`self.HeroMesh17`) "hand_r" "RTS_World") (-6.7 2.1 0.0)) (`KismetMathLibrary.TransformLocation` (`Actor.GetTransform` (`self.Shell17C`)) (-31.03 39.4 94.6)))) false true)
                 (`KismetSystemLibrary.ExecuteConsoleCommand` "Shot"))))
        (if (== (`self.HeroState17`) 16) (`SkeletalMeshComponent.SetPosition` (`self.HeroMesh17`) (`KismetMathLibrary.FClamp` (- 0.55 (- (`/Game/Logic/BP_BlockHUD.PressFM14` session) now)) 0.0 0.55) false))
        (if (== (`self.HeroState17`) 17) (`SkeletalMeshComponent.SetPosition` (`self.HeroMesh17`) (`/Game/Logic/BP_BlockHUD.BoardT` session) false))
        (if (== (`self.HeroState17`) 18) (`SkeletalMeshComponent.SetPosition` (`self.HeroMesh17`) (`/Game/Logic/BP_BlockHUD.BoardT` session) false))
        (if (== (`self.HeroState17`) 19) (`SkeletalMeshComponent.SetPosition` (`self.HeroMesh17`) (`/Game/Logic/BP_BlockHUD.PumpTime14` session) false))
        (if (== (`self.HeroState17`) 20) (`SkeletalMeshComponent.SetPosition` (`self.HeroMesh17`) (`/Game/Logic/BP_BlockHUD.VaultT` session) false))
+
+       (if (== (`self.HeroState17`) 67) (`SkeletalMeshComponent.SetPosition` (`self.HeroMesh17`) (* 2.0 (`/Game/Logic/BP_BlockHUD.VaultT` session)) false))
+       (if (and descendingR (== (`self.HeroState17`) 3)) (`SkeletalMeshComponent.SetPosition` (`self.HeroMesh17`) (`self.TravelCycleR`) false))
+
        (if (or (== (`self.HeroState17`) 21) (== (`self.HeroState17`) 52)) (`SkeletalMeshComponent.SetPosition` (`self.HeroMesh17`) (* 2.0 (`/Game/Logic/BP_BlockHUD.VaultT` session)) false))
        (if (== (`self.HeroState17`) 22) (`SkeletalMeshComponent.SetPosition` (`self.HeroMesh17`) (`/Game/Logic/BP_BlockHUD.WashTime134` session) false))
        (if (== (`self.HeroState17`) 23) (`SkeletalMeshComponent.SetPosition` (`self.HeroMesh17`) (- (`/Game/Logic/BP_BlockHUD.WashTime134` session) 1.8) false))
        (if (and (`/Game/Logic/BP_BlockHUD.Washing134` session) (< (`/Game/Logic/BP_BlockHUD.WashTime134` session) 4.2)) (`SkeletalMeshComponent.SetPosition` (`self.HeroFace17`) (`KismetMathLibrary.SelectFloat` (`/Game/Logic/BP_BlockHUD.WashTime134` session) (- (`/Game/Logic/BP_BlockHUD.WashTime134` session) 1.8) (== (`self.FaceState17`) 22)) false))
-       (if (== (`self.HeroState17`) 24) (`SkeletalMeshComponent.SetPosition` (`self.HeroMesh17`) (`/Game/Logic/BP_BlockHUD.ReachClock` session) false))
-       (if (== (`self.HeroState17`) 25) (`SkeletalMeshComponent.SetPosition` (`self.HeroMesh17`) (`/Game/Logic/BP_BlockHUD.ReachClock` session) false))
-       (if (== (`self.HeroState17`) 10) (`SkeletalMeshComponent.SetPosition` (`self.HeroMesh17`) (`/Game/Logic/BP_BlockHUD.ReachClock` session) false))
+
+
+
 
        (if (== (`self.HeroState17`) 36)
           (`SkeletalMeshComponent.SetPosition` (`self.HeroMesh17`) (`KismetMathLibrary.FClamp` (`/Game/Logic/BP_BlockHUD.ThreadTime` session) 0.0 2.45) false))
@@ -1280,94 +1416,94 @@
              (`KismetSystemLibrary.PrintString` "17N.Repair.SocketTimeSideGapCm" false true)
              (`KismetSystemLibrary.PrintString` (`KismetStringLibrary.Conv_VectorToString` (`KismetMathLibrary.MakeVector` serviceT17N (`/Game/Logic/BP_BlockHUD.ServiceSide132` session) ratchetGap17N)) false true)))
        (`SkeletalMeshComponent.SetPlayRate` (`self.HeroMesh17`) (`self.HeroRate17`)))
- (bind peerOrigin (`Actor.K2_GetActorLocation` (`/Game/Logic/BP_BlockHUD.Viktor` session)))
-
- (if (`self.NeighborActive17`)
-   (bind neighborRange17 (`KismetMathLibrary.Vector_Distance` pos peerOrigin))
-   (bind finishedTrade17P (and (`/Game/Logic/BP_BlockHUD.Given` session) (== (`/Game/Logic/BP_BlockHUD.ReachKey` session) 0) (>= now (`/Game/Logic/BP_BlockHUD.ThanksUntil` session))))
-   (bind neighborClose17 (and (< neighborRange17 390.0) (not finishedTrade17P)))
-   (if (and finishedTrade17P (not (`self.Thanks17P`)) (or (not (`self.NeighborTaking17`)) (not (`SkeletalMeshComponent.IsPlaying` (`self.NeighborBody17`)))))
-      (set `self.NeighborWaving17` false)
-      (set `self.Thanks17P` true)
-      (`SkeletalMeshComponent.PlayAnimation` (`self.NeighborBody17`) "/Game/Motion17/A17_ThanksP.A17_ThanksP" true)
-      (`KismetSystemLibrary.PrintString` "17P.Neighbor.Rest" false true))
-   (if (and (`self.Thanks17P`) (not (`/Game/Logic/BP_BlockHUD.Given` session)))
-      (set `self.Thanks17P` false)
-      (set `self.NeighborTaking17` false)
-      (`SkeletalMeshComponent.PlayAnimation` (`self.NeighborBody17`) "/Game/Motion17/A17_Idle.A17_Idle" true))
-   (if (and neighborClose17 (== (`/Game/Logic/BP_BlockHUD.UseMode` session) 0) (not (`/Game/Logic/BP_BlockHUD.PedDown` session)) (not (`/Game/Logic/BP_BlockHUD.NavOpen` session))
-            (< (`KismetMathLibrary.Abs` (- zz 96.85)) 83.0))
-     (bind neighborDir17 (`KismetMathLibrary.GetDirectionUnitVector` peerOrigin pos))
-     (bind eyeNPC17 (+ peerOrigin (0.0 0.0 66.0)))
-     (bind eyeDenis17 (+ pos (0.0 0.0 65.0)))
-     (bind (sightHit17 blocked17) (`KismetSystemLibrary.LineTraceSingle`
-          :`Start` (+ eyeNPC17 (* neighborDir17 42.0))
-          :`End` (- eyeDenis17 (* neighborDir17 41.0))
-          :`TraceChannel` "TraceTypeQuery1" :`bTraceComplex` false :`DrawDebugType` "None" :`bIgnoreSelf` true))
-     (bind (viewRoll17 viewPitch17 viewYaw17) (`KismetMathLibrary.BreakRotator` (`KismetMathLibrary.FindLookAtRotation` peerOrigin pos)))
-     (bind relative17 (`KismetMathLibrary.NormalizeAxis` (- viewYaw17 (`self.NeighborHeading17`))))
-     (if (and (or (not blocked17) (< neighborRange17 92.0))
-              (or (< (`KismetMathLibrary.Abs` relative17) 112.0) (< neighborRange17 182.0)))
-        (set `self.NeighborSeen17` now)
-        (bind maxStepNPC17 (* dt (`KismetMathLibrary.SelectFloat` 186.0 108.0 (< neighborRange17 135.0))))
-        (if (> (`KismetMathLibrary.Abs` relative17) 3.5)
-           (set `self.NeighborHeading17` (`KismetMathLibrary.NormalizeAxis`
-             (+ (`self.NeighborHeading17`) (`KismetMathLibrary.FClamp` (* relative17 (* 6.35 dt)) (* -1.0 maxStepNPC17) maxStepNPC17)))))
-        (if (not (`self.NeighborNoticed17`))
-           (set `self.NeighborNoticed17` true)
-           (set `self.NeighborSince17` now))
-        (if (and (not (`self.NeighborGreeted17`)) (< neighborRange17 260.0) (> now (`self.NeighborCool17`))
-                 (> (- now (`self.NeighborSince17`)) 0.24) (< (`KismetMathLibrary.Abs` relative17) 40.0)
-                 (== (`/Game/Logic/BP_BlockHUD.ReachKey` session) 0) (> now (`self.NeighborTalk17`)) (> now (`/Game/Logic/BP_BlockHUD.ThanksUntil` session)))
-           (set `self.NeighborGreeted17` true)
-           (set `self.NeighborCool17` (+ now 18.0))
-           (set `self.NeighborHello17` (+ now 2.38))
-           (`KismetSystemLibrary.PrintString` "NPC17.Viktor.Hello" false true)
-
-            (if (not (`/Game/Logic/BP_BlockHUD.Given` session))
-              (set `self.NeighborWaving17` true)
-              (`SkeletalMeshComponent.PlayAnimation` (`self.NeighborBody17`) "/Game/Motion17/A17_Greet.A17_Greet" false))
-
-        )))
-   (if (or (`/Game/Logic/BP_BlockHUD.PedDown` session) (not neighborClose17) (> (- now (`self.NeighborSeen17`)) 0.61))
-      (if (`self.NeighborNoticed17`)
-        (set `self.NeighborNoticed17` false)
-        (set `self.NeighborGreeted17` false)
-        (set `self.NeighborHello17` 0.0)
-        (set `self.NeighborCool17` (`KismetMathLibrary.FMax` (`self.NeighborCool17`) (+ now 1.8))))
-      (bind relax17 (`KismetMathLibrary.NormalizeAxis` (- 129.0 (`self.NeighborHeading17`))))
-      (if (< (`KismetMathLibrary.Abs` relax17) 0.25)
-         (set `self.NeighborHeading17` 129.0)
-         (else (set `self.NeighborHeading17` (`KismetMathLibrary.NormalizeAxis`
-                (+ (`self.NeighborHeading17`) (`KismetMathLibrary.FClamp` (* 3.3 dt relax17) (* -65.0 dt) (* 65.0 dt))))))))
-   (if (or neighborClose17 (`/Game/Logic/BP_BlockHUD.PedDown` session) (> (`KismetMathLibrary.Abs` (- (`self.NeighborHeading17`) 129.0)) 0.01))
-      (bind npcFloor17 (+ peerOrigin (`KismetMathLibrary.MakeVector` 0.0 0.0 (+ -92.850 (* 45.0 (`/Game/Logic/BP_BlockHUD.PedStagger` session))))))
-      (`Actor.K2_SetActorLocationAndRotation` (`self.NeighborActor17`) npcFloor17
-          (`KismetMathLibrary.MakeRotator` (* 15.0 (`/Game/Logic/BP_BlockHUD.PedStagger` session)) (* -6.0 (`/Game/Logic/BP_BlockHUD.PedStagger` session)) (+ (`self.NeighborHeading17`) -90.000)) false true))
-
-     (if (`self.NeighborWaving17`)
-       (if (not (`SkeletalMeshComponent.IsPlaying` (`self.NeighborBody17`)))
-         (set `self.NeighborWaving17` false)
-         (`SkeletalMeshComponent.PlayAnimation` (`self.NeighborBody17`) "/Game/Motion17/A17_Idle.A17_Idle" true)))
 
 
-     (if (and (not (`self.NeighborTaking17`)) (not (`self.Thanks17P`)) (== (`/Game/Logic/BP_BlockHUD.ReachKey` session) 7))
-        (set `self.NeighborWaving17` false)
-        (set `self.NeighborTaking17` true)
-        (`SkeletalMeshComponent.PlayAnimation` (`self.NeighborBody17`) "/Game/Motion17/A17_TakeC.A17_TakeC" false)
-        (`KismetSystemLibrary.PrintString` "NPC17.Viktor.Take" false true))
-
- )
 
 
-     (if (and (`self.NeighborActive17`) (not (`self.Fitted17E`)) (`KismetSystemLibrary.IsValid` (`self.NeighborBody17`)))
-         (set `self.Fitted17E` true)
-         (bind mounts17 (`GameplayStatics.GetAllActorsWithTag` "Frame17E"))
-         (if (== (KismetArrayLibrary.Array_Length mounts17) 1)
-            (bind rims17 (KismetArrayLibrary.Array_Get mounts17 0))
-            (if (`Actor.K2_AttachToComponent` rims17 (`self.NeighborBody17`) "head" "SnapToTarget" "SnapToTarget" "SnapToTarget" false)
-               (`Actor.SetActorHiddenInGame` rims17 false)
-               (`KismetSystemLibrary.PrintString` "17E.Neighbor.Optical" false true))))
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
      (if (and (`self.HeroValid17`) (or (`self.Splash17C`) (`/Game/Logic/BP_BlockHUD.Washing134` session)))
         (set `self.Splash17C` (`/Game/Logic/BP_BlockHUD.Washing134` session))
         (bind wet17 (`SceneComponent.GetSocketLocation` (`self.HeroFace17`) "FACIAL_C_LipLower"))
@@ -1436,43 +1572,43 @@
             (bind mirrorC17 (`Actor.GetComponentByClass` :`self` (`/Game/Logic/BP_BlockHUD.BathView` session) :`ComponentClass` "/Script/Engine.SceneCaptureComponent2D"))
             (if (`KismetSystemLibrary.IsValid` mirrorC17)
                 (`SceneCaptureComponent2D.CaptureScene` mirrorC17))))
-        (if (or (`/Game/Logic/BP_BlockHUD.Holding` session) (`/Game/Logic/BP_BlockHUD.Given` session) (>= (`/Game/Logic/BP_BlockHUD.ReachKey` session) 5))
-           (bind right17 (`KismetMathLibrary.TransformLocation` (`SceneComponent.GetSocketTransform` (`self.HeroMesh17`) "hand_r" "RTS_World") (-8.0 5.5 0.0)))
-           (bind inTrade17 (or (== (`/Game/Logic/BP_BlockHUD.ReachKey` session) 5) (== (`/Game/Logic/BP_BlockHUD.ReachKey` session) 6)))
-           (if inTrade17
-              (bind sellT17 (`KismetMathLibrary.FClamp` (* 10.0 (- (`/Game/Logic/BP_BlockHUD.ReachClock` session) 0.335)) 0.0 1.0))
-              (bind sellAlpha17 (* sellT17 sellT17 (- 3.0 (* 2.0 sellT17))))
-              (`Actor.K2_SetActorLocation` (`/Game/Logic/BP_BlockHUD.Antonovka` session) (`KismetMathLibrary.VLerp` (531.8 847.4 131.0) right17 (`KismetMathLibrary.SelectFloat` sellAlpha17 (- 1.0 sellAlpha17) (== (`/Game/Logic/BP_BlockHUD.ReachKey` session) 5))) false true))
-           (if (and (`/Game/Logic/BP_BlockHUD.Holding` session) (not inTrade17) (!= (`/Game/Logic/BP_BlockHUD.ReachKey` session) 7))
-              (`Actor.K2_SetActorLocation` (`/Game/Logic/BP_BlockHUD.Antonovka` session) right17 false true))
-           (if (and (`self.NeighborActive17`) (or (`/Game/Logic/BP_BlockHUD.Given` session) (== (`/Game/Logic/BP_BlockHUD.ReachKey` session) 7)))
-              (bind recv17 (`KismetMathLibrary.TransformLocation` (`SceneComponent.GetSocketTransform` (`self.NeighborBody17`) "hand_r" "RTS_World") (-8.0 5.5 0.0)))
-              (bind giveT17 (`KismetMathLibrary.SelectFloat` (`KismetMathLibrary.FClamp` (* 7.142857 (- (`/Game/Logic/BP_BlockHUD.ReachClock` session) 0.30)) 0.0 1.0) 1.0 (== (`/Game/Logic/BP_BlockHUD.ReachKey` session) 7)))
-              (`Actor.K2_SetActorLocation` (`/Game/Logic/BP_BlockHUD.Antonovka` session) (`KismetMathLibrary.VLerp` right17 recv17 (* giveT17 giveT17 (- 3.0 (* 2.0 giveT17)))) false true)))
+
+
+
+
+
+
+
+
+
+
+
+
+
      )
      (if (and (`self.Check17C`) (`self.HeroValid17`))
-         (if (`KismetSystemLibrary.ParseParam` (`KismetSystemLibrary.GetCommandLine`) "RayonApple17C")
-            (bind QA17C (- now (`self.ReelStart17`)))
-            (if (and (== (`self.ReelPhase17`) 0) (> QA17C 1.1))
-               (set `/Game/Logic/BP_BlockHUD.Photo` session true) (set `/Game/Logic/BP_BlockHUD.AutoMode` session 9)
-               (set `/Game/Logic/BP_BlockHUD.Goal` session (412.0 694.0 162.0)) (set `/Game/Logic/BP_BlockHUD.LeavePoint` session (517.0 837.0 133.0)) (set `/Game/Logic/BP_BlockHUD.TestTimer` session 59.0)
-               (`Actor.K2_SetActorLocationAndRotation` pawn (469.0 827.0 93.0) (struct :`Yaw` 17.76) false true)
-               (`Controller.SetControlRotation` pc17 (struct :`Yaw` 17.76)) (set `/Game/Logic/BP_BlockHUD.MoveYaw` session 17.76) (set `/Game/Logic/BP_BlockHUD.PelvisYaw` session 17.76)
-               (set `self.ReelPhase17` 1))
-            (if (and (== (`self.ReelPhase17`) 1) (> QA17C 2.0)) (set `/Game/Logic/BP_BlockHUD.TriggerUse` session true) (set `self.ReelPhase17` 2))
-            (if (and (== (`self.ReelPhase17`) 2) (> QA17C 3.8))
-               (`Actor.K2_SetActorLocationAndRotation` pawn (292.0 694.0 96.0) (struct :`Yaw` -41.7) false true)
-               (`Controller.SetControlRotation` pc17 (struct :`Yaw` -41.7)) (set `/Game/Logic/BP_BlockHUD.MoveYaw` session -41.7) (set `/Game/Logic/BP_BlockHUD.PelvisYaw` session -41.7)
-               (set `/Game/Logic/BP_BlockHUD.Goal` session (187.0 497.0 150.0)) (set `/Game/Logic/BP_BlockHUD.LeavePoint` session (330.0 660.0 122.0)) (set `/Game/Logic/BP_BlockHUD.TestTimer` session 55.0)
-               (set `self.ReelPhase17` 3))
-            (if (and (== (`self.ReelPhase17`) 3) (> QA17C 4.86)) (set `/Game/Logic/BP_BlockHUD.TriggerUse` session true) (set `self.ReelPhase17` 4))
-            (if (and (== (`self.ReelPhase17`) 4) (> QA17C 6.43)) (`KismetSystemLibrary.ExecuteConsoleCommand` "Shot") (set `self.ReelPhase17` 5))
-            (if (and (== (`self.ReelPhase17`) 5) (> QA17C 7.65))
-       (set `self.ReelPhase17` 6)
-       (set `/Game/Logic/BP_BlockHUD.Goal` session (80.0 436.0 205.0)) (set `/Game/Logic/BP_BlockHUD.LeavePoint` session (391.0 601.0 119.0))
-       (`Actor.K2_SetActorLocationAndRotation` pawn (264.0 433.0 96.0) (`KismetMathLibrary.MakeRotator` 0.0 0.0 51.0) false true))
-     (if (and (> QA17C 7.65) (> now (`self.NextFrame17C`))) (set `self.NextFrame17C` (+ now 0.27)) (`KismetSystemLibrary.ExecuteConsoleCommand` "Shot"))
-     (if (> QA17C 11.35) (if (`/Game/Logic/BP_BlockHUD.Given` session) (`KismetSystemLibrary.PrintString` "Test17C.Transfer" false true)) (`KismetSystemLibrary.ExecuteConsoleCommand` "Quit")))
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
          (if (and (`self.Inside17`) (not (`self.Dialed17C`)))
              (set `self.Dialed17C` true) (set `self.DialAt17C` (+ now 1.22)))
          (if (and (> (`self.DialAt17C`) 0.0) (> now (`self.DialAt17C`)))
@@ -1489,14 +1625,14 @@
              (`KismetSystemLibrary.PrintString` "Contact17C" false true)
              (`KismetSystemLibrary.PrintString` (`KismetStringLibrary.Conv_VectorToString` (`KismetMathLibrary.MakeVector` now (`/Game/Logic/BP_BlockHUD.WashTime134` session) (`/Game/Logic/BP_BlockHUD.PumpTime14` session))) false true)
              (`KismetSystemLibrary.PrintString` (`KismetStringLibrary.Conv_VectorToString` (`KismetMathLibrary.MakeVector` (`KismetMathLibrary.Vector_Distance` lips17 top17) (`KismetMathLibrary.Vector_Distance` brush17 lips17) (`KismetMathLibrary.Vector_Distance` finger17 knob17))) false true)
-             (`KismetSystemLibrary.PrintString` (`KismetStringLibrary.Conv_VectorToString` (`KismetMathLibrary.MakeVector` (`KismetMathLibrary.Vector_Distance` (`KismetMathLibrary.TransformLocation` (`SceneComponent.GetSocketTransform` (`self.HeroMesh17`) "hand_r" "RTS_World") (-8.0 3.15 0.0)) tip17) (`KismetMathLibrary.Vector_Distance` fist17 (`Actor.K2_GetActorLocation` (`/Game/Logic/BP_BlockHUD.Antonovka` session))) (`/Game/Logic/BP_BlockHUD.ReachClock` session))) false true)
+
              (`KismetSystemLibrary.ExecuteConsoleCommand` "Shot")))
-     (if (and (`self.NeighborActive17`) (< neighborRange17 118.0) (== (`/Game/Logic/BP_BlockHUD.UseMode` session) 0) (== (`/Game/Logic/BP_BlockHUD.Focus` session) 8) (not (`/Game/Logic/BP_BlockHUD.Given` session)) (== (`/Game/Logic/BP_BlockHUD.ReachKey` session) 0)
-          (`PlayerController.WasInputKeyJustPressed` pc17 (`/Game/Logic/BP_BlockHUD.BindE134` session)))
-       (set `self.NeighborTalk17` (+ now 2.5))
-       (`SkeletalMeshComponent.PlayAnimation` (`self.NeighborBody17`) "/Game/Motion17/A17_Greet.A17_Greet" false)
-       (set `self.NeighborWaving17` true)
-       (`KismetSystemLibrary.PrintString` "NPC17.Viktor.Talk" false true))
+
+
+
+
+
+
      (if (`self.Reel17`)
         (bind footage17 (- now (`self.ReelStart17`)))
         (bind cam17 (`Actor.GetComponentByClass` :`self` (`/Game/Logic/BP_BlockHUD.Follow` session) :`ComponentClass` "/Script/Engine.CameraComponent"))
@@ -1512,8 +1648,8 @@
         (if (and (> footage17 7.4) (== (`self.ReelPhase17`) 2))
            (`Controller.SetControlRotation` pc17 (struct :`Yaw` -34.0))
            (set `self.ReelPhase17` 3)
-           (set `self.NeighborGreeted17` false)
-           (set `self.NeighborCool17` 0.0))
+)
+
         (if (and (> footage17 9.0) (== (`self.ReelPhase17`) 3))
            (set `self.ReelPhase17` 4))
         (if (and (== (`self.ReelPhase17`) 4) (< footage17 9.91) (< xx 270.0))
@@ -1890,14 +2026,20 @@
  )
   (if (and (`KismetSystemLibrary.IsValid` (`self.BonesFMisha`)) (`KismetSystemLibrary.IsValid` (`/Game/Logic/BP_BlockHUD.Misha11Body` session)))
     (bind entryPartnerN (`KismetMathLibrary.FClamp` (`/Game/Logic/BP_BlockHUD.PartnerStep` session) 0.0 1.0))
-    (bind markPartnerN (`KismetMathLibrary.Lerp` 12670.0 12448.0 entryPartnerN))
+    (bind progressR (`KismetMathLibrary.FClamp` (* (- entryPartnerN 0.20) 1.25) 0.0 1.0))
+    (bind markPartnerN (`KismetMathLibrary.Lerp` 12670.0 12448.0 progressR))
+    (if (and (`KismetSystemLibrary.IsValid` (`self.PartnerCollider17R`))
+        (> (`KismetMathLibrary.Vector_Distance2D` (`Actor.K2_GetActorLocation` (`self.PartnerCollider17R`)) (`KismetMathLibrary.MakeVector` -1720.0 markPartnerN 158.39)) 0.02))
+       (`Actor.K2_SetActorLocation` (`self.PartnerCollider17R`) (`KismetMathLibrary.MakeVector` -1720.0 markPartnerN 158.39) false true))
     (`Actor.K2_SetActorLocationAndRotation` (`self.ArtistFMisha`) (`KismetMathLibrary.MakeVector` -1720.0 markPartnerN 70.89) (`KismetMathLibrary.MakeRotator` 0.0 0.0 180.0) false true)
     (bind readyPartnerN (+ 6.1 (* 2.0 (`KismetMathLibrary.Fraction` (* now 0.50)))))
     (bind coverPartnerN (`KismetMathLibrary.FClamp` (* (- 0.196 (`KismetMathLibrary.Abs` (- (`/Game/Logic/BP_BlockHUD.PunchTime` session) 0.205))) 6.4) 0.0 1.0))
     (bind parryPartnerN (+ 5.066666667 (* (`KismetMathLibrary.SelectFloat` -1.0 1.0 (`/Game/Logic/BP_BlockHUD.Cross` session)) coverPartnerN coverPartnerN (- 3.0 (* 2.0 coverPartnerN)))))
     (bind holdPartnerN (`KismetMathLibrary.SelectFloat` parryPartnerN readyPartnerN (and (`/Game/Logic/BP_BlockHUD.Sparring` session) (> (`/Game/Logic/BP_BlockHUD.PunchTime` session) 0.0))))
     (bind hitPartnerN (`KismetMathLibrary.SelectFloat` (+ 3.033333333 (`/Game/Logic/BP_BlockHUD.CounterBeat` session)) holdPartnerN (> (`KismetMathLibrary.Abs` (`/Game/Logic/BP_BlockHUD.CounterBeat` session)) 0.002)))
-    (`SkeletalMeshComponent.SetPosition` (`self.BonesFMisha`) (`KismetMathLibrary.SelectFloat` (* 2.0 entryPartnerN) hitPartnerN (and (> entryPartnerN 0.001) (< entryPartnerN 0.999))) false))
+    (bind restPartnerR (+ 8.13333333 (* 4.0 (`KismetMathLibrary.Fraction` (* now 0.25)))))
+    (bind samplePartnerR (`KismetMathLibrary.SelectFloat` restPartnerR (* 2.0 entryPartnerN) (<= entryPartnerN 0.001)))
+    (`SkeletalMeshComponent.SetPosition` (`self.BonesFMisha`) (`KismetMathLibrary.SelectFloat` samplePartnerR hitPartnerN (< entryPartnerN 0.999)) false))
 
   (if (`KismetSystemLibrary.IsValid` (`self.BonesFGleb`))
    (bind phaseF8 (`KismetMathLibrary.Fraction` (/ now 7.500000000)))

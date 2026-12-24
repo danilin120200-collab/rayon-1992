@@ -255,7 +255,7 @@
        (if validPrefs
           (set `self.VideoLevel` (`KismetMathLibrary.Clamp` (`/Game/Logic/BP_YardOptions.Preset` loadedPrefs) 1 3))
           (`KismetSystemLibrary.PrintString` "Video.Restored" false true)
-          (if (== (`self.VideoLevel`) 1) (`KismetSystemLibrary.ExecuteConsoleCommand` "r.ScreenPercentage 78")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.SSR.Quality 0")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.AmbientOcclusionLevels 1")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.ShadowQuality 2")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.Shadow.MaxCSMResolution 1024")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.ContactShadows 0")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.AmbientOcclusionMaxQuality 20")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.BloomQuality 2")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.PostProcessAAQuality 3")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.MaxAnisotropy 4")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.Shadow.CSM.MaxCascades 1")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.SSR.Temporal 0")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.SSR.HalfResSceneColor 1")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.AntiAliasingMethod 1")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.FXAA.Quality 3")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.Tonemapper.Sharpen 0.35") (`KismetSystemLibrary.PrintString` "Video.Preset1" false true))(if (== (`self.VideoLevel`) 2) (`KismetSystemLibrary.ExecuteConsoleCommand` "r.ScreenPercentage 100")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.SSR.Quality 2")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.AmbientOcclusionLevels 1")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.ShadowQuality 3")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.Shadow.MaxCSMResolution 2048")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.ContactShadows 1")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.AmbientOcclusionMaxQuality 55")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.BloomQuality 3")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.PostProcessAAQuality 4")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.MaxAnisotropy 16")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.Shadow.CSM.MaxCascades 2")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.SSR.Temporal 1")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.SSR.HalfResSceneColor 0")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.AntiAliasingMethod 1")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.FXAA.Quality 5")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.Tonemapper.Sharpen 0.35") (`KismetSystemLibrary.PrintString` "Video.Preset2" false true))(if (== (`self.VideoLevel`) 3) (`KismetSystemLibrary.ExecuteConsoleCommand` "r.ScreenPercentage 100")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.SSR.Quality 3")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.AmbientOcclusionLevels 2")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.ShadowQuality 4")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.Shadow.MaxCSMResolution 3072")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.ContactShadows 1")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.AmbientOcclusionMaxQuality 75")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.BloomQuality 4")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.PostProcessAAQuality 5")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.MaxAnisotropy 16")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.Shadow.CSM.MaxCascades 2")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.SSR.Temporal 1")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.SSR.HalfResSceneColor 0")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.AntiAliasingMethod 1")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.FXAA.Quality 5")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.Tonemapper.Sharpen 0.24") (`KismetSystemLibrary.PrintString` "Video.Preset3" false true))))
+          (if (== (`self.VideoLevel`) 1) (`KismetSystemLibrary.ExecuteConsoleCommand` "r.ScreenPercentage 78")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.SSR.Quality 0")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.AmbientOcclusionLevels 1")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.ShadowQuality 2")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.Shadow.MaxCSMResolution 1024")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.ContactShadows 0")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.AmbientOcclusionMaxQuality 20")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.BloomQuality 2")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.PostProcessAAQuality 3")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.MaxAnisotropy 4")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.Shadow.CSM.MaxCascades 1")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.SSR.Temporal 0")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.SSR.HalfResSceneColor 1")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.AntiAliasingMethod 1")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.FXAA.Quality 3")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.Tonemapper.Sharpen 0.35") (`KismetSystemLibrary.ExecuteConsoleCommand` "r.Streaming.Boost 1.0")(`KismetSystemLibrary.PrintString` "Video.Preset1" false true))(if (== (`self.VideoLevel`) 2) (`KismetSystemLibrary.ExecuteConsoleCommand` "r.ScreenPercentage 100")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.SSR.Quality 2")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.AmbientOcclusionLevels 1")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.ShadowQuality 3")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.Shadow.MaxCSMResolution 2048")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.ContactShadows 1")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.AmbientOcclusionMaxQuality 55")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.BloomQuality 3")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.PostProcessAAQuality 4")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.MaxAnisotropy 16")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.Shadow.CSM.MaxCascades 2")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.SSR.Temporal 1")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.SSR.HalfResSceneColor 0")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.AntiAliasingMethod 1")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.FXAA.Quality 5")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.Tonemapper.Sharpen 0.35") (`KismetSystemLibrary.ExecuteConsoleCommand` "r.Streaming.Boost 1.22")(`KismetSystemLibrary.PrintString` "Video.Preset2" false true))(if (== (`self.VideoLevel`) 3) (`KismetSystemLibrary.ExecuteConsoleCommand` "r.ScreenPercentage 100")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.SSR.Quality 3")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.AmbientOcclusionLevels 2")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.ShadowQuality 4")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.Shadow.MaxCSMResolution 3072")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.ContactShadows 1")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.AmbientOcclusionMaxQuality 75")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.BloomQuality 4")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.PostProcessAAQuality 5")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.MaxAnisotropy 16")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.Shadow.CSM.MaxCascades 2")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.SSR.Temporal 1")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.SSR.HalfResSceneColor 0")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.AntiAliasingMethod 1")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.FXAA.Quality 5")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.Tonemapper.Sharpen 0.24") (`KismetSystemLibrary.ExecuteConsoleCommand` "r.Streaming.Boost 1.36")(`KismetSystemLibrary.PrintString` "Video.Preset3" false true))))
     (set `self.VideoRow` (`self.VideoLevel`))
     (if (and (`KismetSystemLibrary.ParseParam` (`KismetSystemLibrary.GetCommandLine`) "RayonPreset1") (not (== (`self.VideoLevel`) 1))) (set `self.QualityRequest` 1))
     (if (and (`KismetSystemLibrary.ParseParam` (`KismetSystemLibrary.GetCommandLine`) "RayonPreset2") (not (== (`self.VideoLevel`) 2))) (set `self.QualityRequest` 2))
@@ -314,10 +314,10 @@
 (bind lookupHatch17Q (`GameplayStatics.GetAllActorsWithTag` "Cap17C")) (set `self.Hatch17Q` (KismetArrayLibrary.Array_Get lookupHatch17Q 0))
 (bind lookupFlankL (`GameplayStatics.GetAllActorsWithTag` "FlankL")) (set `self.FlankL` (KismetArrayLibrary.Array_Get lookupFlankL 0))
 (bind lookupFlankR (`GameplayStatics.GetAllActorsWithTag` "FlankR")) (set `self.FlankR` (KismetArrayLibrary.Array_Get lookupFlankR 0))
-(bind lookupDenis (`GameplayStatics.GetAllActorsWithTag` "Denis")) (set `self.Denis` (KismetArrayLibrary.Array_Get lookupDenis 0))
+(bind lookupIvan (`GameplayStatics.GetAllActorsWithTag` "Ivan")) (set `self.Ivan` (KismetArrayLibrary.Array_Get lookupIvan 0))
 (bind lookupVest (`GameplayStatics.GetAllActorsWithTag` "Vest")) (set `self.Vest` (KismetArrayLibrary.Array_Get lookupVest 0))
-(bind lookupViktor (`GameplayStatics.GetAllActorsWithTag` "Viktor")) (set `self.Viktor` (KismetArrayLibrary.Array_Get lookupViktor 0))
-(bind lookupAntonovka (`GameplayStatics.GetAllActorsWithTag` "Antonovka")) (set `self.Antonovka` (KismetArrayLibrary.Array_Get lookupAntonovka 0))
+
+
 (bind lookupGalina (`GameplayStatics.GetAllActorsWithTag` "Galina")) (set `self.Galina` (KismetArrayLibrary.Array_Get lookupGalina 0))
 (bind lookupSwingNear (`GameplayStatics.GetAllActorsWithTag` "SwingNear")) (set `self.SwingNear` (KismetArrayLibrary.Array_Get lookupSwingNear 0))
 (bind lookupSwingFar (`GameplayStatics.GetAllActorsWithTag` "SwingFar")) (set `self.SwingFar` (KismetArrayLibrary.Array_Get lookupSwingFar 0))
@@ -425,11 +425,11 @@
 (bind lookupLockerHero133 (`GameplayStatics.GetAllActorsWithTag` "LockerHero133")) (set `self.LockerHero133` (KismetArrayLibrary.Array_Get lookupLockerHero133 0))
 
  (set `self.Cash` 60) (set `self.Health` 100.0) (set `self.Fuel` 100.0) (set `self.LastSale` -10.0)
- (set `self.JacketHero` (`self.Denis`))
+ (set `self.JacketHero` (`self.Ivan`))
  (`Actor.SetActorHiddenInGame` (`self.Vest`) true)
  (`Actor.SetActorHiddenInGame` (`self.Boxer`) true)
- (set `self.BodyRig` (`Actor.GetComponentByClass` :`self` (`self.Denis`) :`ComponentClass` "/Script/Engine.PoseableMeshComponent"))
- (set `self.LocalRig` (`Actor.GetComponentByClass` :`self` (`self.Viktor`) :`ComponentClass` "/Script/Engine.PoseableMeshComponent"))
+ (set `self.BodyRig` (`Actor.GetComponentByClass` :`self` (`self.Ivan`) :`ComponentClass` "/Script/Engine.PoseableMeshComponent"))
+
  (bind gateHeadLookup133 (`GameplayStatics.GetAllActorsWithTag` "GateHead133"))
  (set `self.GateHead133` (KismetArrayLibrary.Array_Get gateHeadLookup133 0))
  (bind findGateBeam14 (`GameplayStatics.GetAllActorsWithTag` "GateBeam14"))
@@ -558,8 +558,8 @@
 (set `self.Health` (`/Game/Logic/BP_YardOptions.StoryHealth` storyIn))
 (set `self.Fuel` (`/Game/Logic/BP_YardOptions.StoryFuel` storyIn))
 (set `self.Damage` (`/Game/Logic/BP_YardOptions.StoryDamage` storyIn))
-(set `self.Given` (`/Game/Logic/BP_YardOptions.StoryGiven` storyIn))
-(set `self.Bought` (`/Game/Logic/BP_YardOptions.StoryBought` storyIn))
+
+
 (set `self.StoryDone134` (`/Game/Logic/BP_YardOptions.StoryDone` storyIn))
 (set `self.StoryTotal134` (`/Game/Logic/BP_YardOptions.StoryTotal` storyIn))
 (set `self.StorySite134` (`/Game/Logic/BP_YardOptions.StorySite` storyIn))
@@ -591,9 +591,9 @@
                   (`Actor.K2_SetActorLocationAndRotation` actor (468.0 828.0 96.0) (struct :`Yaw` 17.76) false true)
                   (`Controller.SetControlRotation` pad (struct :`Yaw` 17.76)))))
             (if (or (`self.Kit`) (`self.LightVest`))
-               (`Actor.SetActorHiddenInGame` (`self.Denis`) true)
-               (if (`self.Kit`) (set `self.Denis` (`self.Boxer`)) (else (set `self.Denis` (`self.Vest`))))
-               (set `self.BodyRig` (`Actor.GetComponentByClass` :`self` (`self.Denis`) :`ComponentClass` "/Script/Engine.PoseableMeshComponent"))
+               (`Actor.SetActorHiddenInGame` (`self.Ivan`) true)
+               (if (`self.Kit`) (set `self.Ivan` (`self.Boxer`)) (else (set `self.Ivan` (`self.Vest`))))
+               (set `self.BodyRig` (`Actor.GetComponentByClass` :`self` (`self.Ivan`) :`ComponentClass` "/Script/Engine.PoseableMeshComponent"))
                (set `self.VisibleBody` false))
             (`KismetSystemLibrary.PrintString` (`KismetStringLibrary.Concat_StrStr` "Slot14.Restored." (`KismetStringLibrary.Conv_IntToString` (`self.LoadIndex14`))) false true))))
     (set `self.SlotTest14` (and (`KismetSystemLibrary.ParseParam` (`KismetSystemLibrary.GetCommandLine`) "RayonSaves14") (== travel14 0)))
@@ -783,6 +783,31 @@
        (`KismetSystemLibrary.Delay` 1.26) (`KismetSystemLibrary.PrintString` "Pace.Cruise" false true)(`KismetSystemLibrary.PrintString` (`KismetStringLibrary.Conv_VectorToString` (`KismetMathLibrary.MakeVector` (`self.EngineSpeed`) (`self.Dive131`) (`self.Bank131`))) false true)(`KismetSystemLibrary.PrintString` (`KismetStringLibrary.Conv_VectorToString` (`Actor.K2_GetActorLocation` (`self.Saloon`))) false true)(`KismetSystemLibrary.PrintString` "Gear.Cruise" false true)(`KismetSystemLibrary.PrintString` (`KismetStringLibrary.Conv_VectorToString` (`KismetMathLibrary.MakeVector` (`KismetMathLibrary.Conv_IntToDouble` (`self.DrivenGear132`)) (`self.MotorRev132`) (`self.EngineSpeed`))) false true)
        (set `self.TestGas` false)
        (`KismetSystemLibrary.PrintString` "Test.Pace" false true) (`KismetSystemLibrary.ExecuteConsoleCommand` "Quit"))
+(if (`KismetSystemLibrary.ParseParam` (`KismetSystemLibrary.GetCommandLine`) "RayonDistrict17R")
+  (set `self.AutoMode` 9) (set `self.Photo` true)
+  (`KismetSystemLibrary.Delay` 1.03)
+  (`Actor.K2_SetActorLocationAndRotation` actor (1817.4 289.0 166.0) (struct :`Yaw` -90.0) false true)
+  (`Controller.SetControlRotation` pad (struct :`Yaw` -90.0 :`Pitch` 0.0))
+  (set `self.Goal` (1817.4 374.0 187.0)) (set `self.LeavePoint` (1817.4 168.0 184.0)) (set `self.TestTimer` 77.0)
+  (`KismetSystemLibrary.Delay` 0.75) (`KismetSystemLibrary.ExecuteConsoleCommand` "Shot")
+  (set `self.TriggerUse` true) (`KismetSystemLibrary.Delay` 1.42)
+  (`KismetSystemLibrary.ExecuteConsoleCommand` "Shot")
+  (`Actor.K2_SetActorLocationAndRotation` actor (353.0 550.0 96.0) (struct :`Yaw` 53.0) false true)
+  (set `self.Goal` (159.0 503.0 181.0)) (set `self.LeavePoint` (519.0 826.0 128.0)) (set `self.TestTimer` 69.0)
+  (`KismetSystemLibrary.Delay` 0.97) (`KismetSystemLibrary.ExecuteConsoleCommand` "Shot")
+  (`Actor.K2_SetActorLocationAndRotation` actor (-1740.0 -15247.0 98.0) (struct :`Yaw` 0.0) false true)
+  (set `self.Goal` (-1707.0 -15461.0 164.0)) (set `self.LeavePoint` (-1423.0 -15454.0 125.0)) (set `self.TestTimer` 72.0)
+  (`KismetSystemLibrary.Delay` 1.08) (`KismetSystemLibrary.ExecuteConsoleCommand` "Shot")
+  (`Actor.K2_SetActorLocationAndRotation` actor (-2565.0 13155.0 96.0) (struct :`Yaw` 180.0) false true)
+  (`Actor.K2_SetActorLocationAndRotation` (`self.Saloon`) (-3380.0 12770.0 -0.2) (struct :`Yaw` 180.0) false true)
+  (set `self.Goal` (-2330.0 12960.0 163.0)) (set `self.LeavePoint` (-2877.0 12770.0 94.0)) (set `self.TestTimer` 76.0)
+  (set `self.Lamps14` 0) (`KismetSystemLibrary.Delay` 1.05) (`KismetSystemLibrary.ExecuteConsoleCommand` "Shot")
+  (set `self.Lamps14` 1) (`KismetSystemLibrary.Delay` 0.62) (`KismetSystemLibrary.ExecuteConsoleCommand` "Shot")
+  (set `self.Lamps14` 2) (`KismetSystemLibrary.Delay` 0.62) (`KismetSystemLibrary.ExecuteConsoleCommand` "Shot")
+  (set `self.Goal` (-3267.0 13045.0 179.0)) (set `self.LeavePoint` (-2884.0 12770.0 99.0))
+  (`KismetSystemLibrary.Delay` 0.58) (`KismetSystemLibrary.ExecuteConsoleCommand` "Shot")
+  (`KismetSystemLibrary.PrintString` "17R.District.End" false true)
+  (`KismetSystemLibrary.Delay` 0.5) (`KismetSystemLibrary.ExecuteConsoleCommand` "Quit"))
 (if (`KismetSystemLibrary.ParseParam` (`KismetSystemLibrary.GetCommandLine`) "RayonFleet17Q")
   (set `self.AutoMode` 13) (set `self.Photo` true)
   (`KismetSystemLibrary.Delay` 1.05) (`Actor.K2_SetActorLocationAndRotation` actor (-367.0 24.0 97.0) (struct :`Yaw` 0.0) false true)
@@ -1299,7 +1324,7 @@
         (`Controller.SetControlRotation` pad (struct :`Yaw` -90.0 :`Pitch` 0.0))
         (set `self.MoveYaw` -90.0) (set `self.PelvisYaw` -90.0) (set `self.HeadingSet` true)
         (set `self.AutoMode` 9) (set `self.Photo` true)
-        (set `self.Goal` (1776.0 -108.0 211.0)) (set `self.LeavePoint` (1825.0 157.0 182.0)) (set `self.TestTimer` 61.0)(`KismetSystemLibrary.Delay` 0.566) (`KismetSystemLibrary.ExecuteConsoleCommand` "Shot")
+        (set `self.Goal` (1817.4 -108.0 211.0)) (set `self.LeavePoint` (1817.4 157.0 182.0)) (set `self.TestTimer` 61.0)(`KismetSystemLibrary.Delay` 0.566) (`KismetSystemLibrary.ExecuteConsoleCommand` "Shot")
         (`KismetSystemLibrary.PrintString` "Wash134.FlatClosed" false true)
         (set `self.TriggerUse` true)
         (`KismetSystemLibrary.Delay` 1.330) (`KismetSystemLibrary.ExecuteConsoleCommand` "Shot")
@@ -1683,6 +1708,78 @@
         (`KismetSystemLibrary.PrintString` "17Q.Meter17Q.End" false true)
          (`KismetSystemLibrary.Delay` 0.15) (`KismetSystemLibrary.ExecuteConsoleCommand` "csvprofile stop")
         (`KismetSystemLibrary.Delay` 0.72) (`KismetSystemLibrary.ExecuteConsoleCommand` "Quit"))
+
+    (if (`KismetSystemLibrary.ParseParam` (`KismetSystemLibrary.GetCommandLine`) "RayonSide17R")
+        (set `self.AutoMode` 9) (set `self.Photo` true) (`KismetSystemLibrary.Delay` 1.14)
+        (`Actor.K2_SetActorLocationAndRotation` actor (1347.0 703.0 454.0) (struct :`Yaw` 90.0) false true)
+        (`Controller.SetControlRotation` pad (struct :`Yaw` 90.0 :`Pitch` 0.0))
+        (set `self.MoveYaw` 90.0) (set `self.HeadingSet` true)
+        (set `self.Goal` (1050.0 780.0 508.0)) (set `self.LeavePoint` (1347.0 780.0 466.0)) (set `self.TestTimer` 63.0)
+        (`KismetSystemLibrary.Delay` 0.670) (`KismetSystemLibrary.ExecuteConsoleCommand` "Shot") (set `self.JumpCheck` true)
+        (`KismetSystemLibrary.Delay` 0.210) (`KismetSystemLibrary.ExecuteConsoleCommand` "Shot")
+        (`KismetSystemLibrary.Delay` 0.230) (`KismetSystemLibrary.ExecuteConsoleCommand` "Shot")
+        (`KismetSystemLibrary.Delay` 0.210) (`KismetSystemLibrary.ExecuteConsoleCommand` "Shot")
+        (`KismetSystemLibrary.Delay` 0.210) (`KismetSystemLibrary.ExecuteConsoleCommand` "Shot")
+        (`KismetSystemLibrary.Delay` 0.210) (`KismetSystemLibrary.ExecuteConsoleCommand` "Shot")
+        (`KismetSystemLibrary.Delay` 0.210) (`KismetSystemLibrary.ExecuteConsoleCommand` "Shot")
+        (`KismetSystemLibrary.Delay` 0.210) (`KismetSystemLibrary.ExecuteConsoleCommand` "Shot")
+        (`KismetSystemLibrary.Delay` 0.210) (`KismetSystemLibrary.ExecuteConsoleCommand` "Shot")
+        (`KismetSystemLibrary.Delay` 0.210) (`KismetSystemLibrary.ExecuteConsoleCommand` "Shot")
+        (`KismetSystemLibrary.Delay` 0.210) (`KismetSystemLibrary.ExecuteConsoleCommand` "Shot")
+        (`KismetSystemLibrary.Delay` 0.280) (`KismetSystemLibrary.ExecuteConsoleCommand` "Shot")
+        (`KismetSystemLibrary.Delay` 0.220) (`KismetSystemLibrary.ExecuteConsoleCommand` "Shot")
+        (`KismetSystemLibrary.PrintString` "17R.Side.There" false true)
+        (`KismetSystemLibrary.PrintString` (`KismetStringLibrary.Conv_VectorToString` (`Actor.K2_GetActorLocation` actor)) false true)
+        (`Controller.SetControlRotation` pad (struct :`Yaw` -90.0 :`Pitch` 0.0))
+        (set `self.MoveYaw` -90.0) (set `self.HeadingSet` true)
+        (set `self.Goal` (1082.0 942.0 542.0)) (set `self.LeavePoint` (1347.0 790.0 472.0))
+        (`KismetSystemLibrary.Delay` 0.42) (set `self.JumpCheck` true)
+        (`KismetSystemLibrary.Delay` 0.290) (`KismetSystemLibrary.ExecuteConsoleCommand` "Shot")
+        (`KismetSystemLibrary.Delay` 0.340) (`KismetSystemLibrary.ExecuteConsoleCommand` "Shot")
+        (`KismetSystemLibrary.Delay` 0.330) (`KismetSystemLibrary.ExecuteConsoleCommand` "Shot")
+        (`KismetSystemLibrary.Delay` 0.310) (`KismetSystemLibrary.ExecuteConsoleCommand` "Shot")
+        (`KismetSystemLibrary.Delay` 0.320) (`KismetSystemLibrary.ExecuteConsoleCommand` "Shot")
+        (`KismetSystemLibrary.Delay` 0.280) (`KismetSystemLibrary.ExecuteConsoleCommand` "Shot")
+        (`KismetSystemLibrary.Delay` 0.310) (`KismetSystemLibrary.ExecuteConsoleCommand` "Shot")
+        (`KismetSystemLibrary.Delay` 0.450) (`KismetSystemLibrary.ExecuteConsoleCommand` "Shot")
+        (`KismetSystemLibrary.PrintString` "17R.Side.Back" false true)
+        (`KismetSystemLibrary.PrintString` (`KismetStringLibrary.Conv_VectorToString` (`Actor.K2_GetActorLocation` actor)) false true)
+        (`KismetSystemLibrary.Delay` 0.4) (`KismetSystemLibrary.ExecuteConsoleCommand` "Quit"))
+    (if (`KismetSystemLibrary.ParseParam` (`KismetSystemLibrary.GetCommandLine`) "RayonSteps17R")
+        (set `self.AutoMode` 9) (set `self.Photo` true) (`KismetSystemLibrary.Delay` 1.14)
+        (set `self.AutoMode` 216)
+        (`Actor.K2_SetActorLocationAndRotation` actor (2228.0 76.0 306.0) (struct :`Yaw` 180.0) false true)
+        (`Controller.SetControlRotation` pad (struct :`Yaw` 180.0 :`Pitch` -10.0))
+        (set `self.MoveYaw` 180.0) (set `self.PelvisYaw` 180.0) (set `self.HeadingSet` true)
+        (set `self.Goal` (1768.0 76.0 165.0))
+        (set `CharacterMovementComponent.MaxWalkSpeed` (`Character.CharacterMovement` actor) 145.0)
+        (`KismetSystemLibrary.Delay` 0.720) (`KismetSystemLibrary.ExecuteConsoleCommand` "Shot") (set `self.Prove` true)
+        (`KismetSystemLibrary.Delay` 0.230) (`KismetSystemLibrary.ExecuteConsoleCommand` "Shot")
+        (`KismetSystemLibrary.Delay` 0.230) (`KismetSystemLibrary.ExecuteConsoleCommand` "Shot")
+        (`KismetSystemLibrary.Delay` 0.230) (`KismetSystemLibrary.ExecuteConsoleCommand` "Shot")
+        (`KismetSystemLibrary.Delay` 0.230) (`KismetSystemLibrary.ExecuteConsoleCommand` "Shot")
+        (`KismetSystemLibrary.Delay` 0.230) (`KismetSystemLibrary.ExecuteConsoleCommand` "Shot")
+        (`KismetSystemLibrary.Delay` 0.230) (`KismetSystemLibrary.ExecuteConsoleCommand` "Shot")
+        (`KismetSystemLibrary.Delay` 0.230) (`KismetSystemLibrary.ExecuteConsoleCommand` "Shot")
+        (`KismetSystemLibrary.Delay` 0.230) (`KismetSystemLibrary.ExecuteConsoleCommand` "Shot")
+        (`KismetSystemLibrary.Delay` 0.230) (`KismetSystemLibrary.ExecuteConsoleCommand` "Shot")
+        (`KismetSystemLibrary.Delay` 0.230) (`KismetSystemLibrary.ExecuteConsoleCommand` "Shot")
+        (`KismetSystemLibrary.Delay` 0.230) (`KismetSystemLibrary.ExecuteConsoleCommand` "Shot")
+        (`KismetSystemLibrary.Delay` 0.230) (`KismetSystemLibrary.ExecuteConsoleCommand` "Shot")
+        (`KismetSystemLibrary.Delay` 0.230) (`KismetSystemLibrary.ExecuteConsoleCommand` "Shot")
+        (`KismetSystemLibrary.Delay` 0.230) (`KismetSystemLibrary.ExecuteConsoleCommand` "Shot")
+        (`KismetSystemLibrary.Delay` 0.230) (`KismetSystemLibrary.ExecuteConsoleCommand` "Shot")
+        (`KismetSystemLibrary.Delay` 0.230) (`KismetSystemLibrary.ExecuteConsoleCommand` "Shot")
+        (`KismetSystemLibrary.Delay` 0.230) (`KismetSystemLibrary.ExecuteConsoleCommand` "Shot")
+        (`KismetSystemLibrary.Delay` 0.230) (`KismetSystemLibrary.ExecuteConsoleCommand` "Shot")
+        (`KismetSystemLibrary.Delay` 0.230) (`KismetSystemLibrary.ExecuteConsoleCommand` "Shot")
+        (`KismetSystemLibrary.Delay` 0.230) (`KismetSystemLibrary.ExecuteConsoleCommand` "Shot")
+        (set `self.Prove` false) (`KismetSystemLibrary.Delay` 0.44)
+        (`KismetSystemLibrary.PrintString` "17R.Steps.End" false true)
+        (`KismetSystemLibrary.PrintString` (`KismetStringLibrary.Conv_VectorToString` (`Actor.K2_GetActorLocation` actor)) false true)
+        (`KismetSystemLibrary.PrintString` (`KismetStringLibrary.Conv_VectorToString` (`KismetMathLibrary.MakeVector` (`CharacterMovementComponent.MaxWalkSpeed` (`Character.CharacterMovement` actor)) 0.0 0.0)) false true)
+        (`KismetSystemLibrary.Delay` 0.4) (`KismetSystemLibrary.ExecuteConsoleCommand` "Quit"))
+
      (if (`KismetSystemLibrary.ParseParam` (`KismetSystemLibrary.GetCommandLine`) "RayonBalcony134")
         (set `self.AutoMode` 9) (set `self.Photo` true)
         (`KismetSystemLibrary.Delay` 1.14)
@@ -1908,23 +2005,23 @@
     (`Controller.SetControlRotation` pad (struct :`Yaw` 0.0 :`Pitch` 0.0))
     (`KismetSystemLibrary.Delay` 0.78) (set `self.TriggerUse` true) (`KismetSystemLibrary.Delay` 2.69)
     (set `self.EngineSpeed` 0.0) (set `self.Steer` 0.0)
-    (`Actor.K2_SetActorLocationAndRotation` (`self.Saloon`) (-3609.0 -12296.35 -0.2) (struct :`Yaw` 90.0) false true)
+    (`Actor.K2_SetActorLocationAndRotation` (`self.Saloon`) (-3609.0 -11700.0 -0.2) (struct :`Yaw` 90.0) false true)
     (`KismetSystemLibrary.Delay` 0.58)
-    (if (and (== (`self.UseMode`) 3) (< (`self.GateRise14`) 0.01)) (`KismetSystemLibrary.PrintString` "Gate15.30cm.OK" false true))
+    (if (and (== (`self.UseMode`) 3) (< (`self.GateRise14`) 0.01)) (`KismetSystemLibrary.PrintString` "Gate15.Far.OK" false true))
     (`KismetSystemLibrary.ExecuteConsoleCommand` "Shot")
-    (`Actor.K2_SetActorLocationAndRotation` (`self.Saloon`) (-3609.0 -12313.35 -0.2) (struct :`Yaw` 90.0) false true)
-    (`KismetSystemLibrary.Delay` 0.77)
-    (if (and (== (`self.UseMode`) 3) (> (`self.GateRise14`) 0.99)) (`KismetSystemLibrary.PrintString` "Gate15.13cm.OK" false true))
+    (`Actor.K2_SetActorLocationAndRotation` (`self.Saloon`) (-3609.0 -11913.0 -0.2) (struct :`Yaw` 90.0) false true)
+    (`KismetSystemLibrary.Delay` 1.05)
+    (if (and (== (`self.UseMode`) 3) (> (`self.GateRise14`) 0.99)) (`KismetSystemLibrary.PrintString` "Gate15.Approach.OK" false true))
     (`KismetSystemLibrary.ExecuteConsoleCommand` "Shot")
     (`Actor.K2_SetActorLocationAndRotation` (`self.Saloon`) (-3609.0 -12542.0 -0.2) (struct :`Yaw` 90.0) false true)
     (`KismetSystemLibrary.Delay` 0.42)
     (if (> (`self.GateRise14`) 0.99) (`KismetSystemLibrary.PrintString` "Gate15.Crossing.OK" false true))
-    (`Actor.K2_SetActorLocationAndRotation` (`self.Saloon`) (-3609.0 -12772.25 -0.2) (struct :`Yaw` 90.0) false true)
+    (`Actor.K2_SetActorLocationAndRotation` (`self.Saloon`) (-3609.0 -13150.0 -0.2) (struct :`Yaw` 90.0) false true)
     (`KismetSystemLibrary.Delay` 0.36)
-    (if (> (`self.GateRise14`) 0.99) (`KismetSystemLibrary.PrintString` "Gate15.18cm.OK" false true))
-    (`Actor.K2_SetActorLocationAndRotation` (`self.Saloon`) (-3609.0 -12780.25 -0.2) (struct :`Yaw` 90.0) false true)
+    (if (> (`self.GateRise14`) 0.99) (`KismetSystemLibrary.PrintString` "Gate15.Rear.OK" false true))
+    (`Actor.K2_SetActorLocationAndRotation` (`self.Saloon`) (-3609.0 -13380.0 -0.2) (struct :`Yaw` 90.0) false true)
     (`KismetSystemLibrary.Delay` 1.16)
-    (if (< (`self.GateRise14`) 0.01) (`KismetSystemLibrary.PrintString` "Gate15.26cm.OK" false true))
+    (if (< (`self.GateRise14`) 0.01) (`KismetSystemLibrary.PrintString` "Gate15.Clear.OK" false true))
     (`KismetSystemLibrary.PrintString` "Test.Gate15" false true) (`KismetSystemLibrary.ExecuteConsoleCommand` "Quit"))
   (if (`KismetSystemLibrary.ParseParam` (`KismetSystemLibrary.GetCommandLine`) "RayonWorks14") (set `self.AutoMode` 9) (set `self.Photo` true)
     (`Actor.K2_SetActorLocationAndRotation` actor (-3610.0 -12800.0 101.0) (struct :`Yaw` -90.0) false true)
@@ -2449,8 +2546,8 @@
 (set `/Game/Logic/BP_YardOptions.StoryHealth` saveAuto14 (`self.Health`))
 (set `/Game/Logic/BP_YardOptions.StoryFuel` saveAuto14 (`self.Fuel`))
 (set `/Game/Logic/BP_YardOptions.StoryDamage` saveAuto14 (`self.Damage`))
-(set `/Game/Logic/BP_YardOptions.StoryGiven` saveAuto14 (`self.Given`))
-(set `/Game/Logic/BP_YardOptions.StoryBought` saveAuto14 (`self.Bought`))
+
+
 (set `/Game/Logic/BP_YardOptions.StoryDone` saveAuto14 (`self.StoryDone134`))
 (set `/Game/Logic/BP_YardOptions.StoryTotal` saveAuto14 (`self.StoryTotal134`))
 (set `/Game/Logic/BP_YardOptions.StorySite` saveAuto14 (`self.StorySite134`))
@@ -2569,7 +2666,7 @@
             (set `self.SeatPoint` (-767.000 15147.000 91.0))
             (set `self.SeatYaw` 180.000))
    (if (< (`KismetMathLibrary.Vector_Distance` pos (1391.0 0.0 111.0)) 192.0) (set `self.Focus` 1))
-   (if (< (`KismetMathLibrary.Vector_Distance` pos (1776.0 157.0 164.0)) 178.0) (set `self.Focus` 2))
+   (if (< (`KismetMathLibrary.Vector_Distance` pos (1817.4 157.0 164.0)) 178.0) (set `self.Focus` 2))
    (bind (localX localY localZ) (`KismetMathLibrary.BreakVector` (`KismetMathLibrary.InverseTransformLocation` (`Actor.GetTransform` (`self.Saloon`)) pos)))
    (if (and (< (`KismetMathLibrary.Abs` (+ localX 38.0)) 162.0) (and (< (`KismetMathLibrary.Abs` localY) 241.0) (< localZ 204.0)))
        (set `self.Focus` 4) (set `self.EntrySide` (`KismetMathLibrary.SelectFloat` 1.0 -1.0 (> localY 0.0))))
@@ -2594,23 +2691,23 @@
         (and (< (`KismetMathLibrary.Abs` (- (`KismetMathLibrary.Abs` (+ xx 1600.0)) 300.0)) 95.0) (== (`self.ReachKey`) 0)))
       (set `self.Focus` 13))
 
-   (bind ledgePos (`KismetMathLibrary.MakeVector` 531.8 847.4 zz))
-   (bind (fromDeck alongDeck deckZ) (`KismetMathLibrary.BreakVector` (`KismetMathLibrary.RotateAngleAxis` (- pos ledgePos) -17.7617 (0.0 0.0 1.0))))
-   (bind fruitSpan (`KismetMathLibrary.VSizeXY` (- pos ledgePos)))
-   (bind serving (or (== (`self.ReachKey`) 5) (== (`self.ReachKey`) 6)))
-   (if (and (or serving (== (`self.ReachKey`) 7)) (`NavMovementComponent.IsMovingOnGround` (`Character.CharacterMovement` pawn)))
-      (`MovementComponent.StopMovementImmediately` (`Character.CharacterMovement` pawn))
-      (if serving
-         (bind clearance (`KismetMathLibrary.FClamp` (* (- (`KismetMathLibrary.Abs` (- (`self.ReachClock`) 0.347)) 0.074) 5.2) 0.0 1.0))
-         (set `self.HandAim` (`KismetMathLibrary.MakeVector` 531.8 847.4 (+ 137.0 (* 17.0 clearance))))
-         (if (and (< (`self.ReachClock`) 0.211) (> fruitSpan 59.0))
-            (bind closer (+ ledgePos (* (`KismetMathLibrary.GetDirectionUnitVector` ledgePos pos) 59.0)))
-            (`Actor.K2_SetActorLocation` pawn (`KismetMathLibrary.VLerp` pos closer (`KismetMathLibrary.FMin` 1.0 (* dt 13.0))) true false))))
-   (if (and (and (== (`self.ReachKey`) 0) (not (`self.Given`))) (not (`self.Kit`)))
-     (if (and (and (< fruitSpan 81.0) (< (`KismetMathLibrary.Abs` alongDeck) 48.0))
-              (and (< fromDeck -29.0) (< (`KismetMathLibrary.Abs` (- zz 91.0)) 14.0)))
-         (if (`self.Holding`) (set `self.Focus` 6) (else (set `self.Focus` 5))))
-     (if (and (not (`self.PedDown`)) (< (`KismetMathLibrary.Vector_Distance` pos (368.2 626.0 96.9)) 116.0)) (if (`self.Holding`) (set `self.Focus` 7) (else (set `self.Focus` 8)))))
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
    (if (and (> zz 136.0) (< zz 231.0))
      (if (and (and (> yy 244.0) (< yy 385.0)) (and (> xx 1462.0) (< xx 1649.0)))
         (set `self.Focus` 14) (set `self.SeatPoint` (1541.4 234.0 164.8)) (set `self.SeatYaw` 90.0))
@@ -2706,11 +2803,11 @@
             (`KismetSystemLibrary.PrintString` "Door134.Pull.OpenGate" false true)) (`GameplayStatics.PlaySound2D` "/Game/Sound/Gate.Gate" (* (`self.Gain134`) 0.65) 1.0) (`KismetSystemLibrary.PrintString` "Use.Gate" false true))
       (if (== (`self.Focus`) 2)
           (set `self.HandAim` (`KismetMathLibrary.TransformLocation` (`Actor.GetTransform` (`self.FlatDoor`)) (0.0 94.0 104.0))) (set `self.ReachKey` 2) (set `self.ReachClock` 0.001) (set `self.OpenFlat` (not (`self.OpenFlat`)))
-          (if (and (`self.OpenFlat`) (> (- yy 171.7) 0.0) (> (- 1826.6 xx) -43.0)
-                   (< (`KismetMathLibrary.Vector_Distance2D` pos (1826.6 171.7 74.6)) 137.0)
+          (if (and (`self.OpenFlat`) (> (- yy 171.7) 0.0) (> (- 1863.629 xx) -43.0)
+                   (< (`KismetMathLibrary.Vector_Distance2D` pos (1863.629 171.7 74.6)) 137.0)
                    (`NavMovementComponent.IsMovingOnGround` (`Character.CharacterMovement` pawn)))
             (set `self.DoorFrom134` pos)
-            (set `self.DoorTo134` (`KismetMathLibrary.SelectVector` (`KismetMathLibrary.MakeVector` (`KismetMathLibrary.FMin` xx 1768.0) (`KismetMathLibrary.FMax` yy 299.0) zz) (`KismetMathLibrary.MakeVector` 1868.0 (`KismetMathLibrary.FMax` yy 236.0) zz) (> (- 1826.6 xx) 0.0)))
+            (set `self.DoorTo134` (`KismetMathLibrary.MakeVector` (`KismetMathLibrary.FClamp` xx 1768.0 1817.4) (`KismetMathLibrary.FMax` yy 302.0) zz))
             (set `self.DoorSpeed134` (`KismetMathLibrary.FClamp` (/ 210.0 (`KismetMathLibrary.FMax` (`KismetMathLibrary.Vector_Distance2D` (`self.DoorFrom134`) (`self.DoorTo134`)) 1.0)) 1.62 3.85))
             (set `self.DoorTime134` 0.001)
             (`KismetSystemLibrary.PrintString` "Door134.Pull.OpenFlat" false true)) (`GameplayStatics.PlaySound2D` "/Game/Sound/Timber.Timber" (* (`self.Gain134`) 0.65) 1.0) (`KismetSystemLibrary.PrintString` "Use.Flat" false true))
@@ -2740,11 +2837,11 @@
        (if (`self.FarLockers`) (if (> lockerX -2433.90) (if (> lockerX -2307.30) (if (> lockerX -2222.90) (if (> lockerX -2180.70) (bind atLocker19 (`GameplayStatics.GetAllActorsWithTag` "Locker19")) (set `self.ChangingDoor` (KismetArrayLibrary.Array_Get atLocker19 0)) (set `self.KitPoint` (-2147.20 14543.8 90.15)) (else (bind atLocker20 (`GameplayStatics.GetAllActorsWithTag` "Locker20")) (set `self.ChangingDoor` (KismetArrayLibrary.Array_Get atLocker20 0)) (set `self.KitPoint` (-2189.40 14543.8 90.15)))) (else (if (> lockerX -2265.10) (bind atLocker21 (`GameplayStatics.GetAllActorsWithTag` "Locker21")) (set `self.ChangingDoor` (KismetArrayLibrary.Array_Get atLocker21 0)) (set `self.KitPoint` (-2231.60 14543.8 90.15)) (else (bind atLocker22 (`GameplayStatics.GetAllActorsWithTag` "Locker22")) (set `self.ChangingDoor` (KismetArrayLibrary.Array_Get atLocker22 0)) (set `self.KitPoint` (-2273.80 14543.8 90.15)))))) (else (if (> lockerX -2391.70) (if (> lockerX -2349.50) (bind atLocker23 (`GameplayStatics.GetAllActorsWithTag` "Locker23")) (set `self.ChangingDoor` (KismetArrayLibrary.Array_Get atLocker23 0)) (set `self.KitPoint` (-2316.00 14543.8 90.15)) (else (bind atLocker24 (`GameplayStatics.GetAllActorsWithTag` "Locker24")) (set `self.ChangingDoor` (KismetArrayLibrary.Array_Get atLocker24 0)) (set `self.KitPoint` (-2358.20 14543.8 90.15)))) (else (bind atLocker25 (`GameplayStatics.GetAllActorsWithTag` "Locker25")) (set `self.ChangingDoor` (KismetArrayLibrary.Array_Get atLocker25 0)) (set `self.KitPoint` (-2400.40 14543.8 90.15)))))) (else (if (> lockerX -2602.70) (if (> lockerX -2518.30) (if (> lockerX -2476.10) (bind atLocker26 (`GameplayStatics.GetAllActorsWithTag` "Locker26")) (set `self.ChangingDoor` (KismetArrayLibrary.Array_Get atLocker26 0)) (set `self.KitPoint` (-2442.60 14543.8 90.15)) (else (bind atLocker27 (`GameplayStatics.GetAllActorsWithTag` "Locker27")) (set `self.ChangingDoor` (KismetArrayLibrary.Array_Get atLocker27 0)) (set `self.KitPoint` (-2484.80 14543.8 90.15)))) (else (if (> lockerX -2560.50) (bind atLocker28 (`GameplayStatics.GetAllActorsWithTag` "Locker28")) (set `self.ChangingDoor` (KismetArrayLibrary.Array_Get atLocker28 0)) (set `self.KitPoint` (-2527.00 14543.8 90.15)) (else (bind atLocker29 (`GameplayStatics.GetAllActorsWithTag` "Locker29")) (set `self.ChangingDoor` (KismetArrayLibrary.Array_Get atLocker29 0)) (set `self.KitPoint` (-2569.20 14543.8 90.15)))))) (else (if (> lockerX -2687.10) (if (> lockerX -2644.90) (bind atLocker30 (`GameplayStatics.GetAllActorsWithTag` "Locker30")) (set `self.ChangingDoor` (KismetArrayLibrary.Array_Get atLocker30 0)) (set `self.KitPoint` (-2611.40 14543.8 90.15)) (else (bind atLocker31 (`GameplayStatics.GetAllActorsWithTag` "Locker31")) (set `self.ChangingDoor` (KismetArrayLibrary.Array_Get atLocker31 0)) (set `self.KitPoint` (-2653.60 14543.8 90.15)))) (else (bind atLocker32 (`GameplayStatics.GetAllActorsWithTag` "Locker32")) (set `self.ChangingDoor` (KismetArrayLibrary.Array_Get atLocker32 0)) (set `self.KitPoint` (-2695.80 14543.8 90.15))))))))
           (else (if (> lockerY 14130.20) (if (> lockerY 14299.00) (if (> lockerY 14383.40) (if (> lockerY 14425.60) (if (> lockerY 14467.80) (bind atLocker01 (`GameplayStatics.GetAllActorsWithTag` "Locker01")) (set `self.ChangingDoor` (KismetArrayLibrary.Array_Get atLocker01 0)) (set `self.KitPoint` (-2747.0 14501.30 90.15)) (else (bind atLocker02 (`GameplayStatics.GetAllActorsWithTag` "Locker02")) (set `self.ChangingDoor` (KismetArrayLibrary.Array_Get atLocker02 0)) (set `self.KitPoint` (-2747.0 14459.10 90.15)))) (else (bind atLocker03 (`GameplayStatics.GetAllActorsWithTag` "Locker03")) (set `self.ChangingDoor` (KismetArrayLibrary.Array_Get atLocker03 0)) (set `self.KitPoint` (-2747.0 14416.90 90.15)))) (else (if (> lockerY 14341.20) (bind atLocker04 (`GameplayStatics.GetAllActorsWithTag` "Locker04")) (set `self.ChangingDoor` (KismetArrayLibrary.Array_Get atLocker04 0)) (set `self.KitPoint` (-2747.0 14374.70 90.15)) (else (bind atLocker05 (`GameplayStatics.GetAllActorsWithTag` "Locker05")) (set `self.ChangingDoor` (KismetArrayLibrary.Array_Get atLocker05 0)) (set `self.KitPoint` (-2747.0 14332.50 90.15)))))) (else (if (> lockerY 14214.60) (if (> lockerY 14256.80) (bind atLocker06 (`GameplayStatics.GetAllActorsWithTag` "Locker06")) (set `self.ChangingDoor` (KismetArrayLibrary.Array_Get atLocker06 0)) (set `self.KitPoint` (-2747.0 14290.30 90.15)) (else (bind atLocker07 (`GameplayStatics.GetAllActorsWithTag` "Locker07")) (set `self.ChangingDoor` (KismetArrayLibrary.Array_Get atLocker07 0)) (set `self.KitPoint` (-2747.0 14248.10 90.15)))) (else (if (> lockerY 14172.40) (bind atLocker08 (`GameplayStatics.GetAllActorsWithTag` "Locker08")) (set `self.ChangingDoor` (KismetArrayLibrary.Array_Get atLocker08 0)) (set `self.KitPoint` (-2747.0 14205.90 90.15)) (else (bind atLocker09 (`GameplayStatics.GetAllActorsWithTag` "Locker09")) (set `self.ChangingDoor` (KismetArrayLibrary.Array_Get atLocker09 0)) (set `self.KitPoint` (-2747.0 14163.70 90.15)))))))) (else (if (> lockerY 13919.20) (if (> lockerY 14003.60) (if (> lockerY 14045.80) (if (> lockerY 14088.00) (bind atLocker10 (`GameplayStatics.GetAllActorsWithTag` "Locker10")) (set `self.ChangingDoor` (KismetArrayLibrary.Array_Get atLocker10 0)) (set `self.KitPoint` (-2747.0 14121.50 90.15)) (else (bind atLocker11 (`GameplayStatics.GetAllActorsWithTag` "Locker11")) (set `self.ChangingDoor` (KismetArrayLibrary.Array_Get atLocker11 0)) (set `self.KitPoint` (-2747.0 14079.30 90.15)))) (else (bind atLocker12 (`GameplayStatics.GetAllActorsWithTag` "Locker12")) (set `self.ChangingDoor` (KismetArrayLibrary.Array_Get atLocker12 0)) (set `self.KitPoint` (-2747.0 14037.10 90.15)))) (else (if (> lockerY 13961.40) (bind atLocker13 (`GameplayStatics.GetAllActorsWithTag` "Locker13")) (set `self.ChangingDoor` (KismetArrayLibrary.Array_Get atLocker13 0)) (set `self.KitPoint` (-2747.0 13994.90 90.15)) (else (bind atLocker14 (`GameplayStatics.GetAllActorsWithTag` "Locker14")) (set `self.ChangingDoor` (KismetArrayLibrary.Array_Get atLocker14 0)) (set `self.KitPoint` (-2747.0 13952.70 90.15)))))) (else (if (> lockerY 13834.80) (if (> lockerY 13877.00) (bind atLocker15 (`GameplayStatics.GetAllActorsWithTag` "Locker15")) (set `self.ChangingDoor` (KismetArrayLibrary.Array_Get atLocker15 0)) (set `self.KitPoint` (-2747.0 13910.50 90.15)) (else (bind atLocker16 (`GameplayStatics.GetAllActorsWithTag` "Locker16")) (set `self.ChangingDoor` (KismetArrayLibrary.Array_Get atLocker16 0)) (set `self.KitPoint` (-2747.0 13868.30 90.15)))) (else (if (> lockerY 13792.60) (bind atLocker17 (`GameplayStatics.GetAllActorsWithTag` "Locker17")) (set `self.ChangingDoor` (KismetArrayLibrary.Array_Get atLocker17 0)) (set `self.KitPoint` (-2747.0 13826.10 90.15)) (else (bind atLocker18 (`GameplayStatics.GetAllActorsWithTag` "Locker18")) (set `self.ChangingDoor` (KismetArrayLibrary.Array_Get atLocker18 0)) (set `self.KitPoint` (-2747.0 13783.90 90.15))))))))))))
        (if (`self.Kit`)
-          (`Actor.SetActorHiddenInGame` (`self.Denis`) true)
-          (set `self.Denis` (`self.LockerHero133`))
-          (set `self.BodyRig` (`Actor.GetComponentByClass` :`self` (`self.Denis`) :`ComponentClass` "/Script/Engine.PoseableMeshComponent"))
+          (`Actor.SetActorHiddenInGame` (`self.Ivan`) true)
+          (set `self.Ivan` (`self.LockerHero133`))
+          (set `self.BodyRig` (`Actor.GetComponentByClass` :`self` (`self.Ivan`) :`ComponentClass` "/Script/Engine.PoseableMeshComponent"))
           (set `self.VisibleBody` false)
-          (`Actor.SetActorHiddenInGame` (`self.LockerPair133`) false)
+          (`Actor.SetActorHiddenInGame` (`self.LockerPair133`) true)
           (`KismetSystemLibrary.PrintString` "Locker133.Tucked" false true))
        (`KismetSystemLibrary.PrintString` "Locker.Selected" false true)
        (`GameplayStatics.PlaySound2D` "/Game/Sound/Latch.Latch" (* (`self.Gain134`) 0.45) 1.27) (`KismetSystemLibrary.PrintString` "Kit.Start" false true))
@@ -2762,13 +2859,13 @@
           (else (`KismetSystemLibrary.PrintString` "Practice.NeedKit" false true))))
     (if (== (`self.Focus`) 12) (`KismetSystemLibrary.PrintString` "Practice.Occupied" false true))
 
- (if (and (>= (`self.Focus`) 5) (<= (`self.Focus`) 7))
-    (if (and (== (`self.Focus`) 5) (not (`self.Bought`)))
-        (set `self.Cash` (- (`self.Cash`) 3)) (set `self.Bought` true)  (set `self.LastSale` now) (`GameplayStatics.PlaySound2D` "/Game/Sound/Counter.Counter" (* (`self.Gain134`) 0.43) 1.0) (`KismetSystemLibrary.PrintString` "Sale.Apple3" false true))
-    (set `self.HandAim` (`KismetMathLibrary.SelectVector` (368.2 626.0 128.0) (531.8 847.4 154.0) (== (`self.Focus`) 7)))
-    (set `self.ReachClock` 0.001)
-    (set `self.ReachKey` (`self.Focus`))
-    (`GameplayStatics.PlaySound2D` "/Game/Sound/Paper.Paper" (* (`self.Gain134`) 0.34) 1.18))
+
+
+
+
+
+
+
 
       (if (== (`self.Focus`) 84)
           (set `self.WashTime134` 0.0)
@@ -3042,12 +3139,18 @@
  (bind beamWidth15 (+ (* 82.1 (`KismetMathLibrary.Abs` beamFy15)) (* beamHalf15 (`KismetMathLibrary.Abs` beamFx15))))
  (bind beamDepth15 (+ 4.45 (* 82.1 (`KismetMathLibrary.Abs` beamFx15)) (* beamHalf15 (`KismetMathLibrary.Abs` beamFy15))))
  (bind beamGap15 (- (`KismetMathLibrary.Abs` beamDY15) beamDepth15))
- (bind beamLane15 (and (>= (`self.UseMode`) 2) (<= (`self.UseMode`) 4) (< (`KismetMathLibrary.Abs` beamDX15) (+ 208.0 beamWidth15)) (< (`KismetMathLibrary.Abs` beamDY15) 700.0) (`KismetSystemLibrary.IsValid` (`self.GateBeam14`))))
+ (bind beamLane15 (and (>= (`self.UseMode`) 2) (<= (`self.UseMode`) 4) (< (`KismetMathLibrary.Abs` beamDX15) (+ 208.0 beamWidth15)) (< (`KismetMathLibrary.Abs` beamDY15) 1450.0) (`KismetSystemLibrary.IsValid` (`self.GateBeam14`))))
  (if (or beamLane15 (> (`self.GateRise14`) 0.0))
-    (bind beamTrip15 (and beamLane15 (<= beamGap15 (`KismetMathLibrary.SelectFloat` 20.0 16.0 (> (`self.GateRise14`) 0.0)))
-        (<= (`KismetMathLibrary.Abs` (+ (* beamDX15 beamFx15) (* beamDY15 beamFy15))) (+ beamHalf15 24.5 (* 208.0 (`KismetMathLibrary.Abs` beamFx15))))
-        (<= (`KismetMathLibrary.Abs` (- (* beamDX15 beamFy15) (* beamDY15 beamFx15))) (+ 106.6 (* 208.0 (`KismetMathLibrary.Abs` beamFy15))))))
-    (set `self.GateRise14` (`KismetMathLibrary.FClamp` (+ (`self.GateRise14`) (* dt (`KismetMathLibrary.SelectFloat` 1.94 -1.12 beamTrip15))) 0.0 1.0))
+    (bind beamLeadR (`KismetMathLibrary.FClamp` (* 0.62 (`KismetMathLibrary.Abs` (* (`self.EngineSpeed`) beamFy15))) 0.0 500.0))
+    (bind beamLimitR (+ beamLeadR (`KismetMathLibrary.SelectFloat` 535.0 450.0 (> (`self.GateRise14`) 0.0))))
+    (bind beamTrip15 (or (and beamLane15 (<= beamGap15 beamLimitR) (> (`KismetMathLibrary.Abs` beamFy15) 0.41))
+        (and (> (`self.GateRise14`) 0.0) (< (`KismetMathLibrary.Abs` beamDX15) (+ 208.0 beamWidth15)) (<= beamGap15 18.0))))
+    (if (and beamTrip15 (<= (`self.GateRise14`) 0.0))
+        (`KismetSystemLibrary.PrintString` "17R.Gate.BumperCm" false true)
+        (`KismetSystemLibrary.PrintString` (`KismetStringLibrary.Conv_VectorToString` (`KismetMathLibrary.MakeVector` beamGap15 beamDX15 beamDY15)) false true))
+
+
+    (set `self.GateRise14` (`KismetMathLibrary.FClamp` (+ (`self.GateRise14`) (* dt (`KismetMathLibrary.SelectFloat` 1.24 -1.03 beamTrip15))) 0.0 1.0))
     (`Actor.K2_SetActorRotation` (`self.GateBeam14`) (`KismetMathLibrary.MakeRotator` 0.0 (* -82.0 (* (`self.GateRise14`) (* (`self.GateRise14`) (- 3.0 (* 2.0 (`self.GateRise14`)))))) 0.0) true))
 
  (if (and (< plantY14 -12300.0) (> plantX14 -5400.0) (< plantX14 -200.0) (`KismetSystemLibrary.IsValid` (`self.Hand14_0`)))
@@ -3148,21 +3251,21 @@
       (set `self.CameraPos` (+ (`self.KitPoint`) (`KismetMathLibrary.VLerp` sight (* sight 0.93) (* (`KismetMathLibrary.FClamp` (* (- (`self.DressTime`) 0.0) 0.1923077) 0.0 1.0) (`KismetMathLibrary.FClamp` (* (- (`self.DressTime`) 0.0) 0.1923077) 0.0 1.0) (- 3.0 (* 2.0 (`KismetMathLibrary.FClamp` (* (- (`self.DressTime`) 0.0) 0.1923077) 0.0 1.0)))))))
       (if (and (not (`self.Switched`)) (>= (`self.DressTime`) 3.30))
          (set `self.Switched` true)
-         (`Actor.SetActorHiddenInGame` (`self.Denis`) true)
+         (`Actor.SetActorHiddenInGame` (`self.Ivan`) true)
          (set `self.Kit` (not (`self.Kit`)))
-         (`Actor.SetActorHiddenInGame` (`self.LockerPair133`) (not (`self.Kit`)))
-         (if (`self.Kit`) (set `self.Denis` (`self.LockerHero133`)) (`KismetSystemLibrary.PrintString` "Kit.Gloves" false true)
-            (else (if (`self.LightVest`) (set `self.Denis` (`self.Vest`)) (else (set `self.Denis` (`self.JacketHero`)))) (`KismetSystemLibrary.PrintString` "Kit.Street" false true)))
-         (set `self.BodyRig` (`Actor.GetComponentByClass` :`self` (`self.Denis`) :`ComponentClass` "/Script/Engine.PoseableMeshComponent"))
+         (`Actor.SetActorHiddenInGame` (`self.LockerPair133`) true)
+         (if (`self.Kit`) (set `self.Ivan` (`self.LockerHero133`)) (`KismetSystemLibrary.PrintString` "Kit.Gloves" false true)
+            (else (if (`self.LightVest`) (set `self.Ivan` (`self.Vest`)) (else (set `self.Ivan` (`self.JacketHero`)))) (`KismetSystemLibrary.PrintString` "Kit.Street" false true)))
+         (set `self.BodyRig` (`Actor.GetComponentByClass` :`self` (`self.Ivan`) :`ComponentClass` "/Script/Engine.PoseableMeshComponent"))
          (set `self.VisibleBody` false)
          (`GameplayStatics.PlaySound2D` "/Game/Sound/Seat.Seat" (* (`self.Gain134`) 0.72) 1.31))
       (if (>= (`self.DressTime`) 5.2)
 
        (`Actor.SetActorHiddenInGame` (`self.LockerPair133`) true)
        (if (`self.Kit`)
-           (`Actor.SetActorHiddenInGame` (`self.Denis`) true)
-           (set `self.Denis` (`self.Boxer`))
-           (set `self.BodyRig` (`Actor.GetComponentByClass` :`self` (`self.Denis`) :`ComponentClass` "/Script/Engine.PoseableMeshComponent"))
+           (`Actor.SetActorHiddenInGame` (`self.Ivan`) true)
+           (set `self.Ivan` (`self.Boxer`))
+           (set `self.BodyRig` (`Actor.GetComponentByClass` :`self` (`self.Ivan`) :`ComponentClass` "/Script/Engine.PoseableMeshComponent"))
            (set `self.VisibleBody` false)
            (`KismetSystemLibrary.PrintString` "Locker133.Equipped" false true))
           (set `self.Changing` false)
@@ -3289,7 +3392,7 @@
       (if (or (`self.GymOpen`) (not (and (< (`KismetMathLibrary.Abs` (+ xx 2900.0)) 49.0) (< (`KismetMathLibrary.Abs` (- yy 13200.0)) 106.0))))
           (set `self.GymAngle` (`KismetMathLibrary.FInterpTo` (`self.GymAngle`) (`self.GymTarget`) dt 6.6))
           (`Actor.K2_SetActorRotation` (`self.GymDoor`) (`KismetMathLibrary.MakeRotator` 0.0 0.0 (`self.GymAngle`)) true)))
-   (set `self.PartnerStep` (`KismetMathLibrary.FClamp` (+ (`self.PartnerStep`) (* dt (`KismetMathLibrary.SelectFloat` 0.87 -0.65 (`self.Sparring`)))) 0.0 1.0))
+   (set `self.PartnerStep` (`KismetMathLibrary.FClamp` (+ (`self.PartnerStep`) (* dt (`KismetMathLibrary.SelectFloat` 0.70 -0.54 (`self.Sparring`)))) 0.0 1.0))
 (if (and (>= now (`self.BoxNext`)) (or (<= (`self.BoxNext`) 0.0) (> yy 10900.0)))
  (set `self.BoxNext` (+ now (`KismetMathLibrary.SelectFloat` 0.0 0.011 (`self.Sparring`))))
  (bind bxRing (* now 60.0))
@@ -3921,9 +4024,7 @@
    (if (== (`self.Blink14`) 1) (set `self.Blink14` 0) (else (set `self.Blink14` 1))) (set `self.BlinkAt14` now) (`KismetSystemLibrary.PrintString` "Turn15.Right" false true))
  (set `self.LeftHeld15` inputLeft15)
  (set `self.RightHeld15` inputRight15)
-    (if (and (or (`self.FakeHorn14`) (`PlayerController.IsInputKeyDown` pc (`self.BindG134`))) (>= now (`self.ToneAt14`)))
-       (set `self.FakeHorn14` false) (set `self.ToneAt14` (+ now 0.23))
-       (`GameplayStatics.PlaySound2D` "/Game/Sound/Horn14.Horn14" (* (`self.Gain134`) 0.62) 1.0))
+
       (if (or (`self.TestMotor135`) (and (not (`self.ZLatch14`)) (>= (`self.ZHold14`) 1.4999)))
         (set `self.TestMotor135` false)
   (set `self.ZLatch14` true)
@@ -4069,6 +4170,61 @@
 (bind footLevel15 (`KismetMathLibrary.SelectFloat` (- zz 89.0) (`self.TakeoffZ132`) canSprintLeap))
  (bind reach132 (`KismetMathLibrary.SelectFloat` (`KismetMathLibrary.Lerp` 79.0 119.0 (`self.VaultRun132`)) (`KismetMathLibrary.Lerp` 109.0 (`KismetMathLibrary.SelectFloat` 153.0 187.0 flow135) (`self.VaultRun132`)) canSprintLeap))
  (bind feet (`KismetMathLibrary.MakeVector` xx yy footLevel15))
+
+        (set `self.BalconyCrossR` false) (set `self.HoldRailR` false)
+
+        (bind (baseRHit baseROk) (`KismetSystemLibrary.LineTraceSingle` :`Start` (+ feet (0.0 0.0 18.0)) :`End` (- feet (0.0 0.0 17.0)) :`TraceChannel` "TraceTypeQuery1" :`bTraceComplex` false :`DrawDebugType` "None" :`bIgnoreSelf` true))
+        (bind (baseRBlock baseRInside baseRT baseRDist baseRPos baseRPoint baseRNorm baseRUp baseRMat baseRActor) (`GameplayStatics.BreakHitResult` baseRHit))
+        (if (and baseROk (not baseRInside) (`KismetSystemLibrary.IsValid` baseRActor) (not canSprintLeap))
+          (if (`Actor.ActorHasTag` baseRActor "BalconyDeck133")
+            (bind viewR (`KismetMathLibrary.GetForwardVector` (`KismetMathLibrary.MakeRotator` 0.0 0.0 headYaw)))
+            (bind wishR (`KismetMathLibrary.SelectVector` (`KismetMathLibrary.Normal` travelAxis) viewR (> launchSpeed 31.0)))
+            (bind tangentR (`Actor.GetActorRightVector` baseRActor))
+            (bind sideR (`KismetMathLibrary.Dot_VectorVector` wishR tangentR))
+            (if (> (`KismetMathLibrary.Dot_VectorVector` wishR (`Actor.GetActorForwardVector` baseRActor)) 0.72) (set `self.HoldRailR` true) (set `self.CatchUntil132` 0.0))
+            (if (> (`KismetMathLibrary.Abs` sideR) 0.675)
+              (set `self.HoldRailR` true)
+              (set `self.CatchUntil132` 0.0)
+              (bind towardR (* tangentR (`KismetMathLibrary.SelectFloat` -1.0 1.0 (< sideR 0.0))))
+              (bind sourceR (`Actor.GetTransform` baseRActor))
+              (bind (localXR localYR localZR) (`KismetMathLibrary.BreakVector` (`KismetMathLibrary.InverseTransformLocation` sourceR baseRPos)))
+              (bind railStartR (`KismetMathLibrary.TransformLocation` sourceR (`KismetMathLibrary.MakeVector` -53.0 localYR (+ localZR 63.0))))
+
+        (bind (sideBarRHit sideBarROk) (`KismetSystemLibrary.LineTraceSingle` :`Start` railStartR :`End` (+ railStartR (* towardR 154.0)) :`TraceChannel` "TraceTypeQuery1" :`bTraceComplex` false :`DrawDebugType` "None" :`bIgnoreSelf` true))
+        (bind (sideBarRBlock sideBarRInside sideBarRT sideBarRDist sideBarRPos sideBarRPoint sideBarRNorm sideBarRUp sideBarRMat sideBarRActor) (`GameplayStatics.BreakHitResult` sideBarRHit))
+              (if (and sideBarROk (not sideBarRInside) (`KismetSystemLibrary.IsValid` sideBarRActor) (> sideBarRDist 18.0) (< (`KismetMathLibrary.Dot_VectorVector` sideBarRUp towardR) -0.75))
+                (if (`Actor.ActorHasTag` sideBarRActor "BalconyGuard133")
+                  (bind firstR (+ (+ sideBarRPos (* towardR 3.0)) (0.0 0.0 37.9)))
+                  (bind nextR (+ firstR (* towardR 56.0)))
+                  (bind outR (+ (+ firstR (* towardR 114.0)) (0.0 0.0 -100.9)))
+
+        (bind (secondRHit secondROk) (`KismetSystemLibrary.LineTraceSingle` :`Start` (- (- nextR (* towardR 35.0)) (0.0 0.0 37.9)) :`End` (- (+ nextR (* towardR 35.0)) (0.0 0.0 37.9)) :`TraceChannel` "TraceTypeQuery1" :`bTraceComplex` false :`DrawDebugType` "None" :`bIgnoreSelf` true))
+        (bind (secondRBlock secondRInside secondRT secondRDist secondRPos secondRPoint secondRNorm secondRUp secondRMat secondRActor) (`GameplayStatics.BreakHitResult` secondRHit))
+
+        (bind (dstRHit dstROk) (`KismetSystemLibrary.LineTraceSingle` :`Start` (+ outR (0.0 0.0 14.0)) :`End` (- outR (0.0 0.0 9.0)) :`TraceChannel` "TraceTypeQuery1" :`bTraceComplex` false :`DrawDebugType` "None" :`bIgnoreSelf` true))
+        (bind (dstRBlock dstRInside dstRT dstRDist dstRPos dstRPoint dstRNorm dstRUp dstRMat dstRActor) (`GameplayStatics.BreakHitResult` dstRHit))
+                  (if (and dstROk secondROk (< (`KismetMathLibrary.Abs` (- secondRDist 32.0)) 6.0) (`KismetSystemLibrary.IsValid` dstRActor) (`KismetSystemLibrary.IsValid` secondRActor) (not dstRInside) (not secondRInside) (> (`KismetMathLibrary.Dot_VectorVector` dstRUp (0.0 0.0 1.0)) 0.93))
+                    (if (and (`Actor.ActorHasTag` dstRActor "BalconyDeck133") (`Actor.ActorHasTag` secondRActor "BalconyGuard133") (< (`KismetMathLibrary.Abs` (- dstRDist 14.0)) 4.0))
+                      (bind landingR (+ dstRPos (0.0 0.0 92.4)))
+                      (bind edgeWaitR (- (- firstR (* towardR 37.0)) (0.0 0.0 8.5)))
+                      (bind crownR (+ firstR (0.0 0.0 81.0)))
+                      (bind (arrivalR noStandR) (`KismetSystemLibrary.CapsuleTraceSingle` :`Start` landingR :`End` (+ landingR (0.0 0.0 5.0)) :`Radius` 34.6 :`HalfHeight` 88.0 :`TraceChannel` "TraceTypeQuery1" :`bTraceComplex` false :`DrawDebugType` "None" :`bIgnoreSelf` true))
+                      (bind (laneR noStepR) (`KismetSystemLibrary.CapsuleTraceSingle` :`Start` (+ baseRPos (0.0 0.0 92.4)) :`End` edgeWaitR :`Radius` 30.0 :`HalfHeight` 86.0 :`TraceChannel` "TraceTypeQuery1" :`bTraceComplex` false :`DrawDebugType` "None" :`bIgnoreSelf` true))
+                      (bind (headR noPassR) (`KismetSystemLibrary.CapsuleTraceSingle` :`Start` (- crownR (* towardR 35.0)) :`End` (+ crownR (* towardR 103.0)) :`Radius` 31.0 :`HalfHeight` 73.0 :`TraceChannel` "TraceTypeQuery1" :`bTraceComplex` false :`DrawDebugType` "None" :`bIgnoreSelf` true))
+                      (if (and (not noStandR) (not noStepR) (not noPassR))
+                        (bind (rollR pitchR yawR) (`KismetMathLibrary.BreakRotator` (`KismetMathLibrary.MakeRotFromX` towardR)))
+                        (set `self.BalconyCrossR` true) (set `self.Balcony133` true) (set `self.BalconyDrop133` false)
+                        (set `self.VaultEnd` landingR) (set `self.VaultEdge` firstR) (set `self.VaultFrom` pos)
+                        (set `self.MoveYaw` yawR) (set `self.HeadingSet` true)
+                        (set `self.VaultHeight` 100.9) (set `self.VaultT` 0.0) (set `self.VaultOver` true) (set `self.UseMode` 6)
+                        (`MovementComponent.StopMovementImmediately` (`Character.CharacterMovement` pawn))
+                        (`CharacterMovementComponent.DisableMovement` (`Character.CharacterMovement` pawn))
+                        (`Actor.SetActorEnableCollision` pawn false)
+                        (`KismetSystemLibrary.PrintString` "17R.Side.Transfer" false true)
+                        (`KismetSystemLibrary.PrintString` (`KismetStringLibrary.Conv_VectorToString` landingR) false true))))))
+              (if (not (`self.BalconyCrossR`)) (`KismetSystemLibrary.PrintString` "17R.Side.NoSafePath" false true)))))
+
+        (if (not (`self.HoldRailR`))
       (bind kneeStart (+ feet (0.0 0.0 35.0)))
       (bind railTest (+ kneeStart (* vForward reach132)))
 
@@ -4284,12 +4440,12 @@
             (`Actor.SetActorEnableCollision` pawn false)
             (`KismetSystemLibrary.PrintString` "Climb.Start" false true) (`KismetSystemLibrary.PrintString` (`KismetStringLibrary.Conv_VectorToString` lipTopLoc) false true) (`KismetSystemLibrary.PrintString` (`KismetStringLibrary.Conv_VectorToString` (`self.VaultEnd`)) false true)))
       (if (== (`self.UseMode`) 0) (set `self.Balcony133` false) (set `self.BalconyDrop133` false))
-      (if (and (== (`self.UseMode`) 0) (not canSprintLeap) (not flow135)) (`Character.Jump` pawn) (`KismetSystemLibrary.PrintString` "Climb.Jump" false true))))
+      (if (and (== (`self.UseMode`) 0) (not canSprintLeap) (not flow135)) (`Character.Jump` pawn) (`KismetSystemLibrary.PrintString` "Climb.Jump" false true)))))
  (if (== (`self.UseMode`) 6)
     (bind vHigh (> (`self.VaultHeight`) 168.0))
     (bind vaultSeconds133 (`KismetMathLibrary.SelectFloat` (`KismetMathLibrary.SelectFloat` (`KismetMathLibrary.Lerp` 1.88 1.58 (`self.VaultRun132`)) (`KismetMathLibrary.Lerp` 1.83 1.54 (`self.VaultRun132`)) (`self.VaultOver`)) (`KismetMathLibrary.SelectFloat` (`KismetMathLibrary.Lerp` 0.72 0.62 (`self.VaultRun132`)) (`KismetMathLibrary.Lerp` 1.02 0.88 (`self.VaultRun132`)) (`self.VaultOver`)) vHigh))
     (bind tallGuard133 (and (`self.Balcony133`) (> (`self.VaultHeight`) 278.0)))
-    (bind vTime (`KismetMathLibrary.SelectFloat` 1.31 (`KismetMathLibrary.SelectFloat` (`KismetMathLibrary.SelectFloat` 2.17 (`KismetMathLibrary.SelectFloat` 1.77 1.12 vHigh) tallGuard133) vaultSeconds133 (`self.Balcony133`)) (`self.BalconyDrop133`)))
+    (bind vTime (`KismetMathLibrary.SelectFloat` 2.13 (`KismetMathLibrary.SelectFloat` 1.31 (`KismetMathLibrary.SelectFloat` (`KismetMathLibrary.SelectFloat` 2.17 (`KismetMathLibrary.SelectFloat` 1.77 1.12 vHigh) tallGuard133) vaultSeconds133 (`self.Balcony133`)) (`self.BalconyDrop133`)) (`self.BalconyCrossR`)))
     (set `self.VaultT` (`KismetMathLibrary.FClamp` (+ (`self.VaultT`) (/ dt vTime)) 0.0 1.0))
     (bind vPhase (`KismetMathLibrary.FMax` 0.0 (`self.VaultT`)))
     (bind (homeX homeY homeZ) (`KismetMathLibrary.BreakVector` (`self.VaultFrom`)))
@@ -4319,6 +4475,14 @@
     (bind vTop (`KismetMathLibrary.Lerp` vLead dropZ (`KismetMathLibrary.SelectFloat` dropEase135 (* (`KismetMathLibrary.FClamp` (* (- vPhase 0.7300) 3.7593985) 0.0 1.0) (`KismetMathLibrary.FClamp` (* (- vPhase 0.7300) 3.7593985) 0.0 1.0) (- 3.0 (* 2.0 (`KismetMathLibrary.FClamp` (* (- vPhase 0.7300) 3.7593985) 0.0 1.0)))) (`self.VaultOver`))))
     (bind arcH (`KismetMathLibrary.SelectFloat` (+ (`KismetMathLibrary.Lerp` homeZ dropZ across) (* (`KismetMathLibrary.DegSin` (* 180.0 vPhase)) (`KismetMathLibrary.FMax` 29.0 (- (`self.VaultHeight`) 4.0)))) (`KismetMathLibrary.SelectFloat` vTop (`KismetMathLibrary.SelectFloat` (+ (`KismetMathLibrary.Lerp` homeZ dropZ across) (* (`KismetMathLibrary.DegSin` (* 180.0 vPhase)) (+ (`self.VaultHeight`) (`KismetMathLibrary.SelectFloat` -18.0 11.0 (`self.Balcony133`))))) (`KismetMathLibrary.Lerp` hop dropZ (* (`KismetMathLibrary.FClamp` (* (- vPhase 0.687) 3.2467532) 0.0 1.0) (`KismetMathLibrary.FClamp` (* (- vPhase 0.687) 3.2467532) 0.0 1.0) (- 3.0 (* 2.0 (`KismetMathLibrary.FClamp` (* (- vPhase 0.687) 3.2467532) 0.0 1.0))))) (`self.VaultOver`)) vHigh) (and (`self.Balcony133`) (not vHigh))))
 
+
+    (if (`self.BalconyCrossR`)
+      (bind approachR (`KismetMathLibrary.VLerp` (`self.VaultFrom`) (- (- (`self.VaultEdge`) (* normal134 37.0)) (0.0 0.0 8.5)) (* (`KismetMathLibrary.FClamp` (* (- vPhase 0.00000) 5.2631579) 0.0 1.0) (`KismetMathLibrary.FClamp` (* (- vPhase 0.00000) 5.2631579) 0.0 1.0) (- 3.0 (* 2.0 (`KismetMathLibrary.FClamp` (* (- vPhase 0.00000) 5.2631579) 0.0 1.0))))))
+      (bind passDistR (+ (+ (* 34.0 (* (`KismetMathLibrary.FClamp` (* (- vPhase 0.19000) 4.3478261) 0.0 1.0) (`KismetMathLibrary.FClamp` (* (- vPhase 0.19000) 4.3478261) 0.0 1.0) (- 3.0 (* 2.0 (`KismetMathLibrary.FClamp` (* (- vPhase 0.19000) 4.3478261) 0.0 1.0))))) (* 65.0 (* (`KismetMathLibrary.FClamp` (* (- vPhase 0.34000) 2.9850746) 0.0 1.0) (`KismetMathLibrary.FClamp` (* (- vPhase 0.34000) 2.9850746) 0.0 1.0) (- 3.0 (* 2.0 (`KismetMathLibrary.FClamp` (* (- vPhase 0.34000) 2.9850746) 0.0 1.0)))))) (* 52.0 (* (`KismetMathLibrary.FClamp` (* (- vPhase 0.64500) 3.5587189) 0.0 1.0) (`KismetMathLibrary.FClamp` (* (- vPhase 0.64500) 3.5587189) 0.0 1.0) (- 3.0 (* 2.0 (`KismetMathLibrary.FClamp` (* (- vPhase 0.64500) 3.5587189) 0.0 1.0)))))))
+      (bind raiseR (* 77.0 (* (`KismetMathLibrary.FClamp` (* (- vPhase 0.19000) 3.4482759) 0.0 1.0) (`KismetMathLibrary.FClamp` (* (- vPhase 0.19000) 3.4482759) 0.0 1.0) (- 3.0 (* 2.0 (`KismetMathLibrary.FClamp` (* (- vPhase 0.19000) 3.4482759) 0.0 1.0)))) (- 1.0 (* (`KismetMathLibrary.FClamp` (* (- vPhase 0.62900) 3.3333333) 0.0 1.0) (`KismetMathLibrary.FClamp` (* (- vPhase 0.62900) 3.3333333) 0.0 1.0) (- 3.0 (* 2.0 (`KismetMathLibrary.FClamp` (* (- vPhase 0.62900) 3.3333333) 0.0 1.0)))))))
+      (bind stepAcrossR (+ (+ approachR (* normal134 passDistR)) (`KismetMathLibrary.MakeVector` 0.0 0.0 raiseR)))
+      (`Actor.K2_SetActorLocation` pawn (`KismetMathLibrary.VLerp` stepAcrossR (`self.VaultEnd`) (* (`KismetMathLibrary.FClamp` (* (- vPhase 0.91000) 11.1111111) 0.0 1.0) (`KismetMathLibrary.FClamp` (* (- vPhase 0.91000) 11.1111111) 0.0 1.0) (- 3.0 (* 2.0 (`KismetMathLibrary.FClamp` (* (- vPhase 0.91000) 11.1111111) 0.0 1.0))))) false true)
+      (else
     (if (`self.BalconyDrop133`)
         (bind toBarQ (`KismetMathLibrary.VLerp` (`self.VaultFrom`) (- (- (`self.VaultEdge`) (* normal134 32.0)) (0.0 0.0 12.0)) (* (`KismetMathLibrary.FClamp` (* (- vPhase 0.00000) 5.1282051) 0.0 1.0) (`KismetMathLibrary.FClamp` (* (- vPhase 0.00000) 5.1282051) 0.0 1.0) (- 3.0 (* 2.0 (`KismetMathLibrary.FClamp` (* (- vPhase 0.00000) 5.1282051) 0.0 1.0))))))
         (bind braceQ (`KismetMathLibrary.VLerp` toBarQ (+ (- (`self.VaultEdge`) (* normal134 6.0)) (0.0 0.0 46.0)) (* (`KismetMathLibrary.FClamp` (* (- vPhase 0.20500) 3.3783784) 0.0 1.0) (`KismetMathLibrary.FClamp` (* (- vPhase 0.20500) 3.3783784) 0.0 1.0) (- 3.0 (* 2.0 (`KismetMathLibrary.FClamp` (* (- vPhase 0.20500) 3.3783784) 0.0 1.0))))))
@@ -4327,7 +4491,7 @@
         (bind (goXQ goYQ goZQ) (`KismetMathLibrary.BreakVector` (`KismetMathLibrary.VLerp` passQ (`self.VaultEnd`) (* (`KismetMathLibrary.FClamp` (* (- vPhase 0.60700) 2.5445293) 0.0 1.0) (`KismetMathLibrary.FClamp` (* (- vPhase 0.60700) 2.5445293) 0.0 1.0) (- 3.0 (* 2.0 (`KismetMathLibrary.FClamp` (* (- vPhase 0.60700) 2.5445293) 0.0 1.0)))))))
         (bind (_, __ baseZQ) (`KismetMathLibrary.BreakVector` passQ))
         (`Actor.K2_SetActorLocation` pawn (`KismetMathLibrary.MakeVector` goXQ goYQ (`KismetMathLibrary.Lerp` baseZQ dropZ (* gravQ gravQ))) false true)
-        (else (`Actor.K2_SetActorLocation` pawn (`KismetMathLibrary.MakeVector` arcX arcY arcH) false true)))
+        (else (`Actor.K2_SetActorLocation` pawn (`KismetMathLibrary.MakeVector` arcX arcY arcH) false true)))))
 
     (if (>= (`self.VaultT`) 1.0)
          (set `self.Drop134` (`KismetMathLibrary.SelectFloat` (`KismetMathLibrary.SelectFloat` 0.52 0.87 (`self.VaultOver`)) 0.32 (`self.Balcony133`)))
@@ -4337,6 +4501,7 @@
  (`CharacterMovementComponent.SetMovementMode` (`Character.CharacterMovement` pawn) "MOVE_Walking" 0)
  (set `self.UseMode` 0)
          (if (`self.BalconyDrop133`) (`CharacterMovementComponent.SetMovementMode` (`Character.CharacterMovement` pawn) "MOVE_Falling" 0) (`KismetSystemLibrary.PrintString` "Balcony133.Free" false true))
+     (set `self.BalconyCrossR` false) (set `self.HoldRailR` false)
          (set `self.Balcony133` false) (set `self.BalconyDrop133` false) (set `self.VaultT` 0.0) (set `self.VaultHeight` 0.0) (`KismetSystemLibrary.PrintString` "Climb.Land" false true) (`GameplayStatics.PlaySound2D` "/Game/Sound/FootL132.FootL132" (* (`self.Gain134`) 0.33) (`KismetMathLibrary.RandomFloatInRange` 0.8508 0.9274))))
 
  (bind inCar (and (>= (`self.UseMode`) 2) (<= (`self.UseMode`) 4)))
@@ -4588,16 +4753,16 @@
         (`Actor.K2_SetActorRotation` (`self.BendingRail`) (`KismetMathLibrary.MakeRotator` 0.0 railPitch 0.0) true))
     (if (>= railAge 0.365) (set `self.RailBending` false)))
 
- (if (`self.PedDown`)
-    (bind ageImpact (- now (`self.PedHitAt`)))
-    (set `self.PedStagger` (* (* (`KismetMathLibrary.FClamp` (* (- ageImpact 0.0) 2.8571429) 0.0 1.0) (`KismetMathLibrary.FClamp` (* (- ageImpact 0.0) 2.8571429) 0.0 1.0) (- 3.0 (* 2.0 (`KismetMathLibrary.FClamp` (* (- ageImpact 0.0) 2.8571429) 0.0 1.0)))) (- 1.0 (* (`KismetMathLibrary.FClamp` (* (- ageImpact 1.68) 0.7352941) 0.0 1.0) (`KismetMathLibrary.FClamp` (* (- ageImpact 1.68) 0.7352941) 0.0 1.0) (- 3.0 (* 2.0 (`KismetMathLibrary.FClamp` (* (- ageImpact 1.68) 0.7352941) 0.0 1.0)))))))
-    (bind victimOrigin (`KismetMathLibrary.MakeVector` 368.2 626.0 96.85))
-    (bind knocked (+ (+ victimOrigin (* (`self.PedDirection`) (* (`self.PedStagger`) 29.0))) (`KismetMathLibrary.MakeVector` 0.0 0.0 (* -45.0 (`self.PedStagger`)))))
-    (`Actor.K2_SetActorLocationAndRotation` (`self.Viktor`) knocked (`KismetMathLibrary.MakeRotator` 0.0 (* 9.0 (`self.PedStagger`)) 129.0) false true)
-    (if (> ageImpact 3.06)
-        (set `self.PedDown` false)
-        (set `self.PedStagger` 0.0)
-        (`KismetSystemLibrary.PrintString` "Car.Recovered" false true)))
+
+
+
+
+
+
+
+
+
+
  (`Actor.SetActorHiddenInGame` (`self.WheelGrips`) true)
  (if (and (`self.Cabin`) (!= (`self.GlovelessVest132`) (`self.LightVest`)))
     (set `self.GlovelessVest132` (`self.LightVest`))
@@ -5057,11 +5222,11 @@
                (set `self.RailBending` true)
                (`GameplayStatics.PlaySound2D` "/Game/Sound/Clunk.Clunk" (* (`self.Gain134`) 0.7) 0.67)
                (`KismetSystemLibrary.PrintString` "Car.Rail" false true))
-           (if (`Actor.ActorHasTag` struck "Pedestrian")
-              (set `self.PedDown` true)
-              (set `self.PedHitAt` now)
-              (set `self.PedDirection` carDir)
-              (`KismetSystemLibrary.PrintString` "Car.Pedestrian" false true)))
+)
+
+
+
+
 
         (set `self.ImpactStamp` now)
         (set `self.ImpactForce` (`KismetMathLibrary.FClamp` (* severity 0.00125) 0.09 1.0))
@@ -5476,7 +5641,7 @@
        (set `self.EntryTime` (+ (`self.EntryTime`) dt))
        (bind entering (== (`self.UseMode`) 2))
        (bind acrossConsole (and (not entering) (< (`self.EntrySide`) 0.0)))
-       (bind phase (`KismetMathLibrary.FClamp` (/ (`self.EntryTime`) (`KismetMathLibrary.SelectFloat` 2.36 2.18 acrossConsole)) 0.0 1.0))
+       (bind phase (`KismetMathLibrary.FClamp` (/ (`self.EntryTime`) (`KismetMathLibrary.SelectFloat` 2.39 2.26 acrossConsole)) 0.0 1.0))
        (set `self.BoardT` (`KismetMathLibrary.SelectFloat` phase (- 1.0 phase) entering))
        (bind pose (`KismetMathLibrary.FMax` 0.0 (`self.BoardT`)))
        (bind driverSide (> (`self.EntrySide`) 0.0))
@@ -5687,15 +5852,15 @@
      (bind boom (`KismetMathLibrary.SelectFloat` -145.0 (`KismetMathLibrary.SelectFloat` -197.0 -328.0 (`self.ShowMan`)) indoors))
      (set `self.CameraAim` (+ (+ neck (* trailing 720.0)) (* lateral shoulder)))
      (set `self.CameraPos` (+ (+ neck (* trailing boom)) (* lateral shoulder)))
-     (bind giving (== (`self.ReachKey`) 7))
-     (bind approaching (and (== (`self.Focus`) 7) (< (`KismetMathLibrary.VSizeXY` (`Actor.GetVelocity` pawn)) 50.0)))
-     (set `self.ExchangeView` (`KismetMathLibrary.FInterpTo` (`self.ExchangeView`) (`KismetMathLibrary.SelectFloat` 1.0 0.0 (or giving approaching)) dt (`KismetMathLibrary.SelectFloat` 6.7 2.7 (or giving approaching))))
-     (if (> (`self.ExchangeView`) 0.006)
-        (bind pair (`KismetMathLibrary.VLerp` neck (368.2 626.0 157.0) 0.494))
-        (bind rightLine (`KismetMathLibrary.GetRightVector` (`KismetMathLibrary.FindLookAtRotation` neck pair)))
-        (bind sideView (+ (+ pair (* rightLine 201.0)) (- neck pair)))
-        (set `self.CameraPos` (`KismetMathLibrary.VLerp` (`self.CameraPos`) (+ sideView (0.0 0.0 28.0)) (`self.ExchangeView`)))
-        (set `self.CameraAim` (`KismetMathLibrary.VLerp` (`self.CameraAim`) (- pair (0.0 0.0 27.0)) (`self.ExchangeView`)))))
+)
+
+
+
+
+
+
+
+
  (if (and (not (`self.Cabin`)) (not (or (`self.Threading`) (or (`self.Changing`) (`self.Practice`)))))
      (bind aimFrom (`KismetMathLibrary.SelectVector` neck (+ (`Actor.K2_GetActorLocation` (`self.Saloon`)) (0.0 0.0 189.0)) behind))
      (bind pivot (`KismetMathLibrary.SelectVector` (+ (`self.SeatPoint`) (0.0 0.0 27.0)) aimFrom (or (== (`self.UseMode`) 1) (== (`self.UseMode`) 5))))
@@ -5705,6 +5870,21 @@
         (bind (hitCam startInside tCam dCam pCam nCam) (`GameplayStatics.BreakHitResult` camHit))
         (bind shortArm (`KismetMathLibrary.VLerp` pivot (`self.CameraPos`) (`KismetMathLibrary.FMax` 0.0 (- tCam 0.012))))
         (set `self.CameraPos` shortArm)
+        (if (and behind (!= (`self.AutoMode`) 9) (< (`KismetMathLibrary.VSizeXY` (- shortArm pos)) 98.0))
+           (bind squeezeR (`KismetMathLibrary.FClamp` (/ (- 98.0 (`KismetMathLibrary.VSizeXY` (- shortArm pos))) 59.0) 0.0 1.0))
+           (bind easedR (* squeezeR (* squeezeR (- 3.0 (* 2.0 squeezeR)))))
+           (bind highR (+ shortArm (`KismetMathLibrary.MakeVector` 0.0 0.0 (* 139.0 easedR))))
+           (bind (liftHitR liftBlockedR) (`KismetSystemLibrary.SphereTraceSingle` :`Start` shortArm :`End` highR :`Radius` 9.0 :`TraceChannel` "TraceTypeQuery1" :`bTraceComplex` false :`DrawDebugType` "None" :`bIgnoreSelf` true))
+           (bind (liftOkR liftInR liftTR) (`GameplayStatics.BreakHitResult` liftHitR))
+           (bind liftedR (`KismetMathLibrary.VLerp` shortArm highR (`KismetMathLibrary.SelectFloat` (`KismetMathLibrary.FMax` 0.0 (- liftTR 0.019)) 1.0 liftBlockedR)))
+           (set `self.CameraPos` liftedR)
+           (if (< (`KismetMathLibrary.Vector_Distance` liftedR neck) 57.0)
+               (bind wingR (+ liftedR (* lateral 72.0)))
+               (bind (sideHitR sideBlockedR) (`KismetSystemLibrary.SphereTraceSingle` :`Start` liftedR :`End` wingR :`Radius` 9.0 :`TraceChannel` "TraceTypeQuery1" :`bTraceComplex` false :`DrawDebugType` "None" :`bIgnoreSelf` true))
+               (bind (sideOkR sideInR sideTR) (`GameplayStatics.BreakHitResult` sideHitR))
+               (set `self.CameraPos` (`KismetMathLibrary.VLerp` liftedR wingR (`KismetMathLibrary.SelectFloat` (`KismetMathLibrary.FMax` 0.0 (- sideTR 0.024)) 1.0 sideBlockedR))))
+           (bind aimHighR (+ (- neck (0.0 0.0 32.0)) (* (`KismetMathLibrary.GetForwardVector` (`KismetMathLibrary.MakeRotator` 0.0 0.0 headYaw)) 29.0)))
+           (set `self.CameraAim` (`KismetMathLibrary.VLerp` (`self.CameraAim`) aimHighR easedR)))
         (if (== (`self.UseMode`) 3)
            (bind carArmLift (`KismetMathLibrary.FClamp` (/ (- 430.0 (`KismetMathLibrary.VSizeXY` (- (`self.CameraPos`) pivot))) 330.0) 0.0 1.0))
            (if (> carArmLift 0.0)
@@ -5845,30 +6025,33 @@
 
  (if (and (and (or (`PlayerController.WasInputKeyJustPressed` pc (`self.BindJ134`)) (`self.TryVest`)) behind) (and (== (`self.ReachKey`) 0) (not (or (`self.Kit`) (or (`self.Threading`) (or (`self.Practice`) (`self.Changing`)))))))
     (set `self.TryVest` false)
-    (`Actor.SetActorHiddenInGame` (`self.Denis`) true)
+    (`Actor.SetActorHiddenInGame` (`self.Ivan`) true)
     (set `self.LightVest` (not (`self.LightVest`)))
-    (if (`self.LightVest`) (set `self.Denis` (`self.Vest`)) (else (set `self.Denis` (`self.JacketHero`))))
-    (set `self.BodyRig` (`Actor.GetComponentByClass` :`self` (`self.Denis`) :`ComponentClass` "/Script/Engine.PoseableMeshComponent"))
+    (if (`self.LightVest`) (set `self.Ivan` (`self.Vest`)) (else (set `self.Ivan` (`self.JacketHero`))))
+    (set `self.BodyRig` (`Actor.GetComponentByClass` :`self` (`self.Ivan`) :`ComponentClass` "/Script/Engine.PoseableMeshComponent"))
     (set `self.VisibleBody` false))
- (bind crowded (and (and behind (!= (`self.AutoMode`) 9)) (!= (`self.AutoMode`) 141) (!= (`self.AutoMode`) 142)))
- (bind camDistance (`KismetMathLibrary.VSizeXY` (- (`self.CameraPos`) pos)))
- (bind hideAt (`KismetMathLibrary.SelectFloat` 59.0 45.0 (`self.TightCam`)))
- (bind hideBody (and crowded (< camDistance hideAt)))
- (bind needBody (or (`self.Cabin`) (not (`self.Cabin`))))
- (if (or (!= hideBody (`self.TightCam`)) (!= needBody (`self.VisibleBody`)))
-    (set `self.TightCam` hideBody)
-    (set `self.VisibleBody` needBody)
-    (`Actor.SetActorHiddenInGame` (`self.Denis`) (and (not (`self.Cabin`)) (`self.TightCam`))))
+ (if (or (`self.TightCam`) (not (`self.VisibleBody`)))
+    (set `self.TightCam` false)
+    (set `self.VisibleBody` true)
+    (`Actor.SetActorHiddenInGame` (`self.Ivan`) false))
+
+
+
+
+
+
+
+
  (bind airCycle16 (+ (* now 83.7) (* 10.1 (`KismetMathLibrary.DegSin` (* now 27.1)))))
  (bind breath (+ (* 0.91 (`KismetMathLibrary.DegSin` airCycle16)) (* 0.104 (`KismetMathLibrary.DegSin` (* 2.0 airCycle16)))))
- (bind touching (`KismetMathLibrary.SelectFloat` (`self.ReachT`) 0.0 (== (`self.ReachKey`) 7)))
 
-    (bind ownAnchor (`KismetMathLibrary.TransformLocation` (`Actor.GetTransform` (`self.Denis`)) (0.0 21.1 44.7)))
-    (bind peerAnchor (`KismetMathLibrary.TransformLocation` (`Actor.GetTransform` (`self.Viktor`)) (0.0 21.1 44.7)))
-    (bind midway (- (`KismetMathLibrary.VLerp` ownAnchor peerAnchor 0.505) (0.0 0.0 12.0)))
-    (bind passLine (`KismetMathLibrary.GetDirectionUnitVector` ownAnchor peerAnchor))
-    (bind givePoint (- midway (* passLine 1.34)))
-    (bind takePoint (+ midway (* passLine 1.34)))
+
+
+
+
+
+
+
 
  (if (`self.VisibleBody`)
 
@@ -6105,8 +6288,8 @@
     (bind resting (* atRest (`self.SitRatio`)))
     (bind brace (* atRest (`KismetMathLibrary.DegSin` (* 180.0 (`self.SitRatio`)))))
     (bind reaching (`KismetMathLibrary.FMax` (`self.ReachT`) carReach))
-    (set `self.CarryPose` (`KismetMathLibrary.FInterpTo` (`self.CarryPose`) (`KismetMathLibrary.SelectFloat` 1.0 0.0 (and (`self.Holding`) (and behind (not (`self.Kit`))))) dt 8.0))
     (bind holdItem (`self.CarryPose`))
+
     (if behind
 
     (if (and (== (`self.UseMode`) 0) (`NavMovementComponent.IsMovingOnGround` (`Character.CharacterMovement` pawn)))
@@ -6196,7 +6379,7 @@
     (set `self.BodyPos` (+ (`self.BodyPos`) (`KismetMathLibrary.RotateAngleAxis` (`KismetMathLibrary.MakeVector` dbxStep dbxSlip (- dbxLevel 95.35)) (`self.MoveYaw`) (0.0 0.0 1.0))))
     (set `self.PelvisYaw` (+ (`self.MoveYaw`) dbxPivot))
     (set `self.Lean` dbxTilt)
-    (`Actor.K2_SetActorLocationAndRotation` (`self.Denis`) (`self.BodyPos`) (`KismetMathLibrary.MakeRotator` 0.0 0.0 (`self.PelvisYaw`)) false true)
+    (`Actor.K2_SetActorLocationAndRotation` (`self.Ivan`) (`self.BodyPos`) (`KismetMathLibrary.MakeRotator` 0.0 0.0 (`self.PelvisYaw`)) false true)
     (`PoseableMeshComponent.SetBoneRotationByName` (`self.BodyRig`) "Spine" (`KismetMathLibrary.MakeRotator` (* 0.48 dbxRoll) (* 0.53 dbxTilt) (* 0.46 dbxTwist)) "ComponentSpace")
 
     (`PoseableMeshComponent.SetBoneRotationByName` (`self.BodyRig`) "Chest" (`KismetMathLibrary.MakeRotator` dbxRoll dbxTilt dbxTwist) "ComponentSpace")
@@ -6215,13 +6398,13 @@
     (bind dbxLatch133 (* (* (`KismetMathLibrary.FClamp` (* (- dbxDress 0.215) 2.5839793) 0.0 1.0) (`KismetMathLibrary.FClamp` (* (- dbxDress 0.215) 2.5839793) 0.0 1.0) (- 3.0 (* 2.0 (`KismetMathLibrary.FClamp` (* (- dbxDress 0.215) 2.5839793) 0.0 1.0)))) (- 1.0 (* (`KismetMathLibrary.FClamp` (* (- dbxDress 2.24) 3.2154341) 0.0 1.0) (`KismetMathLibrary.FClamp` (* (- dbxDress 2.24) 3.2154341) 0.0 1.0) (- 3.0 (* 2.0 (`KismetMathLibrary.FClamp` (* (- dbxDress 2.24) 3.2154341) 0.0 1.0)))))))
     (bind dbxWrist133 (`KismetMathLibrary.Lerp` dbxFore 24.4 dbxLatch133))
     (bind dbxYaw133 (- (+ -24.0 (* 55.0 (`self.LockerSweep133`))) dbxPivot))
-    (bind dbxHandle133 (`KismetMathLibrary.InverseTransformLocation` (`Actor.GetTransform` (`self.Denis`)) (`self.LockerAim133`)))
+    (bind dbxHandle133 (`KismetMathLibrary.InverseTransformLocation` (`Actor.GetTransform` (`self.Ivan`)) (`self.LockerAim133`)))
     (bind dbxPull133 (- dbxHandle133 (`KismetMathLibrary.RotateAngleAxis` (`KismetMathLibrary.MakeVector` 9.85 -3.25 -0.55) dbxYaw133 (0.0 0.0 1.0))))
     (bind dbxGrip133 (`KismetMathLibrary.MakeRotator` 0.0 76.0 dbxYaw133))
 
     (if (and (`self.Changing`) (`self.Kit`))
         (bind bundle133 (`KismetMathLibrary.MakeVector` 17.8 -26.8 (+ 25.1 (* 0.47 breath))))
-        (`Actor.K2_SetActorLocationAndRotation` (`self.LockerPair133`) (`KismetMathLibrary.TransformLocation` (`Actor.GetTransform` (`self.Denis`)) bundle133)
+        (`Actor.K2_SetActorLocationAndRotation` (`self.LockerPair133`) (`KismetMathLibrary.TransformLocation` (`Actor.GetTransform` (`self.Ivan`)) bundle133)
            (`KismetMathLibrary.MakeRotator` 6.5 9.0 (+ (`self.PelvisYaw`) 7.0)) false true))
     (bind dbxLToe (* dbxStand 0.0))
     (bind dbxLShoe (+ (* 9.69 (`KismetMathLibrary.DegCos` dbxLToe)) (* 18.3 (`KismetMathLibrary.DegSin` dbxLToe))))
@@ -6251,7 +6434,7 @@
     (bind dbxLGathered (`KismetMathLibrary.SelectVector` (`KismetMathLibrary.MakeVector` 24.0 -21.4 (+ 8.5 (* 0.47 breath))) (`KismetMathLibrary.VLerp` (`KismetMathLibrary.RotateAngleAxis` (`KismetMathLibrary.MakeVector` (- 8.0 dbxStep) (- -26.7 dbxSlip) (- (`KismetMathLibrary.SelectFloat` 76.0 79.1 (`self.Kit`)) dbxLevel)) (* -1.0 dbxPivot) (0.0 0.0 1.0)) (`KismetMathLibrary.RotateAngleAxis` (`KismetMathLibrary.MakeVector` (- 14.1 dbxStep) (- -19.2 dbxSlip) (- (+ 95.6 (* 5.2 dbxPull)) dbxLevel)) (* -1.0 dbxPivot) (0.0 0.0 1.0)) dbxLGather) (and (`self.Kit`) (`self.Changing`))))
     (bind dbxLSupport (+ (`KismetMathLibrary.VLerp` (`KismetMathLibrary.RotateAngleAxis` (`KismetMathLibrary.MakeVector` (- (+ dbxStep 8.0 (* 29.0 dbxDuck)) dbxStep) (- -27.9 dbxSlip) (- (+ 78.0 (* -7.0 dbxDuck)) dbxLevel)) (* -1.0 dbxPivot) (0.0 0.0 1.0)) (`KismetMathLibrary.RotateAngleAxis` (`KismetMathLibrary.MakeVector` (- -0.2 dbxStep) (- -36.0 dbxSlip) (- 53.7 dbxLevel)) (* -1.0 dbxPivot) (0.0 0.0 1.0)) dbxBrace) (`KismetMathLibrary.MakeVector` 0.0 (* 0.0 dbxUnhook) 0.0)))
     (bind dbxLGoal (`KismetMathLibrary.SelectVector` dbxLSupport (`KismetMathLibrary.VLerp` dbxLGathered dbxLGuard dbxStand) (`self.Threading`)))
-    (bind dbxLBase (`KismetMathLibrary.InverseTransformLocation` (`Actor.GetTransform` (`self.Denis`)) (`PoseableMeshComponent.GetBoneLocationByName` (`self.BodyRig`) "ShoulderL" "WorldSpace")))
+    (bind dbxLBase (`KismetMathLibrary.InverseTransformLocation` (`Actor.GetTransform` (`self.Ivan`)) (`PoseableMeshComponent.GetBoneLocationByName` (`self.BodyRig`) "ShoulderL" "WorldSpace")))
     (bind dbxLPole (`KismetMathLibrary.MakeVector` -0.31 (* -1.0 (+ 0.34 (* 0.13 dbxLExtend) (* 1.5 dbxHook dbxLExtend) (* 0.0 dbxUnhook))) -1.0))
     (bind dbxCradle133 (`KismetMathLibrary.SelectVector` (-0.52 -1.02 -0.78) dbxLPole (and (`self.Changing`) (`self.Kit`))))
     (bind dbxLArmAxis (`KismetMathLibrary.GetDirectionUnitVector` dbxLBase dbxLGoal))
@@ -6320,7 +6503,7 @@
     (bind dbxRGathered (`KismetMathLibrary.VLerp` (`KismetMathLibrary.RotateAngleAxis` (`KismetMathLibrary.MakeVector` (- 8.0 dbxStep) (- 26.7 dbxSlip) (- (`KismetMathLibrary.SelectFloat` 76.0 79.1 (`self.Kit`)) dbxLevel)) (* -1.0 dbxPivot) (0.0 0.0 1.0)) dbxPull133 dbxLatch133))
     (bind dbxRSupport (+ (`KismetMathLibrary.VLerp` (`KismetMathLibrary.RotateAngleAxis` (`KismetMathLibrary.MakeVector` (- (+ dbxStep 8.0 (* 29.0 dbxDuck)) dbxStep) (- 27.9 dbxSlip) (- (+ 78.0 (* -7.0 dbxDuck)) dbxLevel)) (* -1.0 dbxPivot) (0.0 0.0 1.0)) (`KismetMathLibrary.RotateAngleAxis` (`KismetMathLibrary.MakeVector` (- -0.2 dbxStep) (- 29.0 dbxSlip) (- 133.5 dbxLevel)) (* -1.0 dbxPivot) (0.0 0.0 1.0)) dbxPush) (`KismetMathLibrary.MakeVector` 0.0 (* 16.8 dbxUnhook) 0.0)))
     (bind dbxRGoal (`KismetMathLibrary.SelectVector` dbxRSupport (`KismetMathLibrary.VLerp` dbxRGathered dbxRGuard dbxStand) (`self.Threading`)))
-    (bind dbxRBase (`KismetMathLibrary.InverseTransformLocation` (`Actor.GetTransform` (`self.Denis`)) (`PoseableMeshComponent.GetBoneLocationByName` (`self.BodyRig`) "ShoulderR" "WorldSpace")))
+    (bind dbxRBase (`KismetMathLibrary.InverseTransformLocation` (`Actor.GetTransform` (`self.Ivan`)) (`PoseableMeshComponent.GetBoneLocationByName` (`self.BodyRig`) "ShoulderR" "WorldSpace")))
     (bind dbxRPole (`KismetMathLibrary.MakeVector` -0.31 (* 1.0 (+ 0.34 (* 0.13 dbxRExtend) (* 1.5 dbxHook dbxRExtend) (* -0.75 dbxUnhook))) -1.0))
     (bind dbxRArmAxis (`KismetMathLibrary.GetDirectionUnitVector` dbxRBase dbxRGoal))
     (bind dbxRArmDist (`KismetMathLibrary.FClamp` (`KismetMathLibrary.Vector_Distance` dbxRBase dbxRGoal) 23.7 (+ dbxWrist133 29.2 -0.07)))
@@ -6361,11 +6544,11 @@
 
 
     (if (and (`self.LockerReview133`) (> dbxLatch133 0.999))
-       (bind wrist133 (`KismetMathLibrary.InverseTransformLocation` (`Actor.GetTransform` (`self.Denis`)) (`PoseableMeshComponent.GetBoneLocationByName` (`self.BodyRig`) "PalmR" "WorldSpace")))
+       (bind wrist133 (`KismetMathLibrary.InverseTransformLocation` (`Actor.GetTransform` (`self.Ivan`)) (`PoseableMeshComponent.GetBoneLocationByName` (`self.BodyRig`) "PalmR" "WorldSpace")))
        (`KismetSystemLibrary.PrintString` "Locker133.ErrorCm" false true)
        (`KismetSystemLibrary.PrintString` (`KismetStringLibrary.Conv_VectorToString` (`KismetMathLibrary.MakeVector` (`self.DressTime`) (`self.LockerSweep133`) (`KismetMathLibrary.Vector_Distance` wrist133 dbxPull133))) false true))
        (else
-          (`Actor.K2_SetActorLocationAndRotation` (`self.Denis`) (`self.BodyPos`) (`KismetMathLibrary.MakeRotator` 0.0 0.0 (`self.PelvisYaw`)) false true)
+          (`Actor.K2_SetActorLocationAndRotation` (`self.Ivan`) (`self.BodyPos`) (`KismetMathLibrary.MakeRotator` 0.0 0.0 (`self.PelvisYaw`)) false true)
 
     (if (== (`self.UseMode`) 10)
         (set `self.Lean` (* -1.0 (`self.ServiceLean132`)))
@@ -6438,13 +6621,13 @@
     (bind otherWheelWeight (`KismetMathLibrary.SelectFloat` (* (`KismetMathLibrary.FClamp` (* (- seatPhase 0.39) 4.5454545) 0.0 1.0) (`KismetMathLibrary.FClamp` (* (- seatPhase 0.39) 4.5454545) 0.0 1.0) (- 3.0 (* 2.0 (`KismetMathLibrary.FClamp` (* (- seatPhase 0.39) 4.5454545) 0.0 1.0)))) (* (`KismetMathLibrary.FClamp` (* (- seatPhase 0.812) 6.0975610) 0.0 1.0) (`KismetMathLibrary.FClamp` (* (- seatPhase 0.812) 6.0975610) 0.0 1.0) (- 3.0 (* 2.0 (`KismetMathLibrary.FClamp` (* (- seatPhase 0.812) 6.0975610) 0.0 1.0)))) leftSide))
 
     (bind slabStart133 (`KismetMathLibrary.SelectFloat` (* 100.9 (- 1.0 (* (`KismetMathLibrary.FClamp` (* (- vClimb 0.276) 5.2910053) 0.0 1.0) (`KismetMathLibrary.FClamp` (* (- vClimb 0.276) 5.2910053) 0.0 1.0) (- 3.0 (* 2.0 (`KismetMathLibrary.FClamp` (* (- vClimb 0.276) 5.2910053) 0.0 1.0)))))) 0.0 (and (`self.Balcony133`) (> (`self.VaultHeight`) 278.0))))
-    (bind edgeGoal (`KismetMathLibrary.InverseTransformLocation` (`Actor.GetTransform` (`self.Denis`)) (- (`self.VaultEdge`) (`KismetMathLibrary.MakeVector` 0.0 0.0 slabStart133))))
+    (bind edgeGoal (`KismetMathLibrary.InverseTransformLocation` (`Actor.GetTransform` (`self.Ivan`)) (- (`self.VaultEdge`) (`KismetMathLibrary.MakeVector` 0.0 0.0 slabStart133))))
     (bind (rimForward132 rimSide132 rimUp132) (`KismetMathLibrary.BreakVector` edgeGoal))
-    (bind itemTarget (`KismetMathLibrary.SelectVector` givePoint (- (`self.HandAim`) (0.0 0.0 3.3)) (== (`self.ReachKey`) 7)))
+    (bind itemTarget (- (`self.HandAim`) (0.0 0.0 3.3)))
 
     (bind manFrom (`PoseableMeshComponent.GetBoneLocationByName` (`self.BodyRig`) "ShoulderR" "WorldSpace"))
-    (bind manTip (`KismetMathLibrary.InverseTransformLocation` (`Actor.GetTransform` (`self.Denis`)) itemTarget))
-    (bind manBase (`KismetMathLibrary.InverseTransformLocation` (`Actor.GetTransform` (`self.Denis`)) manFrom))
+    (bind manTip (`KismetMathLibrary.InverseTransformLocation` (`Actor.GetTransform` (`self.Ivan`)) itemTarget))
+    (bind manBase (`KismetMathLibrary.InverseTransformLocation` (`Actor.GetTransform` (`self.Ivan`)) manFrom))
     (bind manD (`KismetMathLibrary.FClamp` (`KismetMathLibrary.Vector_Distance` manTip manBase) 28.0 62.55))
     (bind (roman pitchman yawman) (`KismetMathLibrary.BreakRotator` (`KismetMathLibrary.FindLookAtRotation` manBase manTip)))
     (bind manElbow (`KismetMathLibrary.DegAcos` (`KismetMathLibrary.FClamp` (/ (- (* manD manD) 1974.89) 1956.4) -0.78 0.991)))
@@ -6525,7 +6708,7 @@
     (bind outsideL (`KismetMathLibrary.SelectFloat` outsideWeight 0.0 nearArmL))
     (bind insideL (`KismetMathLibrary.SelectFloat` insideWeight 0.0 nearArmL))
     (bind wheelL (`KismetMathLibrary.SelectFloat` nearWheelWeight otherWheelWeight nearArmL))
-    (bind ownerL (`Actor.GetTransform` (`self.Denis`)))
+    (bind ownerL (`Actor.GetTransform` (`self.Ivan`)))
     (bind rimPointL (`KismetMathLibrary.TransformLocation` (`Actor.GetTransform` (`self.HandWheel`)) (-4.1668 19.1602 5.1957)))
     (bind palmUpL (`KismetMathLibrary.Lerp` 7.0 49.0 (`self.SitRatio`)))
     (bind tuckedL (`KismetMathLibrary.MakeVector` (+ 9.0 (* 26.0 (`self.SitRatio`)) (* 10.0 duck)) -26.4 (+ -16.0 (* 32.0 (`self.SitRatio`)) (* 23.0 duck))))
@@ -6702,14 +6885,14 @@
     (bind armBankR (+ (* -1.0 (+ (`KismetMathLibrary.SelectFloat` 9.3 4.7 (`self.Kit`)) (* 1.38 (`self.ArmDrive`)) (* 0.75 (`self.RunArms`)) (* (`KismetMathLibrary.Lerp` -1.2 -2.85 (`self.RunArms`)) swingArmR) (* 11.05 (`self.JumpT`)) (* 3.28 side16 (`self.ArmDrive`)) (* 3.05 sink134) (* 2.24 absTurn16) (* 5.8 vaultShape))) (* -9.0 low134)))
     (bind inwardR (+ (* -1.0 (+ (* 3.08 (`self.ArmDrive`)) (* 5.72 (`self.RunArms`)))) (* -1.25 low134)))
     (bind armSweepR (* -1.0 (+ (* 2.3 (`self.ArmDrive`)) (* 7.04 (`self.RunArms`)) (* (`KismetMathLibrary.Lerp` 1.65 5.6 (`self.RunArms`)) swingArmR))))
-    (bind highCarry (`KismetMathLibrary.FClamp` (* (- 119.0 (`KismetMathLibrary.VSizeXY` (- pos (531.8 847.4 131.0)))) 0.025) 0.0 1.0))
+    (bind highCarry (`self.CarryPose`))
     (if inCar
 
     (bind nearArmR (not leftSide))
     (bind outsideR (`KismetMathLibrary.SelectFloat` outsideWeight 0.0 nearArmR))
     (bind insideR (`KismetMathLibrary.SelectFloat` insideWeight 0.0 nearArmR))
     (bind wheelR (`KismetMathLibrary.SelectFloat` nearWheelWeight otherWheelWeight nearArmR))
-    (bind ownerR (`Actor.GetTransform` (`self.Denis`)))
+    (bind ownerR (`Actor.GetTransform` (`self.Ivan`)))
     (bind rimPointR (`KismetMathLibrary.TransformLocation` (`Actor.GetTransform` (`self.HandWheel`)) (-4.1668 -19.1602 5.1957)))
     (bind palmUpR (`KismetMathLibrary.Lerp` 7.0 49.0 (`self.SitRatio`)))
     (bind tuckedR (`KismetMathLibrary.MakeVector` (+ 9.0 (* 26.0 (`self.SitRatio`)) (* 10.0 duck)) 26.4 (+ -16.0 (* 32.0 (`self.SitRatio`)) (* 23.0 duck))))
@@ -6851,7 +7034,7 @@
        (bind svcLipX133 (+ -78.4 (* 19.5 (`self.WearCrumpleF`))))
        (bind svcLipZ133 (- -13.1 (* 5.2 (`self.WearCrumpleF`))))
        (bind svcFit134 (`Actor.GetTransform` (`self.ServiceTool133`)))
-       (bind svcFrame134 (`Actor.GetTransform` (`self.Denis`)))
+       (bind svcFrame134 (`Actor.GetTransform` (`self.Ivan`)))
        (bind svcOrigin134 (`KismetMathLibrary.InverseTransformLocation` svcFrame134 (`Actor.K2_GetActorLocation` (`self.ServiceTool133`))))
        (bind svcGrip133 (`KismetMathLibrary.TransformLocation` svcFit134 (`KismetMathLibrary.MakeVector` 19.951701 (* -5.956086 (`self.ServiceSide132`)) 17.413714)))
        (bind svcAxis134 (- (`KismetMathLibrary.InverseTransformLocation` svcFrame134 (`KismetMathLibrary.TransformLocation` svcFit134 (`KismetMathLibrary.MakeVector` -8.877995 (* -4.592538 (`self.ServiceSide132`)) -0.299682))) svcOrigin134))
@@ -6865,8 +7048,8 @@
        (bind svcLHold (`KismetMathLibrary.SelectFloat` svcWorkHands132 0.0 svcLLead))
 
     (bind svcLFrom (`PoseableMeshComponent.GetBoneLocationByName` (`self.BodyRig`) "ShoulderL" "WorldSpace"))
-    (bind svcLTip (`KismetMathLibrary.InverseTransformLocation` (`Actor.GetTransform` (`self.Denis`)) svcLGoal))
-    (bind svcLBase (`KismetMathLibrary.InverseTransformLocation` (`Actor.GetTransform` (`self.Denis`)) svcLFrom))
+    (bind svcLTip (`KismetMathLibrary.InverseTransformLocation` (`Actor.GetTransform` (`self.Ivan`)) svcLGoal))
+    (bind svcLBase (`KismetMathLibrary.InverseTransformLocation` (`Actor.GetTransform` (`self.Ivan`)) svcLFrom))
     (bind svcLLength134 (`KismetMathLibrary.Lerp` 33.5 24.401844 svcLHold))
     (bind svcLD (`KismetMathLibrary.FClamp` (`KismetMathLibrary.Vector_Distance` svcLTip svcLBase) (`KismetMathLibrary.Lerp` 28.0 18.0 svcLHold) (+ 29.16 svcLLength134)))
     (bind (rosvcL pitchsvcL yawsvcL) (`KismetMathLibrary.BreakRotator` (`KismetMathLibrary.FindLookAtRotation` svcLBase svcLTip)))
@@ -6913,8 +7096,8 @@
        (bind svcRHold (`KismetMathLibrary.SelectFloat` svcWorkHands132 0.0 svcRLead))
 
     (bind svcRFrom (`PoseableMeshComponent.GetBoneLocationByName` (`self.BodyRig`) "ShoulderR" "WorldSpace"))
-    (bind svcRTip (`KismetMathLibrary.InverseTransformLocation` (`Actor.GetTransform` (`self.Denis`)) svcRGoal))
-    (bind svcRBase (`KismetMathLibrary.InverseTransformLocation` (`Actor.GetTransform` (`self.Denis`)) svcRFrom))
+    (bind svcRTip (`KismetMathLibrary.InverseTransformLocation` (`Actor.GetTransform` (`self.Ivan`)) svcRGoal))
+    (bind svcRBase (`KismetMathLibrary.InverseTransformLocation` (`Actor.GetTransform` (`self.Ivan`)) svcRFrom))
     (bind svcRLength134 (`KismetMathLibrary.Lerp` 33.5 24.401844 svcRHold))
     (bind svcRD (`KismetMathLibrary.FClamp` (`KismetMathLibrary.Vector_Distance` svcRTip svcRBase) (`KismetMathLibrary.Lerp` 28.0 18.0 svcRHold) (+ 29.16 svcRLength134)))
     (bind (rosvcR pitchsvcR yawsvcR) (`KismetMathLibrary.BreakRotator` (`KismetMathLibrary.FindLookAtRotation` svcRBase svcRTip)))
@@ -6966,7 +7149,7 @@
 
 
   (if (`self.Washing134`)
-    (bind washFrame134 (`Actor.GetTransform` (`self.Denis`)))
+    (bind washFrame134 (`Actor.GetTransform` (`self.Ivan`)))
     (bind washHead134 (`KismetMathLibrary.InverseTransformLocation` washFrame134
           (`PoseableMeshComponent.GetBoneLocationByName` (`self.BodyRig`) "Head" "WorldSpace")))
     (bind washCup134 (`KismetMathLibrary.InverseTransformLocation` washFrame134 (2096.7 854.1 200.6)))
@@ -7094,111 +7277,111 @@
 
     (`PoseableMeshComponent.SetBoneRotationByName` (`self.BodyRig`) "KnuckleR" (`KismetMathLibrary.ComposeRotators` (`KismetMathLibrary.MakeRotator` (* washfoldHandR134 2.01) 0.0 0.0) (`self.GripRot`)) "ComponentSpace")
     )
-(bind onlooker (`KismetMathLibrary.SelectVector` (`Actor.K2_GetActorLocation` (`self.Saloon`)) pos inCar))
-    (bind peerOrigin (`Actor.K2_GetActorLocation` (`self.Viktor`)))
-    (bind nearBuyer (or (> (`self.PedStagger`) 0.0) (< (`KismetMathLibrary.Vector_Distance` onlooker peerOrigin) 780.0)))
-    (set `self.OfferT` (`KismetMathLibrary.FInterpTo` (`self.OfferT`) (`KismetMathLibrary.SelectFloat` 1.0 0.0 (`self.Given`)) dt 5.2))
-    (if nearBuyer
-      (bind peerT (`KismetMathLibrary.FClamp` (`self.PedStagger`) 0.0 1.0))
-      (bind peerFold (`KismetMathLibrary.DegAcos` (- 1.0 (* peerT 0.531))))
-      (bind (localRoll localPitch localYaw) (`KismetMathLibrary.BreakRotator` (`KismetMathLibrary.FindLookAtRotation` peerOrigin onlooker)))
-      (bind notice (`KismetMathLibrary.FClamp` (`KismetMathLibrary.NormalizeAxis` (- localYaw 129.0)) -34.0 34.0))
-      (bind bob (`KismetMathLibrary.DegSin` (* now 109.0)))
-      (bind shiftWeight (`KismetMathLibrary.DegSin` (* now 51.0)))
-      (bind peerNod (* touching (`KismetMathLibrary.DegSin` (* (`self.ReachClock`) 423.0))))
-      (`PoseableMeshComponent.SetBoneRotationByName` (`self.LocalRig`) "Spine" (`KismetMathLibrary.MakeRotator` (+ 1.65 (* 5.0 peerT)) (+ -2.0 (* -8.0 peerT)) (* 0.12 notice)) "ComponentSpace")
-
-      (`PoseableMeshComponent.SetBoneRotationByName` (`self.LocalRig`) "Chest" (`KismetMathLibrary.MakeRotator` (+ 2.1 (* 1.25 shiftWeight)) (+ -4.7 bob (* -6.21 touching) (* -17.5 peerT)) (* 0.19 notice)) "ComponentSpace")
-
-      (`PoseableMeshComponent.SetBoneRotationByName` (`self.LocalRig`) "Head" (`KismetMathLibrary.MakeRotator` -2.15 (+ -2.21 (* 1.52 bob) (* -11.0 touching) (* -4.1 peerNod) (* -24.0 peerT) (* -4.0 (`self.OfferT`))) (* 0.79 notice)) "ComponentSpace")
-
-      (bind peerBlink (`KismetMathLibrary.FClamp` (* 90.0 (- 1.0 (`KismetMathLibrary.DegCos` (+ 47.0 (* now 82.4))))) 0.04 0.952))
-      (`PoseableMeshComponent.SetBoneScaleByName` (`self.LocalRig`) "Lids" (`KismetMathLibrary.MakeVector` 1.0 1.0 peerBlink) "ComponentSpace")
-      (`PoseableMeshComponent.SetBoneRotationByName` (`self.LocalRig`) "ThighL" (`KismetMathLibrary.MakeRotator` (+ 3.5 (* 7.0 peerT)) (+ -4.9 peerFold (* -7.0 peerT)) -15.0) "ComponentSpace")
-
-      (`PoseableMeshComponent.SetBoneRotationByName` (`self.LocalRig`) "ThighR" (`KismetMathLibrary.MakeRotator` (+ -4.5 (* -5.0 peerT)) (+ 6.0 peerFold (* -11.0 peerT)) 16.0) "ComponentSpace")
-
-      (`PoseableMeshComponent.SetBoneRotationByName` (`self.LocalRig`) "KneeL" (`KismetMathLibrary.MakeRotator` 3.5 (- (- -6.1 peerFold) (* 2.0 peerT)) -15.0) "ComponentSpace")
-
-      (`PoseableMeshComponent.SetBoneRotationByName` (`self.LocalRig`) "KneeR" (`KismetMathLibrary.MakeRotator` -4.5 (- (- -3.1 peerFold) (* 7.0 peerT)) 16.0) "ComponentSpace")
-
-      (`PoseableMeshComponent.SetBoneRotationByName` (`self.LocalRig`) "FootL" (`KismetMathLibrary.MakeRotator` 0.0 (* -9.0 peerT) -15.0) "ComponentSpace")
-
-      (`PoseableMeshComponent.SetBoneRotationByName` (`self.LocalRig`) "FootR" (`KismetMathLibrary.MakeRotator` 0.0 (* -9.0 peerT) 9.0) "ComponentSpace")
 
 
-    (bind bagA (+ -5.0 (* 1.58 shiftWeight) (* 24.0 peerT)))
-    (bind bagB (+ 9.82 (* 0.79 bob) (* 35.0 peerT)))
-    (bind bagC (+ 8.6 (* 19.0 peerT)))
-    (bind bagY (`KismetMathLibrary.FMax` -500.0 0.0))
-    (bind bagUpper (`KismetMathLibrary.MakeRotator` bagC bagA bagY))
-    (bind bagEnd (`KismetMathLibrary.MakeRotator` bagC (+ bagA bagB) bagY))
-    (bind bagBend (`KismetMathLibrary.RLerp` bagUpper bagEnd 0.5 true))
-    (`PoseableMeshComponent.SetBoneRotationByName` (`self.LocalRig`) "ShoulderL" bagUpper "ComponentSpace")
-
-    (`PoseableMeshComponent.SetBoneRotationByName` (`self.LocalRig`) "PointL" bagBend "ComponentSpace")
-
-    (bind bagFlex (`KismetMathLibrary.FMin` 1.0 (* bagB bagB 0.000105)))
-    (`PoseableMeshComponent.SetBoneScaleByName` (`self.LocalRig`) "PointL" (`KismetMathLibrary.MakeVector` (+ 1.0 (* 0.065 bagFlex)) 1.0 1.0) "ComponentSpace")
-    (`PoseableMeshComponent.SetBoneRotationByName` (`self.LocalRig`) "CreaseL" bagBend "ComponentSpace")
-
-    (`PoseableMeshComponent.SetBoneScaleByName` (`self.LocalRig`) "CreaseL" (`KismetMathLibrary.MakeVector` (+ 1.0 (* 0.682 bagFlex)) 1.0 (- 1.0 (* 0.78 bagFlex))) "ComponentSpace")
-    (`PoseableMeshComponent.SetBoneRotationByName` (`self.LocalRig`) "ElbowL" bagEnd "ComponentSpace")
-
-    (`PoseableMeshComponent.SetBoneRotationByName` (`self.LocalRig`) "UlnaL" (`KismetMathLibrary.ComposeRotators` (`KismetMathLibrary.MakeRotator` 0.0 0.0 (* 0.0 0.33)) bagEnd) "ComponentSpace")
-
-    (`PoseableMeshComponent.SetBoneRotationByName` (`self.LocalRig`) "RadiusL" (`KismetMathLibrary.ComposeRotators` (`KismetMathLibrary.MakeRotator` 0.0 0.0 (* 0.0 0.68)) bagEnd) "ComponentSpace")
-
-    (bind bagPalm (`KismetMathLibrary.ComposeRotators` (`KismetMathLibrary.MakeRotator` 0.0 0.0 0.0) bagEnd))
-    (`PoseableMeshComponent.SetBoneRotationByName` (`self.LocalRig`) "PalmL" bagPalm "ComponentSpace")
-
-    (`PoseableMeshComponent.SetBoneRotationByName` (`self.LocalRig`) "ThumbL" (`KismetMathLibrary.ComposeRotators` (`KismetMathLibrary.MakeRotator` (+ (* 0.0 0.075) (* 0.0 0.48)) (* 0.0 -0.087) (* 0.0 -0.079)) bagPalm) "ComponentSpace")
-
-    (`PoseableMeshComponent.SetBoneRotationByName` (`self.LocalRig`) "GripL" (`KismetMathLibrary.ComposeRotators` (`KismetMathLibrary.MakeRotator` (+ (* 0.0 0.155) 0.0) 0.0 0.0) bagPalm) "ComponentSpace")
-
-    (`PoseableMeshComponent.SetBoneRotationByName` (`self.LocalRig`) "KnuckleL" (`KismetMathLibrary.ComposeRotators` (`KismetMathLibrary.MakeRotator` (+ (* 0.0 0.285) (* 0.0 2.15)) 0.0 0.0) bagPalm) "ComponentSpace")
 
 
-    (bind peerFrom (`PoseableMeshComponent.GetBoneLocationByName` (`self.LocalRig`) "ShoulderR" "WorldSpace"))
-    (bind peerTip (`KismetMathLibrary.InverseTransformLocation` (`Actor.GetTransform` (`self.Viktor`)) takePoint))
-    (bind peerBase (`KismetMathLibrary.InverseTransformLocation` (`Actor.GetTransform` (`self.Viktor`)) peerFrom))
-    (bind peerD (`KismetMathLibrary.FClamp` (`KismetMathLibrary.Vector_Distance` peerTip peerBase) 28.0 62.55))
-    (bind (ropeer pitchpeer yawpeer) (`KismetMathLibrary.BreakRotator` (`KismetMathLibrary.FindLookAtRotation` peerBase peerTip)))
-    (bind peerElbow (`KismetMathLibrary.DegAcos` (`KismetMathLibrary.FClamp` (/ (- (* peerD peerD) 1974.89) 1956.4) -0.78 0.991)))
-    (bind peerShoulder (- (+ 90.0 pitchpeer) (`KismetMathLibrary.DegAtan2` (* 33.5 (`KismetMathLibrary.DegSin` peerElbow)) (+ 29.2 (* 33.5 (`KismetMathLibrary.DegCos` peerElbow))))))
 
 
-    (bind acceptA (`KismetMathLibrary.Lerp` (`KismetMathLibrary.Lerp` (`KismetMathLibrary.Lerp` -7.0 29.0 (`self.OfferT`)) peerShoulder touching) 52.0 peerT))
-    (bind acceptB (`KismetMathLibrary.Lerp` (`KismetMathLibrary.Lerp` (`KismetMathLibrary.Lerp` 18.0 77.0 (`self.OfferT`)) peerElbow touching) 67.0 peerT))
-    (bind acceptC (`KismetMathLibrary.Lerp` (`KismetMathLibrary.Lerp` -6.6 0.0 touching) -23.5 peerT))
-    (bind acceptY (`KismetMathLibrary.Lerp` -5.0 yawpeer touching))
-    (bind acceptUpper (`KismetMathLibrary.MakeRotator` acceptC acceptA acceptY))
-    (bind acceptEnd (`KismetMathLibrary.MakeRotator` acceptC (+ acceptA acceptB) acceptY))
-    (bind acceptBend (`KismetMathLibrary.RLerp` acceptUpper acceptEnd 0.5 true))
-    (`PoseableMeshComponent.SetBoneRotationByName` (`self.LocalRig`) "ShoulderR" acceptUpper "ComponentSpace")
 
-    (`PoseableMeshComponent.SetBoneRotationByName` (`self.LocalRig`) "PointR" acceptBend "ComponentSpace")
 
-    (bind acceptFlex (`KismetMathLibrary.FMin` 1.0 (* acceptB acceptB 0.000105)))
-    (`PoseableMeshComponent.SetBoneScaleByName` (`self.LocalRig`) "PointR" (`KismetMathLibrary.MakeVector` (+ 1.0 (* 0.065 acceptFlex)) 1.0 1.0) "ComponentSpace")
-    (`PoseableMeshComponent.SetBoneRotationByName` (`self.LocalRig`) "CreaseR" acceptBend "ComponentSpace")
 
-    (`PoseableMeshComponent.SetBoneScaleByName` (`self.LocalRig`) "CreaseR" (`KismetMathLibrary.MakeVector` (+ 1.0 (* 0.682 acceptFlex)) 1.0 (- 1.0 (* 0.78 acceptFlex))) "ComponentSpace")
-    (`PoseableMeshComponent.SetBoneRotationByName` (`self.LocalRig`) "ElbowR" acceptEnd "ComponentSpace")
 
-    (`PoseableMeshComponent.SetBoneRotationByName` (`self.LocalRig`) "UlnaR" (`KismetMathLibrary.ComposeRotators` (`KismetMathLibrary.MakeRotator` 0.0 0.0 (* (* 87.0 (`KismetMathLibrary.FMax` touching (`self.OfferT`))) 0.33)) acceptEnd) "ComponentSpace")
 
-    (`PoseableMeshComponent.SetBoneRotationByName` (`self.LocalRig`) "RadiusR" (`KismetMathLibrary.ComposeRotators` (`KismetMathLibrary.MakeRotator` 0.0 0.0 (* (* 87.0 (`KismetMathLibrary.FMax` touching (`self.OfferT`))) 0.68)) acceptEnd) "ComponentSpace")
 
-    (bind acceptPalm (`KismetMathLibrary.ComposeRotators` (`KismetMathLibrary.MakeRotator` 0.0 0.0 (* 87.0 (`KismetMathLibrary.FMax` touching (`self.OfferT`)))) acceptEnd))
-    (`PoseableMeshComponent.SetBoneRotationByName` (`self.LocalRig`) "PalmR" acceptPalm "ComponentSpace")
 
-    (`PoseableMeshComponent.SetBoneRotationByName` (`self.LocalRig`) "ThumbR" (`KismetMathLibrary.ComposeRotators` (`KismetMathLibrary.MakeRotator` (+ (* (* 87.0 (`KismetMathLibrary.FMax` touching (`self.OfferT`))) 0.075) (* (+ 3.0 (* -0.45 breath)) 0.48)) (* (* 87.0 (`KismetMathLibrary.FMax` touching (`self.OfferT`))) -0.087) (* (* 87.0 (`KismetMathLibrary.FMax` touching (`self.OfferT`))) -0.079)) acceptPalm) "ComponentSpace")
 
-    (`PoseableMeshComponent.SetBoneRotationByName` (`self.LocalRig`) "GripR" (`KismetMathLibrary.ComposeRotators` (`KismetMathLibrary.MakeRotator` (+ (* (* 87.0 (`KismetMathLibrary.FMax` touching (`self.OfferT`))) 0.155) (+ 3.0 (* -0.45 breath))) 0.0 0.0) acceptPalm) "ComponentSpace")
 
-    (`PoseableMeshComponent.SetBoneRotationByName` (`self.LocalRig`) "KnuckleR" (`KismetMathLibrary.ComposeRotators` (`KismetMathLibrary.MakeRotator` (+ (* (* 87.0 (`KismetMathLibrary.FMax` touching (`self.OfferT`))) 0.285) (* (+ 3.0 (* -0.45 breath)) 2.15)) 0.0 0.0) acceptPalm) "ComponentSpace")
-)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
  (bind nodAge (- now (`self.LastSale`)))
@@ -7208,26 +7391,26 @@
    (bind gaze (`KismetMathLibrary.FClamp` (`KismetMathLibrary.NormalizeAxis` (+ tillYaw 162.238)) -14.0 14.0))
    (bind nod (* -10.0 (`KismetMathLibrary.DegSin` (* 180.0 (`KismetMathLibrary.FClamp` (* nodAge 1.31) 0.0 1.0)))))
    (`Actor.K2_SetActorRotation` (`self.Galina`) (`KismetMathLibrary.MakeRotator` 0.0 (+ nod (* 0.9 (`KismetMathLibrary.DegSin` (* now 78.0)))) (+ -162.238 gaze)) true))
- (bind originFruit (`KismetMathLibrary.MakeVector` 531.8 847.4 131.0))
- (bind handGrip (`PoseableMeshComponent.GetBoneLocationByName` (`self.BodyRig`) "GripR" "WorldSpace"))
- (bind takeGrip (`PoseableMeshComponent.GetBoneLocationByName` (`self.LocalRig`) "GripR" "WorldSpace"))
- (bind hand (+ handGrip (0.0 0.0 4.31)))
- (bind receiving (+ takeGrip (0.0 0.0 4.31)))
- (if (and (>= (`self.ReachKey`) 5) (> (`self.ReachClock`) 0.37))
-    (if (and (== (`self.ReachKey`) 5) (not (`self.Holding`))) (set `self.Holding` true) (`KismetSystemLibrary.PrintString` "Fruit.Taken" false true))
-    (if (and (== (`self.ReachKey`) 6) (`self.Holding`)) (set `self.Holding` false) (`KismetSystemLibrary.PrintString` "Fruit.Returned" false true))
-    (if (and (== (`self.ReachKey`) 7) (`self.Holding`))
-       (if (> (`self.AutoMode`) 0) (`KismetSystemLibrary.PrintString` "Contact.Right" false true) (`KismetSystemLibrary.PrintString` (`KismetStringLibrary.Conv_VectorToString` hand) false true) (`KismetSystemLibrary.PrintString` "Contact.Left" false true) (`KismetSystemLibrary.PrintString` (`KismetStringLibrary.Conv_VectorToString` receiving) false true))
-       (set `self.Holding` false) (set `self.Given` true)  (set `self.ThanksUntil` (+ now 3.2)) (`KismetSystemLibrary.PrintString` "Fruit.Given" false true) (`GameplayStatics.PlaySound2D` "/Game/Sound/Counter.Counter" (* (`self.Gain134`) 0.23) 0.9)))
- (if (`self.Given`)
-     (`Actor.K2_SetActorLocation` (`self.Antonovka`) receiving false true)
-     (else
-        (bind carry (`KismetMathLibrary.SelectFloat` 1.0 0.0 (`self.Holding`)))
-        (bind blend (`KismetMathLibrary.FClamp` (* (- (`self.ReachClock`) 0.282) 6.7) 0.0 1.0))
-        (bind liftAmount (`KismetMathLibrary.SelectFloat` blend (`KismetMathLibrary.SelectFloat` (- 1.0 blend) carry (== (`self.ReachKey`) 6)) (== (`self.ReachKey`) 5)))
-        (bind pickPos (`KismetMathLibrary.VLerp` originFruit hand liftAmount))
-        (`Actor.K2_SetActorLocation` (`self.Antonovka`) (`KismetMathLibrary.VLerp` pickPos receiving (`KismetMathLibrary.SelectFloat` (`KismetMathLibrary.FClamp` (* (- (`self.ReachClock`) 0.30) 11.0) 0.0 1.0) 0.0 (== (`self.ReachKey`) 7))) false true)))
- (`Actor.SetActorHiddenInGame` (`self.Antonovka`) (and (`self.Holding`) (or (`self.Washing134`) (or inCar (`self.TightCam`)) (or (`self.Threading`) (or (`self.Kit`) (`self.Changing`))))))
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -7619,8 +7802,8 @@
 (set `/Game/Logic/BP_YardOptions.StoryHealth` saveManual14 (`self.Health`))
 (set `/Game/Logic/BP_YardOptions.StoryFuel` saveManual14 (`self.Fuel`))
 (set `/Game/Logic/BP_YardOptions.StoryDamage` saveManual14 (`self.Damage`))
-(set `/Game/Logic/BP_YardOptions.StoryGiven` saveManual14 (`self.Given`))
-(set `/Game/Logic/BP_YardOptions.StoryBought` saveManual14 (`self.Bought`))
+
+
 (set `/Game/Logic/BP_YardOptions.StoryDone` saveManual14 (`self.StoryDone134`))
 (set `/Game/Logic/BP_YardOptions.StoryTotal` saveManual14 (`self.StoryTotal134`))
 (set `/Game/Logic/BP_YardOptions.StorySite` saveManual14 (`self.StorySite134`))
@@ -7683,7 +7866,7 @@
        (set `self.VideoLevel` (`self.QualityRequest`))
        (set `self.VideoRow` (`self.VideoLevel`))
        (set `self.QualityRequest` 0)
-       (if (== (`self.VideoLevel`) 1) (`KismetSystemLibrary.ExecuteConsoleCommand` "r.ScreenPercentage 78")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.SSR.Quality 0")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.AmbientOcclusionLevels 1")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.ShadowQuality 2")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.Shadow.MaxCSMResolution 1024")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.ContactShadows 0")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.AmbientOcclusionMaxQuality 20")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.BloomQuality 2")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.PostProcessAAQuality 3")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.MaxAnisotropy 4")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.Shadow.CSM.MaxCascades 1")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.SSR.Temporal 0")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.SSR.HalfResSceneColor 1")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.AntiAliasingMethod 1")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.FXAA.Quality 3")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.Tonemapper.Sharpen 0.35") (`KismetSystemLibrary.PrintString` "Video.Preset1" false true))(if (== (`self.VideoLevel`) 2) (`KismetSystemLibrary.ExecuteConsoleCommand` "r.ScreenPercentage 100")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.SSR.Quality 2")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.AmbientOcclusionLevels 1")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.ShadowQuality 3")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.Shadow.MaxCSMResolution 2048")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.ContactShadows 1")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.AmbientOcclusionMaxQuality 55")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.BloomQuality 3")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.PostProcessAAQuality 4")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.MaxAnisotropy 16")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.Shadow.CSM.MaxCascades 2")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.SSR.Temporal 1")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.SSR.HalfResSceneColor 0")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.AntiAliasingMethod 1")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.FXAA.Quality 5")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.Tonemapper.Sharpen 0.35") (`KismetSystemLibrary.PrintString` "Video.Preset2" false true))(if (== (`self.VideoLevel`) 3) (`KismetSystemLibrary.ExecuteConsoleCommand` "r.ScreenPercentage 100")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.SSR.Quality 3")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.AmbientOcclusionLevels 2")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.ShadowQuality 4")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.Shadow.MaxCSMResolution 3072")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.ContactShadows 1")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.AmbientOcclusionMaxQuality 75")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.BloomQuality 4")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.PostProcessAAQuality 5")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.MaxAnisotropy 16")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.Shadow.CSM.MaxCascades 2")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.SSR.Temporal 1")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.SSR.HalfResSceneColor 0")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.AntiAliasingMethod 1")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.FXAA.Quality 5")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.Tonemapper.Sharpen 0.24") (`KismetSystemLibrary.PrintString` "Video.Preset3" false true))
+       (if (== (`self.VideoLevel`) 1) (`KismetSystemLibrary.ExecuteConsoleCommand` "r.ScreenPercentage 78")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.SSR.Quality 0")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.AmbientOcclusionLevels 1")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.ShadowQuality 2")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.Shadow.MaxCSMResolution 1024")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.ContactShadows 0")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.AmbientOcclusionMaxQuality 20")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.BloomQuality 2")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.PostProcessAAQuality 3")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.MaxAnisotropy 4")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.Shadow.CSM.MaxCascades 1")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.SSR.Temporal 0")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.SSR.HalfResSceneColor 1")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.AntiAliasingMethod 1")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.FXAA.Quality 3")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.Tonemapper.Sharpen 0.35") (`KismetSystemLibrary.ExecuteConsoleCommand` "r.Streaming.Boost 1.0")(`KismetSystemLibrary.PrintString` "Video.Preset1" false true))(if (== (`self.VideoLevel`) 2) (`KismetSystemLibrary.ExecuteConsoleCommand` "r.ScreenPercentage 100")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.SSR.Quality 2")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.AmbientOcclusionLevels 1")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.ShadowQuality 3")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.Shadow.MaxCSMResolution 2048")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.ContactShadows 1")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.AmbientOcclusionMaxQuality 55")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.BloomQuality 3")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.PostProcessAAQuality 4")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.MaxAnisotropy 16")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.Shadow.CSM.MaxCascades 2")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.SSR.Temporal 1")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.SSR.HalfResSceneColor 0")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.AntiAliasingMethod 1")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.FXAA.Quality 5")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.Tonemapper.Sharpen 0.35") (`KismetSystemLibrary.ExecuteConsoleCommand` "r.Streaming.Boost 1.22")(`KismetSystemLibrary.PrintString` "Video.Preset2" false true))(if (== (`self.VideoLevel`) 3) (`KismetSystemLibrary.ExecuteConsoleCommand` "r.ScreenPercentage 100")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.SSR.Quality 3")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.AmbientOcclusionLevels 2")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.ShadowQuality 4")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.Shadow.MaxCSMResolution 3072")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.ContactShadows 1")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.AmbientOcclusionMaxQuality 75")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.BloomQuality 4")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.PostProcessAAQuality 5")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.MaxAnisotropy 16")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.Shadow.CSM.MaxCascades 2")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.SSR.Temporal 1")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.SSR.HalfResSceneColor 0")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.AntiAliasingMethod 1")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.FXAA.Quality 5")(`KismetSystemLibrary.ExecuteConsoleCommand` "r.Tonemapper.Sharpen 0.24") (`KismetSystemLibrary.ExecuteConsoleCommand` "r.Streaming.Boost 1.36")(`KismetSystemLibrary.PrintString` "Video.Preset3" false true))
        (bind newPrefs (`GameplayStatics.CreateSaveGameObject` "/Game/Logic/BP_YardOptions.BP_YardOptions_C"))
        (set `/Game/Logic/BP_YardOptions.Preset` newPrefs (`self.VideoLevel`))
        (bind savedOK (`GameplayStatics.SaveGameToSlot` newPrefs "RayonGraphics" 0))
@@ -8551,14 +8734,14 @@
        (`self.DrawText` "!" (struct :`R` 1.0 :`G` 0.553 :`B` 0.174 :`A` 1.0) (+ margin (* unit 459.0)) (- sh (* unit 82.0)) "/Game/Logic/RayonText.RayonText" (* unit 0.5) false)
        (`self.DrawText` "Для ремонта подойдите к капоту" (struct :`R` 0.977 :`G` 0.922 :`B` 0.792 :`A` 1.0) (+ margin (* unit 481.0)) (- sh (* unit 82.0)) "/Game/Logic/RayonText.RayonText" (* unit 0.4875) false))
      (if (and (== (`self.Focus`) 4) (< (`self.Damage`) 1.0)) (`self.DrawRect` (struct :`R` 0.006 :`G` 0.009 :`B` 0.012 :`A` 0.82) (+ margin (* unit 524.0)) (+ sh (* unit -91.0)) (* unit 231.5) (* unit 39.0))(`self.DrawRect` (struct :`R` 1 :`G` 0.553 :`B` 0.174 :`A` 1) (+ margin (* unit 524.0)) (+ sh (* unit -91.0)) (* unit 3.0) (* unit 39.0))(`self.DrawText` (`KismetTextLibrary.Conv_TextToString` (`KismetInputLibrary.Key_GetDisplayName` (`self.BindE134`) false)) (struct :`R` 1 :`G` 0.553 :`B` 0.174 :`A` 1) (+ margin (* unit 541.0)) (+ sh (* unit -82.0)) "/Game/Logic/RayonText.RayonText" (* unit 0.5) false)(`self.DrawText` "Сесть в машину" (struct :`R` 0.977 :`G` 0.922 :`B` 0.792 :`A` 1) (+ margin (* unit 563.0)) (+ sh (* unit -82.0)) "/Game/Logic/RayonText.RayonText" (* unit 0.4875) false))
-     (if (== (`self.Focus`) 5)
-        (if (`self.Bought`) (`self.DrawRect` (struct :`R` 0.006 :`G` 0.009 :`B` 0.012 :`A` 0.82) (+ margin (* unit 509.0)) (+ sh (* unit -91.0)) (* unit 262.25) (* unit 39.0))(`self.DrawRect` (struct :`R` 1 :`G` 0.553 :`B` 0.174 :`A` 1) (+ margin (* unit 509.0)) (+ sh (* unit -91.0)) (* unit 3.0) (* unit 39.0))(`self.DrawText` (`KismetTextLibrary.Conv_TextToString` (`KismetInputLibrary.Key_GetDisplayName` (`self.BindE134`) false)) (struct :`R` 1 :`G` 0.553 :`B` 0.174 :`A` 1) (+ margin (* unit 526.0)) (+ sh (* unit -82.0)) "/Game/Logic/RayonText.RayonText" (* unit 0.5) false)(`self.DrawText` "Взять своё яблоко" (struct :`R` 0.977 :`G` 0.922 :`B` 0.792 :`A` 1) (+ margin (* unit 548.0)) (+ sh (* unit -82.0)) "/Game/Logic/RayonText.RayonText" (* unit 0.4875) false) (else (`self.DrawRect` (struct :`R` 0.006 :`G` 0.009 :`B` 0.012 :`A` 0.82) (+ margin (* unit 370.0)) (+ sh (* unit -91.0)) (* unit 539.0) (* unit 39.0))(`self.DrawRect` (struct :`R` 1 :`G` 0.553 :`B` 0.174 :`A` 1) (+ margin (* unit 370.0)) (+ sh (* unit -91.0)) (* unit 3.0) (* unit 39.0))(`self.DrawText` (`KismetTextLibrary.Conv_TextToString` (`KismetInputLibrary.Key_GetDisplayName` (`self.BindE134`) false)) (struct :`R` 1 :`G` 0.553 :`B` 0.174 :`A` 1) (+ margin (* unit 387.0)) (+ sh (* unit -82.0)) "/Game/Logic/RayonText.RayonText" (* unit 0.5) false)(`self.DrawText` "Купить яблоко за 3 рубля" (struct :`R` 0.977 :`G` 0.922 :`B` 0.792 :`A` 1) (+ margin (* unit 409.0)) (+ sh (* unit -82.0)) "/Game/Logic/RayonText.RayonText" (* unit 0.4875) false))))
-     (if (== (`self.Focus`) 6) (`self.DrawRect` (struct :`R` 0.006 :`G` 0.009 :`B` 0.012 :`A` 0.82) (+ margin (* unit 519.0)) (+ sh (* unit -91.0)) (* unit 241.75) (* unit 39.0))(`self.DrawRect` (struct :`R` 1 :`G` 0.553 :`B` 0.174 :`A` 1) (+ margin (* unit 519.0)) (+ sh (* unit -91.0)) (* unit 3.0) (* unit 39.0))(`self.DrawText` (`KismetTextLibrary.Conv_TextToString` (`KismetInputLibrary.Key_GetDisplayName` (`self.BindE134`) false)) (struct :`R` 1 :`G` 0.553 :`B` 0.174 :`A` 1) (+ margin (* unit 536.0)) (+ sh (* unit -82.0)) "/Game/Logic/RayonText.RayonText" (* unit 0.5) false)(`self.DrawText` "Положить яблоко" (struct :`R` 0.977 :`G` 0.922 :`B` 0.792 :`A` 1) (+ margin (* unit 558.0)) (+ sh (* unit -82.0)) "/Game/Logic/RayonText.RayonText" (* unit 0.4875) false))
-     (if (== (`self.Focus`) 7) (`self.DrawRect` (struct :`R` 0.006 :`G` 0.009 :`B` 0.012 :`A` 0.82) (+ margin (* unit 478.0)) (+ sh (* unit -91.0)) (* unit 323.75) (* unit 39.0))(`self.DrawRect` (struct :`R` 1 :`G` 0.553 :`B` 0.174 :`A` 1) (+ margin (* unit 478.0)) (+ sh (* unit -91.0)) (* unit 3.0) (* unit 39.0))(`self.DrawText` (`KismetTextLibrary.Conv_TextToString` (`KismetInputLibrary.Key_GetDisplayName` (`self.BindE134`) false)) (struct :`R` 1 :`G` 0.553 :`B` 0.174 :`A` 1) (+ margin (* unit 495.0)) (+ sh (* unit -82.0)) "/Game/Logic/RayonText.RayonText" (* unit 0.5) false)(`self.DrawText` "Угостить соседа Виктора" (struct :`R` 0.977 :`G` 0.922 :`B` 0.792 :`A` 1) (+ margin (* unit 517.0)) (+ sh (* unit -82.0)) "/Game/Logic/RayonText.RayonText" (* unit 0.4875) false))
-     (if (== (`self.Focus`) 8) (`self.DrawRect` (struct :`R` 0.006 :`G` 0.009 :`B` 0.012 :`A` 0.82) (+ margin (* unit 376.0)) (+ sh (* unit -91.0)) (* unit 528.75) (* unit 39.0))(`self.DrawRect` (struct :`R` 1 :`G` 0.553 :`B` 0.174 :`A` 1) (+ margin (* unit 376.0)) (+ sh (* unit -91.0)) (* unit 3.0) (* unit 39.0))(`self.DrawText` " " (struct :`R` 1 :`G` 0.553 :`B` 0.174 :`A` 1) (+ margin (* unit 393.0)) (+ sh (* unit -82.0)) "/Game/Logic/RayonText.RayonText" (* unit 0.5) false)(`self.DrawText` "Виктор, сосед по дому. «Яблочком угостишь?»" (struct :`R` 0.977 :`G` 0.922 :`B` 0.792 :`A` 1) (+ margin (* unit 415.0)) (+ sh (* unit -82.0)) "/Game/Logic/RayonText.RayonText" (* unit 0.4875) false))
-     (if (< (`GameplayStatics.GetTimeSeconds`) (`self.ThanksUntil`)) (`self.DrawRect` (struct :`R` 0.006 :`G` 0.009 :`B` 0.012 :`A` 0.82) (+ margin (* unit 463.0)) (+ sh (* unit -91.0)) (* unit 354.5) (* unit 39.0))(`self.DrawRect` (struct :`R` 1 :`G` 0.553 :`B` 0.174 :`A` 1) (+ margin (* unit 463.0)) (+ sh (* unit -91.0)) (* unit 3.0) (* unit 39.0))(`self.DrawText` " " (struct :`R` 1 :`G` 0.553 :`B` 0.174 :`A` 1) (+ margin (* unit 480.0)) (+ sh (* unit -82.0)) "/Game/Logic/RayonText.RayonText" (* unit 0.5) false)(`self.DrawText` "Виктор   «Спасибо, Денис!»" (struct :`R` 0.977 :`G` 0.922 :`B` 0.792 :`A` 1) (+ margin (* unit 502.0)) (+ sh (* unit -82.0)) "/Game/Logic/RayonText.RayonText" (* unit 0.4875) false))
-     (if (and (`self.Bought`) (< (- (`GameplayStatics.GetTimeSeconds`) (`self.LastSale`)) 2.4))
-        (`self.DrawRect` (struct :`R` 0.006 :`G` 0.009 :`B` 0.012 :`A` 0.82) (+ margin (* unit 440.0)) (* unit 46.0) (* unit 400.0) (* unit 40.0)) (`self.DrawText` (`KismetStringLibrary.Concat_StrStr` "Галина    «С тебя три рубля».    Осталось " (`KismetStringLibrary.Concat_StrStr` (`KismetStringLibrary.Conv_IntToString` (`self.Cash`)) " руб.")) (struct :`R` 0.977 :`G` 0.922 :`B` 0.792 :`A` 1) (+ margin (* unit 454.0)) (* unit 56.0) "/Game/Logic/RayonText.RayonText" (* unit 0.455) false)))
+)
+
+
+
+
+
+
+
    (if (== (`self.UseMode`) 1) (`self.DrawRect` (struct :`R` 0.006 :`G` 0.009 :`B` 0.012 :`A` 0.82) (+ margin (* unit 565.0)) (+ sh (* unit -91.0)) (* unit 149.5) (* unit 39.0))(`self.DrawRect` (struct :`R` 1 :`G` 0.553 :`B` 0.174 :`A` 1) (+ margin (* unit 565.0)) (+ sh (* unit -91.0)) (* unit 3.0) (* unit 39.0))(`self.DrawText` (`KismetTextLibrary.Conv_TextToString` (`KismetInputLibrary.Key_GetDisplayName` (`self.BindE134`) false)) (struct :`R` 1 :`G` 0.553 :`B` 0.174 :`A` 1) (+ margin (* unit 582.0)) (+ sh (* unit -82.0)) "/Game/Logic/RayonText.RayonText" (* unit 0.5) false)(`self.DrawText` "Встать" (struct :`R` 0.977 :`G` 0.922 :`B` 0.792 :`A` 1) (+ margin (* unit 604.0)) (+ sh (* unit -82.0)) "/Game/Logic/RayonText.RayonText" (* unit 0.4875) false))
    (if (== (`self.UseMode`) 3)
       (if (and (<= (`self.Fuel`) 0.0) (< (`self.Damage`) 1.0)) (`self.DrawRect` (struct :`R` 0.006 :`G` 0.009 :`B` 0.012 :`A` 0.82) (+ margin (* unit 417.0)) (+ sh (* unit -91.0)) (* unit 446.75) (* unit 39.0))(`self.DrawRect` (struct :`R` 1 :`G` 0.553 :`B` 0.174 :`A` 1) (+ margin (* unit 417.0)) (+ sh (* unit -91.0)) (* unit 3.0) (* unit 39.0))(`self.DrawText` (`KismetTextLibrary.Conv_TextToString` (`KismetInputLibrary.Key_GetDisplayName` (`self.BindR134`) false)) (struct :`R` 1 :`G` 0.553 :`B` 0.174 :`A` 1) (+ margin (* unit 434.0)) (+ sh (* unit -82.0)) "/Game/Logic/RayonText.RayonText" (* unit 0.5) false)(`self.DrawText` "Бак пуст. Вернуть машину на стоянку" (struct :`R` 0.977 :`G` 0.922 :`B` 0.792 :`A` 1) (+ margin (* unit 456.0)) (+ sh (* unit -82.0)) "/Game/Logic/RayonText.RayonText" (* unit 0.4875) false))

@@ -1,0 +1,146 @@
+{
+  "VektorOffice17R": {
+    "base": "SM_VektorOffice17Q",
+    "label": "WorksGate133",
+    "input_sha256": "c5e6d438a5123604f4b938fa43f4dd3b8e1afb400d1e7e6ecba174ffb8c100a3",
+    "layers": [
+      [
+        "Panel",
+        456,
+        684
+      ],
+      [
+        "Oxide",
+        624,
+        936
+      ],
+      [
+        "TempBrick09",
+        408,
+        612
+      ],
+      [
+        "Iron",
+        36259,
+        75384
+      ],
+      [
+        "VectorWorks133",
+        20,
+        30
+      ],
+      [
+        "Lamp",
+        120,
+        180
+      ],
+      [
+        "Wood",
+        612,
+        1008
+      ],
+      [
+        "Porcelain",
+        1230,
+        3384
+      ],
+      [
+        "Nickel",
+        124,
+        300
+      ]
+    ],
+    "removed": {
+      "sleeves": 1686,
+      "tickets": 1050,
+      "notices": 132,
+      "memoranda": 184,
+      "clock": 168
+    },
+    "first_new": 18076,
+    "new_faces": 7052,
+    "digest": "9aea526947d6b87301016b66336976d018fc9c94ae50f3916fb7dcddda947239"
+  },
+  "Nina17R": {
+    "base": "SM_Nina17Q",
+    "label": "Cashier15",
+    "input_sha256": "b57bbdb2b49f0b6e8593cbe4012048c6678703f26cf73ecff7929965e40bb1da",
+    "layers": [
+      [
+        "TempBrick09",
+        168,
+        252
+      ],
+      [
+        "Panel",
+        72,
+        108
+      ],
+      [
+        "Oxide",
+        320,
+        636
+      ],
+      [
+        "Iron",
+        22588,
+        52767
+      ],
+      [
+        "Wood",
+        1372,
+        2388
+      ],
+      [
+        "RoomPaper11",
+        24,
+        36
+      ],
+      [
+        "RoomFit11",
+        24,
+        36
+      ],
+      [
+        "October",
+        4,
+        6
+      ],
+      [
+        "KioskKnit09",
+        11147,
+        63180
+      ],
+      [
+        "KioskHands09",
+        7224,
+        39072
+      ],
+      [
+        "Lamp",
+        72,
+        108
+      ],
+      [
+        "Smoke15",
+        4,
+        6
+      ],
+      [
+        "PorcelainSigns15",
+        12,
+        18
+      ]
+    ],
+    "removed": {
+      "sleeves": 2780,
+      "cans": 908,
+      "instruction": 74,
+      "radio": 48,
+      "timetable": 338
+    },
+    "first_new": 8254,
+    "new_faces": 9335,
+    "digest": "6ba38d4e1f48a74832bb095eb1609bb052b376f495d90c5873feee9f4d0a5cc5"
+  }
+}

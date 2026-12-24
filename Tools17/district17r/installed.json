@@ -1,0 +1,175 @@
+{
+  "Stairwell11_117": {
+    "mesh": "/Game/Courtyard/SM_Stairwell13417R.SM_Stairwell13417R",
+    "input": "5cf6b0d24d2ee573130f33734685e7eff606509b8490a12ef9a398dccdbfe225",
+    "collision": "NoCollision",
+    "slots": [
+      "M_Panel",
+      "M_Wood",
+      "M_Oxide",
+      "M_Iron",
+      "M_FlatIDs",
+      "M_Sole",
+      "M_Linen",
+      "M_Nickel",
+      "M_Porcelain",
+      "M_Lamp",
+      "M_Love",
+      "M_PantryPane",
+      "M_CoffeeTin11"
+    ]
+  },
+  "DoorStops134": {
+    "mesh": "/Game/Courtyard/SM_DoorStops13417R.SM_DoorStops13417R",
+    "input": "11b0bfd57b3f3edfe48324d8e7162b560324449927383a5a7636271813000286",
+    "collision": "NoCollision",
+    "slots": [
+      "M_Wood",
+      "M_Sole",
+      "M_Nickel"
+    ]
+  },
+  "FlatReturn133": {
+    "mesh": "/Game/Courtyard/SM_FlatReturn13317R.SM_FlatReturn13317R",
+    "input": "f1238d4372981948a938a1e4a038f8c206b5c29dcf844d16f3b99911fbfddc45",
+    "collision": "NoCollision",
+    "slots": [
+      "M_Brocade",
+      "M_Wood",
+      "M_Panel",
+      "M_Iron",
+      "M_Nickel"
+    ]
+  },
+  "WorkshopDressing15": {
+    "mesh": "/Game/Courtyard/SM_WorkshopDressing17R.SM_WorkshopDressing17R",
+    "input": "d53181e8cf533afb56b88f3169f0ef18d3938237a1335c1934f4a4c8f5ab4fb0",
+    "collision": "NoCollision",
+    "slots": [
+      "M_VectorPrint15",
+      "M_Nickel",
+      "M_Iron",
+      "M_Oxide",
+      "M_Wood"
+    ]
+  },
+  "ClubMarquee17R": {
+    "position": [
+      -2913.0,
+      13200.0,
+      366.9
+    ],
+    "extent": [
+      23.0,
+      475.6,
+      118.9
+    ],
+    "profile": "BlockAll"
+  },
+  "ClubReflector17R_0": {
+    "position": [
+      -2966.0,
+      13062.9,
+      451.1
+    ],
+    "extent": [
+      22.6,
+      36.0,
+      13.7
+    ],
+    "profile": "BlockAll"
+  },
+  "ClubStalk17R_0": {
+    "position": [
+      -2932.7,
+      13062.9,
+      441.05
+    ],
+    "extent": [
+      58.6,
+      4.2,
+      28.8
+    ],
+    "profile": "BlockAll"
+  },
+  "ClubReflector17R_1": {
+    "position": [
+      -2966.0,
+      13337.1,
+      451.1
+    ],
+    "extent": [
+      22.6,
+      36.0,
+      13.7
+    ],
+    "profile": "BlockAll"
+  },
+  "ClubStalk17R_1": {
+    "position": [
+      -2932.7,
+      13337.1,
+      441.05
+    ],
+    "extent": [
+      58.6,
+      4.2,
+      28.8
+    ],
+    "profile": "BlockAll"
+  },
+  "WorksPlinth17R": {
+    "position": [
+      -1343.0,
+      -15359.0,
+      132.0
+    ],
+    "extent": [
+      39.0,
+      166.0,
+      264.0
+    ],
+    "profile": "BlockAll"
+  },
+  "ClubLetter17R": {
+    "position": [
+      -2909.0,
+      13060.7,
+      136.4
+    ],
+    "extent": [
+      17.0,
+      40.6,
+      48.9
+    ],
+    "profile": "BlockAll"
+  },
+  "NearL14": [
+    true,
+    0.23999999463558197,
+    0.75
+  ],
+  "NearR14": [
+    true,
+    0.23999999463558197,
+    0.75
+  ],
+  "FarL14": [
+    true,
+    0.23999999463558197,
+    0.75
+  ],
+  "FarR14": [
+    true,
+    0.23999999463558197,
+    0.75
+  ],
+  "retired": [
+    "Collision_199",
+    "Antonovka_stall",
+    "Viktor",
+    "MH17_NPC",
+    "Frame17E"
+  ],
+  "streaming": 183
+}

@@ -1,0 +1,2374 @@
+{
+  "VektorOffice17R": [
+    {
+      "text": "106",
+      "size": [
+        0.082,
+        0.041
+      ],
+      "position": [
+        -124.283,
+        -41.3637,
+        1.568
+      ],
+      "upright": false,
+      "topic": "ticket",
+      "ink": "131b1c",
+      "background": "f6e8c5"
+    },
+    {
+      "text": "112",
+      "size": [
+        0.082,
+        0.041
+      ],
+      "position": [
+        -124.283,
+        -41.3637,
+        1.694
+      ],
+      "upright": false,
+      "topic": "ticket",
+      "ink": "131b1c",
+      "background": "f6e8c5"
+    },
+    {
+      "text": "118",
+      "size": [
+        0.082,
+        0.041
+      ],
+      "position": [
+        -124.283,
+        -41.3637,
+        1.8199999999999998
+      ],
+      "upright": false,
+      "topic": "ticket",
+      "ink": "131b1c",
+      "background": "f6e8c5"
+    },
+    {
+      "text": "124",
+      "size": [
+        0.082,
+        0.041
+      ],
+      "position": [
+        -124.283,
+        -41.3637,
+        1.946
+      ],
+      "upright": false,
+      "topic": "ticket",
+      "ink": "131b1c",
+      "background": "f6e8c5"
+    },
+    {
+      "text": "101",
+      "size": [
+        0.082,
+        0.041
+      ],
+      "position": [
+        -124.157,
+        -41.3637,
+        1.442
+      ],
+      "upright": false,
+      "topic": "ticket",
+      "ink": "131b1c",
+      "background": "f6e8c5"
+    },
+    {
+      "text": "107",
+      "size": [
+        0.082,
+        0.041
+      ],
+      "position": [
+        -124.157,
+        -41.3637,
+        1.568
+      ],
+      "upright": false,
+      "topic": "ticket",
+      "ink": "131b1c",
+      "background": "f6e8c5"
+    },
+    {
+      "text": "119",
+      "size": [
+        0.082,
+        0.041
+      ],
+      "position": [
+        -124.157,
+        -41.3637,
+        1.8199999999999998
+      ],
+      "upright": false,
+      "topic": "ticket",
+      "ink": "131b1c",
+      "background": "f6e8c5"
+    },
+    {
+      "text": "125",
+      "size": [
+        0.082,
+        0.041
+      ],
+      "position": [
+        -124.157,
+        -41.3637,
+        1.946
+      ],
+      "upright": false,
+      "topic": "ticket",
+      "ink": "131b1c",
+      "background": "f6e8c5"
+    },
+    {
+      "text": "102",
+      "size": [
+        0.082,
+        0.041
+      ],
+      "position": [
+        -124.031,
+        -41.3637,
+        1.442
+      ],
+      "upright": false,
+      "topic": "ticket",
+      "ink": "131b1c",
+      "background": "f6e8c5"
+    },
+    {
+      "text": "108",
+      "size": [
+        0.082,
+        0.041
+      ],
+      "position": [
+        -124.031,
+        -41.3637,
+        1.568
+      ],
+      "upright": false,
+      "topic": "ticket",
+      "ink": "131b1c",
+      "background": "f6e8c5"
+    },
+    {
+      "text": "114",
+      "size": [
+        0.082,
+        0.041
+      ],
+      "position": [
+        -124.031,
+        -41.3637,
+        1.694
+      ],
+      "upright": false,
+      "topic": "ticket",
+      "ink": "131b1c",
+      "background": "f6e8c5"
+    },
+    {
+      "text": "120",
+      "size": [
+        0.082,
+        0.041
+      ],
+      "position": [
+        -124.031,
+        -41.3637,
+        1.8199999999999998
+      ],
+      "upright": false,
+      "topic": "ticket",
+      "ink": "131b1c",
+      "background": "f6e8c5"
+    },
+    {
+      "text": "103",
+      "size": [
+        0.082,
+        0.041
+      ],
+      "position": [
+        -123.905,
+        -41.3637,
+        1.442
+      ],
+      "upright": false,
+      "topic": "ticket",
+      "ink": "131b1c",
+      "background": "f6e8c5"
+    },
+    {
+      "text": "109",
+      "size": [
+        0.082,
+        0.041
+      ],
+      "position": [
+        -123.905,
+        -41.3637,
+        1.568
+      ],
+      "upright": false,
+      "topic": "ticket",
+      "ink": "131b1c",
+      "background": "f6e8c5"
+    },
+    {
+      "text": "115",
+      "size": [
+        0.082,
+        0.041
+      ],
+      "position": [
+        -123.905,
+        -41.3637,
+        1.694
+      ],
+      "upright": false,
+      "topic": "ticket",
+      "ink": "131b1c",
+      "background": "f6e8c5"
+    },
+    {
+      "text": "121",
+      "size": [
+        0.082,
+        0.041
+      ],
+      "position": [
+        -123.905,
+        -41.3637,
+        1.8199999999999998
+      ],
+      "upright": false,
+      "topic": "ticket",
+      "ink": "131b1c",
+      "background": "f6e8c5"
+    },
+    {
+      "text": "127",
+      "size": [
+        0.082,
+        0.041
+      ],
+      "position": [
+        -123.905,
+        -41.3637,
+        1.946
+      ],
+      "upright": false,
+      "topic": "ticket",
+      "ink": "131b1c",
+      "background": "f6e8c5"
+    },
+    {
+      "text": "104",
+      "size": [
+        0.082,
+        0.041
+      ],
+      "position": [
+        -123.779,
+        -41.3637,
+        1.442
+      ],
+      "upright": false,
+      "topic": "ticket",
+      "ink": "131b1c",
+      "background": "f6e8c5"
+    },
+    {
+      "text": "116",
+      "size": [
+        0.082,
+        0.041
+      ],
+      "position": [
+        -123.779,
+        -41.3637,
+        1.694
+      ],
+      "upright": false,
+      "topic": "ticket",
+      "ink": "131b1c",
+      "background": "f6e8c5"
+    },
+    {
+      "text": "122",
+      "size": [
+        0.082,
+        0.041
+      ],
+      "position": [
+        -123.779,
+        -41.3637,
+        1.8199999999999998
+      ],
+      "upright": false,
+      "topic": "ticket",
+      "ink": "131b1c",
+      "background": "f6e8c5"
+    },
+    {
+      "text": "128",
+      "size": [
+        0.082,
+        0.041
+      ],
+      "position": [
+        -123.779,
+        -41.3637,
+        1.946
+      ],
+      "upright": false,
+      "topic": "ticket",
+      "ink": "131b1c",
+      "background": "f6e8c5"
+    },
+    {
+      "text": "105",
+      "size": [
+        0.082,
+        0.041
+      ],
+      "position": [
+        -123.653,
+        -41.3637,
+        1.442
+      ],
+      "upright": false,
+      "topic": "ticket",
+      "ink": "131b1c",
+      "background": "f6e8c5"
+    },
+    {
+      "text": "111",
+      "size": [
+        0.082,
+        0.041
+      ],
+      "position": [
+        -123.653,
+        -41.3637,
+        1.568
+      ],
+      "upright": false,
+      "topic": "ticket",
+      "ink": "131b1c",
+      "background": "f6e8c5"
+    },
+    {
+      "text": "117",
+      "size": [
+        0.082,
+        0.041
+      ],
+      "position": [
+        -123.653,
+        -41.3637,
+        1.694
+      ],
+      "upright": false,
+      "topic": "ticket",
+      "ink": "131b1c",
+      "background": "f6e8c5"
+    },
+    {
+      "text": "129",
+      "size": [
+        0.082,
+        0.041
+      ],
+      "position": [
+        -123.653,
+        -41.3637,
+        1.946
+      ],
+      "upright": false,
+      "topic": "ticket",
+      "ink": "131b1c",
+      "background": "f6e8c5"
+    },
+    {
+      "text": "ПРОПУСКА",
+      "size": [
+        0.595,
+        0.074
+      ],
+      "position": [
+        -123.964,
+        -41.414,
+        2.079
+      ],
+      "upright": false,
+      "topic": "text",
+      "ink": "f6e8c5",
+      "background": "183b37"
+    },
+    {
+      "text": "ПРИКАЗЫ",
+      "size": [
+        0.418,
+        0.07
+      ],
+      "position": [
+        -124.74,
+        -41.418,
+        2.069
+      ],
+      "upright": false,
+      "topic": "text",
+      "ink": "f6e8c5",
+      "background": "70251c"
+    },
+    {
+      "text": "ПРИКАЗ",
+      "size": [
+        0.17,
+        0.032
+      ],
+      "position": [
+        -124.851,
+        -41.4015,
+        1.945
+      ],
+      "upright": false,
+      "topic": "text",
+      "ink": "131b1c",
+      "background": "f6e8c5"
+    },
+    {
+      "text": "02.10",
+      "size": [
+        0.126,
+        0.031
+      ],
+      "position": [
+        -124.851,
+        -41.4015,
+        1.903
+      ],
+      "upright": false,
+      "topic": "text",
+      "ink": "70251c",
+      "background": "f6e8c5"
+    },
+    {
+      "text": "СМЕНА",
+      "size": [
+        0.17,
+        0.032
+      ],
+      "position": [
+        -124.628,
+        -41.4015,
+        1.945
+      ],
+      "upright": false,
+      "topic": "text",
+      "ink": "131b1c",
+      "background": "f6e8c5"
+    },
+    {
+      "text": "7:00",
+      "size": [
+        0.126,
+        0.031
+      ],
+      "position": [
+        -124.628,
+        -41.4015,
+        1.903
+      ],
+      "upright": false,
+      "topic": "text",
+      "ink": "70251c",
+      "background": "f6e8c5"
+    },
+    {
+      "text": "12",
+      "size": [
+        0.042,
+        0.034
+      ],
+      "position": [
+        -125.268,
+        -41.4757,
+        1.947
+      ],
+      "upright": false,
+      "topic": "clock",
+      "ink": "131b1c",
+      "background": "f6e8c5"
+    },
+    {
+      "text": "1",
+      "size": [
+        0.022,
+        0.034
+      ],
+      "position": [
+        -125.334,
+        -41.4757,
+        1.929315353299546
+      ],
+      "upright": false,
+      "topic": "clock",
+      "ink": "131b1c",
+      "background": "f6e8c5"
+    },
+    {
+      "text": "2",
+      "size": [
+        0.022,
+        0.034
+      ],
+      "position": [
+        -125.38231535329955,
+        -41.4757,
+        1.881
+      ],
+      "upright": false,
+      "topic": "clock",
+      "ink": "131b1c",
+      "background": "f6e8c5"
+    },
+    {
+      "text": "3",
+      "size": [
+        0.022,
+        0.034
+      ],
+      "position": [
+        -125.4,
+        -41.4757,
+        1.815
+      ],
+      "upright": false,
+      "topic": "clock",
+      "ink": "131b1c",
+      "background": "f6e8c5"
+    },
+    {
+      "text": "4",
+      "size": [
+        0.022,
+        0.034
+      ],
+      "position": [
+        -125.38231535329955,
+        -41.4757,
+        1.7489999999999999
+      ],
+      "upright": false,
+      "topic": "clock",
+      "ink": "131b1c",
+      "background": "f6e8c5"
+    },
+    {
+      "text": "5",
+      "size": [
+        0.022,
+        0.034
+      ],
+      "position": [
+        -125.334,
+        -41.4757,
+        1.700684646700454
+      ],
+      "upright": false,
+      "topic": "clock",
+      "ink": "131b1c",
+      "background": "f6e8c5"
+    },
+    {
+      "text": "6",
+      "size": [
+        0.022,
+        0.034
+      ],
+      "position": [
+        -125.268,
+        -41.4757,
+        1.6829999999999998
+      ],
+      "upright": false,
+      "topic": "clock",
+      "ink": "131b1c",
+      "background": "f6e8c5"
+    },
+    {
+      "text": "7",
+      "size": [
+        0.022,
+        0.034
+      ],
+      "position": [
+        -125.202,
+        -41.4757,
+        1.700684646700454
+      ],
+      "upright": false,
+      "topic": "clock",
+      "ink": "131b1c",
+      "background": "f6e8c5"
+    },
+    {
+      "text": "8",
+      "size": [
+        0.022,
+        0.034
+      ],
+      "position": [
+        -125.15368464670046,
+        -41.4757,
+        1.7489999999999999
+      ],
+      "upright": false,
+      "topic": "clock",
+      "ink": "131b1c",
+      "background": "f6e8c5"
+    },
+    {
+      "text": "9",
+      "size": [
+        0.022,
+        0.034
+      ],
+      "position": [
+        -125.136,
+        -41.4757,
+        1.815
+      ],
+      "upright": false,
+      "topic": "clock",
+      "ink": "131b1c",
+      "background": "f6e8c5"
+    },
+    {
+      "text": "10",
+      "size": [
+        0.042,
+        0.034
+      ],
+      "position": [
+        -125.15368464670046,
+        -41.4757,
+        1.881
+      ],
+      "upright": false,
+      "topic": "clock",
+      "ink": "131b1c",
+      "background": "f6e8c5"
+    },
+    {
+      "text": "11",
+      "size": [
+        0.042,
+        0.034
+      ],
+      "position": [
+        -125.202,
+        -41.4757,
+        1.9293153532995457
+      ],
+      "upright": false,
+      "topic": "clock",
+      "ink": "131b1c",
+      "background": "f6e8c5"
+    },
+    {
+      "text": "1991",
+      "size": [
+        0.098,
+        0.026
+      ],
+      "position": [
+        -125.86,
+        -41.183,
+        1.2750000000000001
+      ],
+      "upright": false,
+      "topic": "year",
+      "ink": "f6e8c5",
+      "background": "24374c"
+    },
+    {
+      "text": "01",
+      "size": [
+        0.048,
+        0.03
+      ],
+      "position": [
+        -125.581,
+        -41.218,
+        1.41
+      ],
+      "upright": false,
+      "topic": "index",
+      "ink": "f6e8c5",
+      "background": "183b37"
+    },
+    {
+      "text": "КПП",
+      "size": [
+        0.12507000000000001,
+        0.055
+      ],
+      "position": [
+        -125.581,
+        -41.218,
+        1.5070000000000001
+      ],
+      "upright": true,
+      "topic": "spine",
+      "ink": "131b1c",
+      "background": "f6e8c5"
+    },
+    {
+      "text": "02",
+      "size": [
+        0.048,
+        0.03
+      ],
+      "position": [
+        -125.67399999999999,
+        -41.226000000000006,
+        1.41
+      ],
+      "upright": false,
+      "topic": "index",
+      "ink": "f6e8c5",
+      "background": "70251c"
+    },
+    {
+      "text": "АКТЫ",
+      "size": [
+        0.10376403541322711,
+        0.05404376844438912
+      ],
+      "position": [
+        -125.67399999999999,
+        -41.226000000000006,
+        1.4878820177066137
+      ],
+      "upright": true,
+      "topic": "spine",
+      "ink": "131b1c",
+      "background": "f6e8c5"
+    },
+    {
+      "text": "03",
+      "size": [
+        0.048,
+        0.03
+      ],
+      "position": [
+        -125.767,
+        -41.234,
+        1.41
+      ],
+      "upright": false,
+      "topic": "index",
+      "ink": "f6e8c5",
+      "background": "24374c"
+    },
+    {
+      "text": "ЦЕХ",
+      "size": [
+        0.09735162223668246,
+        0.055
+      ],
+      "position": [
+        -125.767,
+        -41.234,
+        1.4846758111183411
+      ],
+      "upright": true,
+      "topic": "spine",
+      "ink": "131b1c",
+      "background": "f6e8c5"
+    },
+    {
+      "text": "04",
+      "size": [
+        0.048,
+        0.03
+      ],
+      "position": [
+        -125.86,
+        -41.218,
+        1.41
+      ],
+      "upright": false,
+      "topic": "index",
+      "ink": "f6e8c5",
+      "background": "593b24"
+    },
+    {
+      "text": "ОТК",
+      "size": [
+        0.12507000000000001,
+        0.055
+      ],
+      "position": [
+        -125.86,
+        -41.218,
+        1.50646229886978
+      ],
+      "upright": true,
+      "topic": "spine",
+      "ink": "131b1c",
+      "background": "f6e8c5"
+    },
+    {
+      "text": "05",
+      "size": [
+        0.048,
+        0.03
+      ],
+      "position": [
+        -125.953,
+        -41.226000000000006,
+        1.41
+      ],
+      "upright": false,
+      "topic": "index",
+      "ink": "f6e8c5",
+      "background": "183b37"
+    },
+    {
+      "text": "КПП",
+      "size": [
+        0.11107149908716742,
+        0.055
+      ],
+      "position": [
+        -125.953,
+        -41.226000000000006,
+        1.4915357495435837
+      ],
+      "upright": true,
+      "topic": "spine",
+      "ink": "131b1c",
+      "background": "f6e8c5"
+    },
+    {
+      "text": "06",
+      "size": [
+        0.048,
+        0.03
+      ],
+      "position": [
+        -126.046,
+        -41.234,
+        1.41
+      ],
+      "upright": false,
+      "topic": "index",
+      "ink": "f6e8c5",
+      "background": "70251c"
+    },
+    {
+      "text": "АКТЫ",
+      "size": [
+        0.09234506871493574,
+        0.0480963899556957
+      ],
+      "position": [
+        -126.046,
+        -41.234,
+        1.4821725343574679
+      ],
+      "upright": true,
+      "topic": "spine",
+      "ink": "131b1c",
+      "background": "f6e8c5"
+    },
+    {
+      "text": "07",
+      "size": [
+        0.048,
+        0.03
+      ],
+      "position": [
+        -126.139,
+        -41.218,
+        1.41
+      ],
+      "upright": false,
+      "topic": "index",
+      "ink": "f6e8c5",
+      "background": "24374c"
+    },
+    {
+      "text": "ЦЕХ",
+      "size": [
+        0.12507000000000001,
+        0.055
+      ],
+      "position": [
+        -126.139,
+        -41.218,
+        1.5048920284428886
+      ],
+      "upright": true,
+      "topic": "spine",
+      "ink": "131b1c",
+      "background": "f6e8c5"
+    },
+    {
+      "text": "1992",
+      "size": [
+        0.098,
+        0.026
+      ],
+      "position": [
+        -125.86,
+        -41.183,
+        1.685
+      ],
+      "upright": false,
+      "topic": "year",
+      "ink": "f6e8c5",
+      "background": "24374c"
+    },
+    {
+      "text": "01",
+      "size": [
+        0.048,
+        0.03
+      ],
+      "position": [
+        -125.581,
+        -41.218,
+        1.8199999999999998
+      ],
+      "upright": false,
+      "topic": "index",
+      "ink": "f6e8c5",
+      "background": "183b37"
+    },
+    {
+      "text": "КПП",
+      "size": [
+        0.12507000000000001,
+        0.055
+      ],
+      "position": [
+        -125.581,
+        -41.218,
+        1.9107940811292197
+      ],
+      "upright": true,
+      "topic": "spine",
+      "ink": "131b1c",
+      "background": "f6e8c5"
+    },
+    {
+      "text": "02",
+      "size": [
+        0.048,
+        0.03
+      ],
+      "position": [
+        -125.67399999999999,
+        -41.226000000000006,
+        1.8199999999999998
+      ],
+      "upright": false,
+      "topic": "index",
+      "ink": "f6e8c5",
+      "background": "70251c"
+    },
+    {
+      "text": "АКТЫ",
+      "size": [
+        0.08827020259178796,
+        0.045974063849889564
+      ],
+      "position": [
+        -125.67399999999999,
+        -41.226000000000006,
+        1.8901351012958938
+      ],
+      "upright": true,
+      "topic": "spine",
+      "ink": "131b1c",
+      "background": "f6e8c5"
+    },
+    {
+      "text": "03",
+      "size": [
+        0.048,
+        0.03
+      ],
+      "position": [
+        -125.767,
+        -41.234,
+        1.8199999999999998
+      ],
+      "upright": false,
+      "topic": "index",
+      "ink": "f6e8c5",
+      "background": "24374c"
+    },
+    {
+      "text": "ЦЕХ",
+      "size": [
+        0.12265887900750706,
+        0.055
+      ],
+      "position": [
+        -125.767,
+        -41.234,
+        1.9073294395037537
+      ],
+      "upright": true,
+      "topic": "spine",
+      "ink": "131b1c",
+      "background": "f6e8c5"
+    },
+    {
+      "text": "04",
+      "size": [
+        0.048,
+        0.03
+      ],
+      "position": [
+        -125.86,
+        -41.218,
+        1.8199999999999998
+      ],
+      "upright": false,
+      "topic": "index",
+      "ink": "f6e8c5",
+      "background": "593b24"
+    },
+    {
+      "text": "ОТК",
+      "size": [
+        0.12507000000000001,
+        0.055
+      ],
+      "position": [
+        -125.86,
+        -41.218,
+        1.9136776804336344
+      ],
+      "upright": true,
+      "topic": "spine",
+      "ink": "131b1c",
+      "background": "f6e8c5"
+    },
+    {
+      "text": "05",
+      "size": [
+        0.048,
+        0.03
+      ],
+      "position": [
+        -125.953,
+        -41.226000000000006,
+        1.8199999999999998
+      ],
+      "upright": false,
+      "topic": "index",
+      "ink": "f6e8c5",
+      "background": "183b37"
+    },
+    {
+      "text": "КПП",
+      "size": [
+        0.09039948292911369,
+        0.055
+      ],
+      "position": [
+        -125.953,
+        -41.226000000000006,
+        1.891199741464557
+      ],
+      "upright": true,
+      "topic": "spine",
+      "ink": "131b1c",
+      "background": "f6e8c5"
+    },
+    {
+      "text": "06",
+      "size": [
+        0.048,
+        0.03
+      ],
+      "position": [
+        -126.046,
+        -41.234,
+        1.8199999999999998
+      ],
+      "upright": false,
+      "topic": "index",
+      "ink": "f6e8c5",
+      "background": "70251c"
+    },
+    {
+      "text": "АКТЫ",
+      "size": [
+        0.11511949384567734,
+        0.055
+      ],
+      "position": [
+        -126.046,
+        -41.234,
+        1.9035597469228385
+      ],
+      "upright": true,
+      "topic": "spine",
+      "ink": "131b1c",
+      "background": "f6e8c5"
+    },
+    {
+      "text": "07",
+      "size": [
+        0.048,
+        0.03
+      ],
+      "position": [
+        -126.139,
+        -41.218,
+        1.8199999999999998
+      ],
+      "upright": false,
+      "topic": "index",
+      "ink": "f6e8c5",
+      "background": "24374c"
+    },
+    {
+      "text": "ЦЕХ",
+      "size": [
+        0.12507000000000001,
+        0.055
+      ],
+      "position": [
+        -126.139,
+        -41.218,
+        1.9157505315495778
+      ],
+      "upright": true,
+      "topic": "spine",
+      "ink": "131b1c",
+      "background": "f6e8c5"
+    }
+  ],
+  "Nina17R": [
+    {
+      "text": "1992",
+      "size": [
+        0.1,
+        0.026
+      ],
+      "position": [
+        240.31,
+        -55.4445,
+        0.708
+      ],
+      "upright": false,
+      "topic": "year",
+      "ink": "f6e8c5",
+      "background": "24374c"
+    },
+    {
+      "text": "10",
+      "size": [
+        0.048,
+        0.03
+      ],
+      "position": [
+        240.077,
+        -55.5155,
+        0.838
+      ],
+      "upright": false,
+      "topic": "index",
+      "ink": "f6e8c5",
+      "background": "70251c"
+    },
+    {
+      "text": "УЧЕТ",
+      "size": [
+        0.16951000000000002,
+        0.055
+      ],
+      "position": [
+        240.077,
+        -55.5155,
+        0.9644112977705813
+      ],
+      "upright": true,
+      "topic": "spine",
+      "ink": "131b1c",
+      "background": "f6e8c5"
+    },
+    {
+      "text": "11",
+      "size": [
+        0.048,
+        0.03
+      ],
+      "position": [
+        240.172,
+        -55.5155,
+        0.838
+      ],
+      "upright": false,
+      "topic": "index",
+      "ink": "f6e8c5",
+      "background": "70251c"
+    },
+    {
+      "text": "ГСМ",
+      "size": [
+        0.12507000000000001,
+        0.055
+      ],
+      "position": [
+        240.172,
+        -55.5155,
+        0.941070593789628
+      ],
+      "upright": true,
+      "topic": "spine",
+      "ink": "131b1c",
+      "background": "f6e8c5"
+    },
+    {
+      "text": "12",
+      "size": [
+        0.048,
+        0.03
+      ],
+      "position": [
+        240.267,
+        -55.5155,
+        0.838
+      ],
+      "upright": false,
+      "topic": "index",
+      "ink": "f6e8c5",
+      "background": "183b37"
+    },
+    {
+      "text": "АКТЫ",
+      "size": [
+        0.1606005969204219,
+        0.055
+      ],
+      "position": [
+        240.267,
+        -55.5155,
+        0.9443002984602109
+      ],
+      "upright": true,
+      "topic": "spine",
+      "ink": "131b1c",
+      "background": "f6e8c5"
+    },
+    {
+      "text": "13",
+      "size": [
+        0.048,
+        0.03
+      ],
+      "position": [
+        240.362,
+        -55.5155,
+        0.838
+      ],
+      "upright": false,
+      "topic": "index",
+      "ink": "f6e8c5",
+      "background": "593b24"
+    },
+    {
+      "text": "СМЕНА",
+      "size": [
+        0.14364661731544048,
+        0.055
+      ],
+      "position": [
+        240.362,
+        -55.5155,
+        0.9358233086577202
+      ],
+      "upright": true,
+      "topic": "spine",
+      "ink": "131b1c",
+      "background": "f6e8c5"
+    },
+    {
+      "text": "14",
+      "size": [
+        0.048,
+        0.03
+      ],
+      "position": [
+        240.457,
+        -55.5155,
+        0.838
+      ],
+      "upright": false,
+      "topic": "index",
+      "ink": "f6e8c5",
+      "background": "70251c"
+    },
+    {
+      "text": "ЧЕКИ",
+      "size": [
+        0.16951000000000002,
+        0.055
+      ],
+      "position": [
+        240.457,
+        -55.5155,
+        0.9579357726319089
+      ],
+      "upright": true,
+      "topic": "spine",
+      "ink": "131b1c",
+      "background": "f6e8c5"
+    },
+    {
+      "text": "15",
+      "size": [
+        0.048,
+        0.03
+      ],
+      "position": [
+        240.552,
+        -55.5155,
+        0.838
+      ],
+      "upright": false,
+      "topic": "index",
+      "ink": "f6e8c5",
+      "background": "70251c"
+    },
+    {
+      "text": "ТТН",
+      "size": [
+        0.12507000000000001,
+        0.055
+      ],
+      "position": [
+        240.552,
+        -55.5155,
+        0.9430205348566644
+      ],
+      "upright": true,
+      "topic": "spine",
+      "ink": "131b1c",
+      "background": "f6e8c5"
+    },
+    {
+      "text": "АВТО",
+      "size": [
+        0.109,
+        0.038
+      ],
+      "position": [
+        240.673,
+        -55.553,
+        0.90625
+      ],
+      "upright": false,
+      "topic": "oil",
+      "ink": "f6e8c5",
+      "background": "24374c"
+    },
+    {
+      "text": "М-8",
+      "size": [
+        0.103,
+        0.04
+      ],
+      "position": [
+        240.673,
+        -55.553,
+        0.84175
+      ],
+      "upright": false,
+      "topic": "oil",
+      "ink": "131b1c",
+      "background": "f6e8c5"
+    },
+    {
+      "text": "ГСМ",
+      "size": [
+        0.109,
+        0.038
+      ],
+      "position": [
+        240.851,
+        -55.553,
+        0.90625
+      ],
+      "upright": false,
+      "topic": "oil",
+      "ink": "f6e8c5",
+      "background": "70251c"
+    },
+    {
+      "text": "М-10",
+      "size": [
+        0.103,
+        0.04
+      ],
+      "position": [
+        240.851,
+        -55.553,
+        0.84175
+      ],
+      "upright": false,
+      "topic": "oil",
+      "ink": "131b1c",
+      "background": "f6e8c5"
+    },
+    {
+      "text": "АВТО",
+      "size": [
+        0.109,
+        0.038
+      ],
+      "position": [
+        241.029,
+        -55.553,
+        0.90625
+      ],
+      "upright": false,
+      "topic": "oil",
+      "ink": "f6e8c5",
+      "background": "24374c"
+    },
+    {
+      "text": "М-6",
+      "size": [
+        0.103,
+        0.04
+      ],
+      "position": [
+        241.029,
+        -55.553,
+        0.84175
+      ],
+      "upright": false,
+      "topic": "oil",
+      "ink": "131b1c",
+      "background": "f6e8c5"
+    },
+    {
+      "text": "ГСМ",
+      "size": [
+        0.109,
+        0.038
+      ],
+      "position": [
+        241.207,
+        -55.553,
+        0.90625
+      ],
+      "upright": false,
+      "topic": "oil",
+      "ink": "f6e8c5",
+      "background": "70251c"
+    },
+    {
+      "text": "М-8",
+      "size": [
+        0.103,
+        0.04
+      ],
+      "position": [
+        241.207,
+        -55.553,
+        0.84175
+      ],
+      "upright": false,
+      "topic": "oil",
+      "ink": "131b1c",
+      "background": "f6e8c5"
+    },
+    {
+      "text": "АВТО",
+      "size": [
+        0.109,
+        0.038
+      ],
+      "position": [
+        241.385,
+        -55.553,
+        0.90625
+      ],
+      "upright": false,
+      "topic": "oil",
+      "ink": "f6e8c5",
+      "background": "24374c"
+    },
+    {
+      "text": "М-10",
+      "size": [
+        0.103,
+        0.04
+      ],
+      "position": [
+        241.385,
+        -55.553,
+        0.84175
+      ],
+      "upright": false,
+      "topic": "oil",
+      "ink": "131b1c",
+      "background": "f6e8c5"
+    },
+    {
+      "text": "1991",
+      "size": [
+        0.1,
+        0.026
+      ],
+      "position": [
+        240.31,
+        -55.4445,
+        1.155
+      ],
+      "upright": false,
+      "topic": "year",
+      "ink": "f6e8c5",
+      "background": "24374c"
+    },
+    {
+      "text": "16",
+      "size": [
+        0.048,
+        0.03
+      ],
+      "position": [
+        240.077,
+        -55.5155,
+        1.285
+      ],
+      "upright": false,
+      "topic": "index",
+      "ink": "f6e8c5",
+      "background": "183b37"
+    },
+    {
+      "text": "ГСМ",
+      "size": [
+        0.12507000000000001,
+        0.055
+      ],
+      "position": [
+        240.077,
+        -55.5155,
+        1.412466429543673
+      ],
+      "upright": true,
+      "topic": "spine",
+      "ink": "131b1c",
+      "background": "f6e8c5"
+    },
+    {
+      "text": "17",
+      "size": [
+        0.048,
+        0.03
+      ],
+      "position": [
+        240.172,
+        -55.5155,
+        1.285
+      ],
+      "upright": false,
+      "topic": "index",
+      "ink": "f6e8c5",
+      "background": "24374c"
+    },
+    {
+      "text": "АКТЫ",
+      "size": [
+        0.16951000000000002,
+        0.055
+      ],
+      "position": [
+        240.172,
+        -55.5155,
+        1.4114168315150968
+      ],
+      "upright": true,
+      "topic": "spine",
+      "ink": "131b1c",
+      "background": "f6e8c5"
+    },
+    {
+      "text": "18",
+      "size": [
+        0.048,
+        0.03
+      ],
+      "position": [
+        240.267,
+        -55.5155,
+        1.285
+      ],
+      "upright": false,
+      "topic": "index",
+      "ink": "f6e8c5",
+      "background": "24374c"
+    },
+    {
+      "text": "СМЕНА",
+      "size": [
+        0.16916053782727075,
+        0.055
+      ],
+      "position": [
+        240.267,
+        -55.5155,
+        1.3955802689136354
+      ],
+      "upright": true,
+      "topic": "spine",
+      "ink": "131b1c",
+      "background": "f6e8c5"
+    },
+    {
+      "text": "19",
+      "size": [
+        0.048,
+        0.03
+      ],
+      "position": [
+        240.362,
+        -55.5155,
+        1.285
+      ],
+      "upright": false,
+      "topic": "index",
+      "ink": "f6e8c5",
+      "background": "183b37"
+    },
+    {
+      "text": "ЧЕКИ",
+      "size": [
+        0.09767478528029207,
+        0.05087228400015212
+      ],
+      "position": [
+        240.362,
+        -55.5155,
+        1.3598373926401461
+      ],
+      "upright": true,
+      "topic": "spine",
+      "ink": "131b1c",
+      "background": "f6e8c5"
+    },
+    {
+      "text": "20",
+      "size": [
+        0.048,
+        0.03
+      ],
+      "position": [
+        240.457,
+        -55.5155,
+        1.285
+      ],
+      "upright": false,
+      "topic": "index",
+      "ink": "f6e8c5",
+      "background": "70251c"
+    },
+    {
+      "text": "ТТН",
+      "size": [
+        0.12507000000000001,
+        0.055
+      ],
+      "position": [
+        240.457,
+        -55.5155,
+        1.4076992030421316
+      ],
+      "upright": true,
+      "topic": "spine",
+      "ink": "131b1c",
+      "background": "f6e8c5"
+    },
+    {
+      "text": "АВТО",
+      "size": [
+        0.109,
+        0.038
+      ],
+      "position": [
+        240.673,
+        -55.553,
+        1.35325
+      ],
+      "upright": false,
+      "topic": "oil",
+      "ink": "f6e8c5",
+      "background": "24374c"
+    },
+    {
+      "text": "М-8",
+      "size": [
+        0.103,
+        0.04
+      ],
+      "position": [
+        240.673,
+        -55.553,
+        1.28875
+      ],
+      "upright": false,
+      "topic": "oil",
+      "ink": "131b1c",
+      "background": "f6e8c5"
+    },
+    {
+      "text": "ГСМ",
+      "size": [
+        0.109,
+        0.038
+      ],
+      "position": [
+        240.851,
+        -55.553,
+        1.35325
+      ],
+      "upright": false,
+      "topic": "oil",
+      "ink": "f6e8c5",
+      "background": "70251c"
+    },
+    {
+      "text": "М-10",
+      "size": [
+        0.103,
+        0.04
+      ],
+      "position": [
+        240.851,
+        -55.553,
+        1.28875
+      ],
+      "upright": false,
+      "topic": "oil",
+      "ink": "131b1c",
+      "background": "f6e8c5"
+    },
+    {
+      "text": "АВТО",
+      "size": [
+        0.109,
+        0.038
+      ],
+      "position": [
+        241.029,
+        -55.553,
+        1.35325
+      ],
+      "upright": false,
+      "topic": "oil",
+      "ink": "f6e8c5",
+      "background": "24374c"
+    },
+    {
+      "text": "М-6",
+      "size": [
+        0.103,
+        0.04
+      ],
+      "position": [
+        241.029,
+        -55.553,
+        1.28875
+      ],
+      "upright": false,
+      "topic": "oil",
+      "ink": "131b1c",
+      "background": "f6e8c5"
+    },
+    {
+      "text": "ГСМ",
+      "size": [
+        0.109,
+        0.038
+      ],
+      "position": [
+        241.207,
+        -55.553,
+        1.35325
+      ],
+      "upright": false,
+      "topic": "oil",
+      "ink": "f6e8c5",
+      "background": "70251c"
+    },
+    {
+      "text": "М-8",
+      "size": [
+        0.103,
+        0.04
+      ],
+      "position": [
+        241.207,
+        -55.553,
+        1.28875
+      ],
+      "upright": false,
+      "topic": "oil",
+      "ink": "131b1c",
+      "background": "f6e8c5"
+    },
+    {
+      "text": "АВТО",
+      "size": [
+        0.109,
+        0.038
+      ],
+      "position": [
+        241.385,
+        -55.553,
+        1.35325
+      ],
+      "upright": false,
+      "topic": "oil",
+      "ink": "f6e8c5",
+      "background": "24374c"
+    },
+    {
+      "text": "М-10",
+      "size": [
+        0.103,
+        0.04
+      ],
+      "position": [
+        241.385,
+        -55.553,
+        1.28875
+      ],
+      "upright": false,
+      "topic": "oil",
+      "ink": "131b1c",
+      "background": "f6e8c5"
+    },
+    {
+      "text": "1990",
+      "size": [
+        0.1,
+        0.026
+      ],
+      "position": [
+        240.31,
+        -55.4445,
+        1.602
+      ],
+      "upright": false,
+      "topic": "year",
+      "ink": "f6e8c5",
+      "background": "24374c"
+    },
+    {
+      "text": "22",
+      "size": [
+        0.048,
+        0.03
+      ],
+      "position": [
+        240.077,
+        -55.5155,
+        1.732
+      ],
+      "upright": false,
+      "topic": "index",
+      "ink": "f6e8c5",
+      "background": "70251c"
+    },
+    {
+      "text": "АКТЫ",
+      "size": [
+        0.16951000000000002,
+        0.055
+      ],
+      "position": [
+        240.077,
+        -55.5155,
+        1.858757122502409
+      ],
+      "upright": true,
+      "topic": "spine",
+      "ink": "131b1c",
+      "background": "f6e8c5"
+    },
+    {
+      "text": "23",
+      "size": [
+        0.048,
+        0.03
+      ],
+      "position": [
+        240.172,
+        -55.5155,
+        1.732
+      ],
+      "upright": false,
+      "topic": "index",
+      "ink": "f6e8c5",
+      "background": "593b24"
+    },
+    {
+      "text": "СМЕНА",
+      "size": [
+        0.11710543618707787,
+        0.048793931744615784
+      ],
+      "position": [
+        240.172,
+        -55.5155,
+        1.816552718093539
+      ],
+      "upright": true,
+      "topic": "spine",
+      "ink": "131b1c",
+      "background": "f6e8c5"
+    },
+    {
+      "text": "24",
+      "size": [
+        0.048,
+        0.03
+      ],
+      "position": [
+        240.267,
+        -55.5155,
+        1.732
+      ],
+      "upright": false,
+      "topic": "index",
+      "ink": "f6e8c5",
+      "background": "70251c"
+    },
+    {
+      "text": "ЧЕКИ",
+      "size": [
+        0.12016033982536152,
+        0.055
+      ],
+      "position": [
+        240.267,
+        -55.5155,
+        1.8180801699126807
+      ],
+      "upright": true,
+      "topic": "spine",
+      "ink": "131b1c",
+      "background": "f6e8c5"
+    },
+    {
+      "text": "25",
+      "size": [
+        0.048,
+        0.03
+      ],
+      "position": [
+        240.362,
+        -55.5155,
+        1.732
+      ],
+      "upright": false,
+      "topic": "index",
+      "ink": "f6e8c5",
+      "background": "24374c"
+    },
+    {
+      "text": "ТТН",
+      "size": [
+        0.12507000000000001,
+        0.055
+      ],
+      "position": [
+        240.362,
+        -55.5155,
+        1.856631751994707
+      ],
+      "upright": true,
+      "topic": "spine",
+      "ink": "131b1c",
+      "background": "f6e8c5"
+    },
+    {
+      "text": "26",
+      "size": [
+        0.048,
+        0.03
+      ],
+      "position": [
+        240.457,
+        -55.5155,
+        1.732
+      ],
+      "upright": false,
+      "topic": "index",
+      "ink": "f6e8c5",
+      "background": "70251c"
+    },
+    {
+      "text": "УЧЕТ",
+      "size": [
+        0.16951000000000002,
+        0.055
+      ],
+      "position": [
+        240.457,
+        -55.5155,
+        1.8434516201546838
+      ],
+      "upright": true,
+      "topic": "spine",
+      "ink": "131b1c",
+      "background": "f6e8c5"
+    },
+    {
+      "text": "27",
+      "size": [
+        0.048,
+        0.03
+      ],
+      "position": [
+        240.552,
+        -55.5155,
+        1.732
+      ],
+      "upright": false,
+      "topic": "index",
+      "ink": "f6e8c5",
+      "background": "24374c"
+    },
+    {
+      "text": "ГСМ",
+      "size": [
+        0.12507000000000001,
+        0.055
+      ],
+      "position": [
+        240.552,
+        -55.5155,
+        1.83564063515152
+      ],
+      "upright": true,
+      "topic": "spine",
+      "ink": "131b1c",
+      "background": "f6e8c5"
+    },
+    {
+      "text": "ВЭФ",
+      "size": [
+        0.098,
+        0.035
+      ],
+      "position": [
+        241.125,
+        -55.4795,
+        1.812
+      ],
+      "upright": false,
+      "topic": "text",
+      "ink": "f6e8c5",
+      "background": "523217"
+    },
+    {
+      "text": "1989",
+      "size": [
+        0.1,
+        0.026
+      ],
+      "position": [
+        240.31,
+        -55.4445,
+        2.0490000000000004
+      ],
+      "upright": false,
+      "topic": "year",
+      "ink": "f6e8c5",
+      "background": "24374c"
+    },
+    {
+      "text": "28",
+      "size": [
+        0.048,
+        0.03
+      ],
+      "position": [
+        240.077,
+        -55.5155,
+        2.1790000000000003
+      ],
+      "upright": false,
+      "topic": "index",
+      "ink": "f6e8c5",
+      "background": "70251c"
+    },
+    {
+      "text": "СМЕНА",
+      "size": [
+        0.12578936319667477,
+        0.05241223466528116
+      ],
+      "position": [
+        240.077,
+        -55.5155,
+        2.267894681598338
+      ],
+      "upright": true,
+      "topic": "spine",
+      "ink": "131b1c",
+      "background": "f6e8c5"
+    },
+    {
+      "text": "29",
+      "size": [
+        0.048,
+        0.03
+      ],
+      "position": [
+        240.172,
+        -55.5155,
+        2.1790000000000003
+      ],
+      "upright": false,
+      "topic": "index",
+      "ink": "f6e8c5",
+      "background": "70251c"
+    },
+    {
+      "text": "ЧЕКИ",
+      "size": [
+        0.1206532056432539,
+        0.055
+      ],
+      "position": [
+        240.172,
+        -55.5155,
+        2.2653266028216272
+      ],
+      "upright": true,
+      "topic": "spine",
+      "ink": "131b1c",
+      "background": "f6e8c5"
+    },
+    {
+      "text": "30",
+      "size": [
+        0.048,
+        0.03
+      ],
+      "position": [
+        240.267,
+        -55.5155,
+        2.1790000000000003
+      ],
+      "upright": false,
+      "topic": "index",
+      "ink": "f6e8c5",
+      "background": "593b24"
+    },
+    {
+      "text": "ТТН",
+      "size": [
+        0.10616263110781189,
+        0.055
+      ],
+      "position": [
+        240.267,
+        -55.5155,
+        2.2580813155539063
+      ],
+      "upright": true,
+      "topic": "spine",
+      "ink": "131b1c",
+      "background": "f6e8c5"
+    },
+    {
+      "text": "31",
+      "size": [
+        0.048,
+        0.03
+      ],
+      "position": [
+        240.362,
+        -55.5155,
+        2.1790000000000003
+      ],
+      "upright": false,
+      "topic": "index",
+      "ink": "f6e8c5",
+      "background": "24374c"
+    },
+    {
+      "text": "УЧЕТ",
+      "size": [
+        0.15498413690181728,
+        0.055
+      ],
+      "position": [
+        240.362,
+        -55.5155,
+        2.282492068450909
+      ],
+      "upright": true,
+      "topic": "spine",
+      "ink": "131b1c",
+      "background": "f6e8c5"
+    },
+    {
+      "text": "32",
+      "size": [
+        0.048,
+        0.03
+      ],
+      "position": [
+        240.457,
+        -55.5155,
+        2.1790000000000003
+      ],
+      "upright": false,
+      "topic": "index",
+      "ink": "f6e8c5",
+      "background": "593b24"
+    },
+    {
+      "text": "ГСМ",
+      "size": [
+        0.12507000000000001,
+        0.055
+      ],
+      "position": [
+        240.457,
+        -55.5155,
+        2.2830365110963884
+      ],
+      "upright": true,
+      "topic": "spine",
+      "ink": "131b1c",
+      "background": "f6e8c5"
+    },
+    {
+      "text": "ИНСТРУКЦИЯ",
+      "size": [
+        0.226,
+        0.036
+      ],
+      "position": [
+        240.665,
+        -55.5035,
+        2.148
+      ],
+      "upright": false,
+      "topic": "text",
+      "ink": "f6e8c5",
+      "background": "183b37"
+    },
+    {
+      "text": "ГРАФИК",
+      "size": [
+        0.419,
+        0.085
+      ],
+      "position": [
+        242.049,
+        -56.106,
+        2.104
+      ],
+      "upright": false,
+      "topic": "text",
+      "ink": "f6e8c5",
+      "background": "f6e8c5"
+    },
+    {
+      "text": "ПН - СБ",
+      "size": [
+        0.275,
+        0.067
+      ],
+      "position": [
+        242.049,
+        -56.109,
+        1.967
+      ],
+      "upright": false,
+      "topic": "hours",
+      "ink": "70251c",
+      "background": "f6e8c5"
+    },
+    {
+      "text": "7:00 - 22:00",
+      "size": [
+        0.469,
+        0.064
+      ],
+      "position": [
+        242.049,
+        -56.109,
+        1.84
+      ],
+      "upright": false,
+      "topic": "hours",
+      "ink": "131b1c",
+      "background": "f6e8c5"
+    },
+    {
+      "text": "ВС",
+      "size": [
+        0.122,
+        0.067
+      ],
+      "position": [
+        242.049,
+        -56.109,
+        1.713
+      ],
+      "upright": false,
+      "topic": "hours",
+      "ink": "70251c",
+      "background": "f6e8c5"
+    },
+    {
+      "text": "8:00 - 20:00",
+      "size": [
+        0.469,
+        0.064
+      ],
+      "position": [
+        242.049,
+        -56.109,
+        1.586
+      ],
+      "upright": false,
+      "topic": "hours",
+      "ink": "131b1c",
+      "background": "f6e8c5"
+    }
+  ]
+}

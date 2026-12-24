@@ -1,0 +1,288 @@
+{
+  "CoatRack17R": {
+    "position": [
+      -2022.0,
+      13936.9,
+      172.4
+    ],
+    "extent": [
+      9.0,
+      366.0,
+      18.0
+    ],
+    "profile": "BlockAll"
+  },
+  "CoatHook17R_0_0": {
+    "position": [
+      -2030.7,
+      13774.8,
+      172.2
+    ],
+    "extent": [
+      12.0,
+      3.4,
+      11.7
+    ],
+    "profile": "BlockAll"
+  },
+  "CoatHook17R_0_1": {
+    "position": [
+      -2030.7,
+      13814.4,
+      172.2
+    ],
+    "extent": [
+      12.0,
+      3.4,
+      11.7
+    ],
+    "profile": "BlockAll"
+  },
+  "CoatHook17R_0_2": {
+    "position": [
+      -2030.7,
+      13854.0,
+      172.2
+    ],
+    "extent": [
+      12.0,
+      3.4,
+      11.7
+    ],
+    "profile": "BlockAll"
+  },
+  "CoatHook17R_1_0": {
+    "position": [
+      -2030.7,
+      13897.3,
+      172.2
+    ],
+    "extent": [
+      12.0,
+      3.4,
+      11.7
+    ],
+    "profile": "BlockAll"
+  },
+  "CoatHook17R_1_1": {
+    "position": [
+      -2030.7,
+      13936.9,
+      172.2
+    ],
+    "extent": [
+      12.0,
+      3.4,
+      11.7
+    ],
+    "profile": "BlockAll"
+  },
+  "CoatHook17R_1_2": {
+    "position": [
+      -2030.7,
+      13976.5,
+      172.2
+    ],
+    "extent": [
+      12.0,
+      3.4,
+      11.7
+    ],
+    "profile": "BlockAll"
+  },
+  "CoatHook17R_2_0": {
+    "position": [
+      -2030.7,
+      14019.8,
+      172.2
+    ],
+    "extent": [
+      12.0,
+      3.4,
+      11.7
+    ],
+    "profile": "BlockAll"
+  },
+  "CoatHook17R_2_1": {
+    "position": [
+      -2030.7,
+      14059.4,
+      172.2
+    ],
+    "extent": [
+      12.0,
+      3.4,
+      11.7
+    ],
+    "profile": "BlockAll"
+  },
+  "CoatHook17R_2_2": {
+    "position": [
+      -2030.7,
+      14099.0,
+      172.2
+    ],
+    "extent": [
+      12.0,
+      3.4,
+      11.7
+    ],
+    "profile": "BlockAll"
+  },
+  "MirrorFrames17R": {
+    "position": [
+      -736.5,
+      12500.0,
+      183.6
+    ],
+    "extent": [
+      13.0,
+      999.0,
+      158.0
+    ],
+    "profile": "BlockAll"
+  },
+  "HeatPipe17R_0": {
+    "position": [
+      -2851.8,
+      12191.2,
+      29.8
+    ],
+    "extent": [
+      6.6,
+      904.0,
+      6.6
+    ],
+    "profile": "BlockAll"
+  },
+  "HeatPipe17R_1": {
+    "position": [
+      -2851.8,
+      12191.2,
+      77.1
+    ],
+    "extent": [
+      6.6,
+      904.0,
+      6.6
+    ],
+    "profile": "BlockAll"
+  },
+  "ParkSign17R": {
+    "position": [
+      -3234.9,
+      -12759.4,
+      213.7
+    ],
+    "extent": [
+      8.0,
+      84.0,
+      84.0
+    ],
+    "profile": "BlockAll"
+  },
+  "ParkIsland17R_0": {
+    "position": [
+      -2006.1,
+      -13712.0,
+      8.4
+    ],
+    "extent": [
+      50.9,
+      487.0,
+      16.6
+    ],
+    "profile": "BlockAll"
+  },
+  "ParkIsland17R_1": {
+    "position": [
+      -2006.1,
+      -12512.0,
+      8.4
+    ],
+    "extent": [
+      50.9,
+      487.0,
+      16.6
+    ],
+    "profile": "BlockAll"
+  },
+  "GatePost17R_0": {
+    "position": [
+      -864.1,
+      -13998.0,
+      106.1
+    ],
+    "extent": [
+      32.4,
+      31.2,
+      212.5
+    ],
+    "profile": "BlockAll"
+  },
+  "GatePost17R_1": {
+    "position": [
+      -864.1,
+      -13646.6,
+      106.1
+    ],
+    "extent": [
+      32.4,
+      31.2,
+      212.5
+    ],
+    "profile": "BlockAll"
+  },
+  "GatePost17R_2": {
+    "position": [
+      -864.1,
+      -13295.2,
+      106.1
+    ],
+    "extent": [
+      32.4,
+      31.2,
+      212.5
+    ],
+    "profile": "BlockAll"
+  },
+  "GatePost17R_3": {
+    "position": [
+      -864.1,
+      -12943.8,
+      106.1
+    ],
+    "extent": [
+      32.4,
+      31.2,
+      212.5
+    ],
+    "profile": "BlockAll"
+  },
+  "GatePost17R_4": {
+    "position": [
+      -864.1,
+      -12592.4,
+      106.1
+    ],
+    "extent": [
+      32.4,
+      31.2,
+      212.5
+    ],
+    "profile": "BlockAll"
+  },
+  "GatePost17R_5": {
+    "position": [
+      -864.1,
+      -12241.0,
+      106.1
+    ],
+    "extent": [
+      32.4,
+      31.2,
+      212.5
+    ],
+    "profile": "BlockAll"
+  }
+}

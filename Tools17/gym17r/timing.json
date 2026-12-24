@@ -1,0 +1,105 @@
+{
+  "LockerTakeR": {
+    "deltaDeg": 25.706,
+    "track": "hand_r",
+    "frame": 29,
+    "hand_r": [
+      8.36,
+      150
+    ],
+    "hand_l": [
+      3.91,
+      29
+    ],
+    "foot_r": [
+      0.0,
+      77
+    ],
+    "foot_l": [
+      1.07,
+      153
+    ],
+    "n": 156,
+    "contactMaxCm": {
+      "right_edge": 0.0,
+      "glove_cord": 0.0
+    }
+  },
+  "LockerStoreR": {
+    "deltaDeg": 25.706,
+    "track": "hand_r",
+    "frame": 29,
+    "hand_r": [
+      8.36,
+      150
+    ],
+    "hand_l": [
+      3.76,
+      82
+    ],
+    "foot_r": [
+      0.0,
+      77
+    ],
+    "foot_l": [
+      1.07,
+      153
+    ],
+    "n": 156,
+    "contactMaxCm": {
+      "glove_cord": 0.051,
+      "right_edge": 0.0
+    }
+  },
+  "GloveRopesR": {
+    "deltaDeg": 21.289,
+    "track": "calf_l",
+    "frame": 11,
+    "hand_r": [
+      6.43,
+      8
+    ],
+    "hand_l": [
+      6.72,
+      50
+    ],
+    "foot_r": [
+      11.7,
+      47
+    ],
+    "foot_l": [
+      11.69,
+      13
+    ],
+    "n": 74,
+    "contactMaxCm": {
+      "mitt": 0.0
+    }
+  },
+  "GlovePartnerR": {
+    "deltaDeg": 96.309,
+    "track": "upperarm_r",
+    "frame": 244,
+    "hand_r": [
+      50.81,
+      244
+    ],
+    "hand_l": [
+      48.81,
+      244
+    ],
+    "foot_r": [
+      18.78,
+      244
+    ],
+    "foot_l": [
+      5.87,
+      244
+    ],
+    "n": 364,
+    "contactMaxCm": {
+      "rest": 0.0,
+      "mitt": 0.0
+    }
+  }
+}

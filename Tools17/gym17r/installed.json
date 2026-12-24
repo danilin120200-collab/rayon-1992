@@ -1,0 +1,34 @@
+{
+  "clips": {
+    "LockerTakeR": {
+      "path": "/Game/Motion17/A17_LockerTakeR",
+      "keys": 157,
+      "changedTracks": 64,
+      "maxSampledErrorDeg": 8e-05
+    },
+    "LockerStoreR": {
+      "path": "/Game/Motion17/A17_LockerStoreR",
+      "keys": 157,
+      "changedTracks": 64,
+      "maxSampledErrorDeg": 8e-05
+    },
+    "GloveRopesR": {
+      "path": "/Game/Motion17/A17_GloveRopesR",
+      "keys": 75,
+      "changedTracks": 64,
+      "maxSampledErrorDeg": 0.00011
+    },
+    "GlovePartnerR": {
+      "path": "/Game/Motion17/A17_GlovePartnerR",
+      "keys": 365,
+      "changedTracks": 64,
+      "maxSampledErrorDeg": 8e-05
+    }
+  },
+  "props": {
+    "Bundle17Q": "/Game/Courtyard/SM_Bundle17R.SM_Bundle17R",
+    "Hook17R": "/Game/Courtyard/SM_Hook17R.SM_Hook17R",
+    "Plate17Q": "/Game/Courtyard/SM_Plate17R.SM_Plate17R"
+  },
+  "collider": "/Game/Street/Block.Block:PersistentLevel.StaticMeshActor_2027"
+}

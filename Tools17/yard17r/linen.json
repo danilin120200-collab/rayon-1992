@@ -1,0 +1,965 @@
+{
+  "Linen17R_0": {
+    "layers": [
+      [
+        "Panel",
+        11932,
+        18294
+      ],
+      [
+        "Oxide",
+        140,
+        210
+      ],
+      [
+        "RoomPaper11",
+        3060,
+        4590
+      ],
+      [
+        "RoomFold11",
+        6056,
+        9084
+      ],
+      [
+        "Medallion",
+        228,
+        342
+      ],
+      [
+        "PantryPane",
+        540,
+        810
+      ],
+      [
+        "Iron",
+        4644,
+        10320
+      ],
+      [
+        "Runoff",
+        536,
+        804
+      ],
+      [
+        "Gallery133",
+        236,
+        354
+      ],
+      [
+        "October",
+        44,
+        66
+      ],
+      [
+        "Cloth",
+        2154,
+        8784
+      ],
+      [
+        "Lamp",
+        1636,
+        4050
+      ],
+      [
+        "Number",
+        4,
+        6
+      ],
+      [
+        "Nickel",
+        442,
+        1056
+      ],
+      [
+        "Entrance",
+        4,
+        6
+      ],
+      [
+        "Wood",
+        1152,
+        1728
+      ],
+      [
+        "Flyer",
+        4,
+        6
+      ],
+      [
+        "Buy",
+        4,
+        6
+      ],
+      [
+        "Notice",
+        4,
+        6
+      ],
+      [
+        "Page",
+        4,
+        6
+      ],
+      [
+        "Glass",
+        208,
+        312
+      ],
+      [
+        "Warm",
+        12,
+        18
+      ]
+    ],
+    "digest": "1280231ac4a6e68a59894c1c49e245e7d21d1f0c21089fd8b49cfdebeb673b7c",
+    "actors": [
+      "Split136_NoSeven_0_0"
+    ],
+    "base": "SM_Linen17Q_0",
+    "towels": 6,
+    "pegs": 0
+  },
+  "Linen17R_1": {
+    "layers": [
+      [
+        "Oxide",
+        17382,
+        27426
+      ],
+      [
+        "RoomFit11",
+        12722,
+        25347
+      ],
+      [
+        "Spines15",
+        612,
+        918
+      ]
+    ],
+    "digest": "a965934ba088aaf96b60096f9f8329051fbd1574b227848f76a899c3c91487b5",
+    "actors": [
+      "Split136_NoSeven_0_1"
+    ],
+    "base": "SM_City15_Split136_NoSeven134_1_b93f9dd8",
+    "towels": 0,
+    "pegs": 6
+  },
+  "Linen17R_2": {
+    "layers": [
+      [
+        "Oxide",
+        15974,
+        25410
+      ],
+      [
+        "RoomFit11",
+        10538,
+        21240
+      ],
+      [
+        "Spines15",
+        412,
+        618
+      ]
+    ],
+    "digest": "465ec1726fe3314d734e2f3c292a93bba2c3e334528bfb76b9940901fdd4d54e",
+    "actors": [
+      "Split136_NoSeven_0_2"
+    ],
+    "base": "SM_City15_Split136_NoSeven134_2_67c3379f",
+    "towels": 0,
+    "pegs": 6
+  },
+  "Linen17R_3": {
+    "layers": [
+      [
+        "Panel",
+        10468,
+        15810
+      ],
+      [
+        "Oxide",
+        116,
+        174
+      ],
+      [
+        "RoomPaper11",
+        3012,
+        4518
+      ],
+      [
+        "RoomFold11",
+        6056,
+        9084
+      ],
+      [
+        "Gallery133",
+        216,
+        324
+      ],
+      [
+        "October",
+        68,
+        102
+      ],
+      [
+        "PantryPane",
+        536,
+        804
+      ],
+      [
+        "Iron",
+        4076,
+        8772
+      ],
+      [
+        "Cloth",
+        3876,
+        16920
+      ],
+      [
+        "Runoff",
+        476,
+        714
+      ],
+      [
+        "Medallion",
+        220,
+        330
+      ],
+      [
+        "Lamp",
+        1254,
+        3078
+      ],
+      [
+        "Warm",
+        16,
+        24
+      ],
+      [
+        "Glass",
+        212,
+        318
+      ]
+    ],
+    "digest": "c909ccfc789fe650e486abf5fe86225f9c2cd9cd8e59b216486f4e6b4a37d90f",
+    "actors": [
+      "WestHomes134_0",
+      "Split136_Block2_2_0",
+      "Split136_Block2_5_0",
+      "Split136_Block2_141_0"
+    ],
+    "base": "SM_Linen17Q_1",
+    "towels": 12,
+    "pegs": 0
+  },
+  "Linen17R_4": {
+    "layers": [
+      [
+        "Oxide",
+        15934,
+        25218
+      ],
+      [
+        "RoomFit11",
+        12798,
+        25659
+      ],
+      [
+        "Spines15",
+        572,
+        858
+      ]
+    ],
+    "digest": "2143295c7b038e0e72cc636ac96dacc8668b308660701ace0cb9e16fdddce646",
+    "actors": [
+      "Split136_Block2_2_1",
+      "Split136_Block2_5_1",
+      "Split136_Block2_141_1",
+      "WestRoom15_0_0"
+    ],
+    "base": "SM_City15_Split136_Block2134_1_fa16f7ea",
+    "towels": 0,
+    "pegs": 12
+  },
+  "Linen17R_5": {
+    "layers": [
+      [
+        "Oxide",
+        16082,
+        25548
+      ],
+      [
+        "RoomFit11",
+        13706,
+        28041
+      ],
+      [
+        "Spines15",
+        596,
+        894
+      ]
+    ],
+    "digest": "26e92e244654b9b69817c993a7f8f6ef9d6023f80c482aa901ebdfd1027bca71",
+    "actors": [
+      "Split136_Block2_2_2",
+      "Split136_Block2_5_2",
+      "Split136_Block2_141_2",
+      "WestRoom15_0_1"
+    ],
+    "base": "SM_City15_Split136_Block2134_2_1a79cb12",
+    "towels": 0,
+    "pegs": 12
+  },
+  "Linen17R_6": {
+    "layers": [
+      [
+        "Panel",
+        10468,
+        15810
+      ],
+      [
+        "Oxide",
+        116,
+        174
+      ],
+      [
+        "RoomPaper11",
+        2964,
+        4446
+      ],
+      [
+        "RoomFold11",
+        6008,
+        9012
+      ],
+      [
+        "Gallery133",
+        228,
+        342
+      ],
+      [
+        "October",
+        68,
+        102
+      ],
+      [
+        "PantryPane",
+        532,
+        798
+      ],
+      [
+        "Iron",
+        4076,
+        8772
+      ],
+      [
+        "Cloth",
+        3780,
+        16776
+      ],
+      [
+        "Runoff",
+        504,
+        756
+      ],
+      [
+        "Lamp",
+        1502,
+        3678
+      ],
+      [
+        "Medallion",
+        224,
+        336
+      ],
+      [
+        "Glass",
+        228,
+        342
+      ],
+      [
+        "Warm",
+        16,
+        24
+      ]
+    ],
+    "digest": "0cf88e95803a9a233da98ffa606c90bb6bc544b3609fa734832b8bf5a7ab98a2",
+    "actors": [
+      "WestHomes134_2",
+      "Split136_BlockSouth_3_0",
+      "Split136_BlockSouth_6_0",
+      "Split136_BlockSouth_140_0"
+    ],
+    "base": "SM_Linen17Q_2",
+    "towels": 12,
+    "pegs": 0
+  },
+  "Linen17R_7": {
+    "layers": [
+      [
+        "Oxide",
+        16258,
+        25650
+      ],
+      [
+        "RoomFit11",
+        12753,
+        25416
+      ],
+      [
+        "Spines15",
+        552,
+        828
+      ]
+    ],
+    "digest": "6f465bb7c62e7361c59fba63c4dd1e05564f1944d62b75bb0de4439c3b0014a0",
+    "actors": [
+      "Split136_BlockSouth_3_1",
+      "Split136_BlockSouth_6_1",
+      "Split136_BlockSouth_140_1",
+      "WestRoom15_2_0"
+    ],
+    "base": "SM_City15_Split136_BlockSouth134_1_cd73288b",
+    "towels": 0,
+    "pegs": 18
+  },
+  "Linen17R_8": {
+    "layers": [
+      [
+        "Oxide",
+        15902,
+        25278
+      ],
+      [
+        "RoomFit11",
+        12736,
+        25473
+      ],
+      [
+        "Spines15",
+        588,
+        882
+      ]
+    ],
+    "digest": "5caaab59c5a03dbea5473301b6d99c607d467adea72eee846b83b443977ad3da",
+    "actors": [
+      "Split136_BlockSouth_3_2",
+      "Split136_BlockSouth_6_2",
+      "Split136_BlockSouth_140_2",
+      "WestRoom15_2_1"
+    ],
+    "base": "SM_City15_Split136_BlockSouth134_2_0f5f7c62",
+    "towels": 0,
+    "pegs": 6
+  },
+  "Linen17R_9": {
+    "layers": [
+      [
+        "Panel",
+        10468,
+        15810
+      ],
+      [
+        "Oxide",
+        116,
+        174
+      ],
+      [
+        "RoomPaper11",
+        2724,
+        4086
+      ],
+      [
+        "Lamp",
+        1066,
+        2568
+      ],
+      [
+        "RoomFold11",
+        5768,
+        8652
+      ],
+      [
+        "Gallery133",
+        224,
+        336
+      ],
+      [
+        "October",
+        68,
+        102
+      ],
+      [
+        "PantryPane",
+        512,
+        768
+      ],
+      [
+        "Iron",
+        3376,
+        7176
+      ],
+      [
+        "Runoff",
+        468,
+        702
+      ],
+      [
+        "Cloth",
+        4857,
+        21168
+      ],
+      [
+        "Medallion",
+        200,
+        300
+      ],
+      [
+        "Glass",
+        268,
+        402
+      ],
+      [
+        "Warm",
+        8,
+        12
+      ]
+    ],
+    "digest": "86b80e3133abe64ecec90f43b4ed268c2e6ac47369796a14062043f3ed4f0900",
+    "actors": [
+      "WestHomes134_1",
+      "Split136_BlockWest_1_0",
+      "Split136_BlockWest_4_0",
+      "Split136_BlockWest_139_0"
+    ],
+    "base": "SM_Linen17Q_3",
+    "towels": 15,
+    "pegs": 0
+  },
+  "Linen17R_10": {
+    "layers": [
+      [
+        "Oxide",
+        15734,
+        24864
+      ],
+      [
+        "RoomFit11",
+        12777,
+        25815
+      ],
+      [
+        "Spines15",
+        624,
+        936
+      ]
+    ],
+    "digest": "0c5c8d69872bbb765038fec6545b678085c47c706a66073a6072d04d22e3db6d",
+    "actors": [
+      "Split136_BlockWest_1_1",
+      "Split136_BlockWest_4_1",
+      "Split136_BlockWest_139_1",
+      "WestRoom15_1_0"
+    ],
+    "base": "SM_City15_Split136_BlockWest134_1_559e7204",
+    "towels": 0,
+    "pegs": 12
+  },
+  "Linen17R_11": {
+    "layers": [
+      [
+        "Oxide",
+        16838,
+        26466
+      ],
+      [
+        "RoomFit11",
+        11948,
+        23652
+      ],
+      [
+        "Spines15",
+        552,
+        828
+      ]
+    ],
+    "digest": "0f1b93e6b6cb02e6e310dad4739973c2fc030e3633b52a98f20a565e652b2f98",
+    "actors": [
+      "Split136_BlockWest_1_2",
+      "Split136_BlockWest_4_2",
+      "Split136_BlockWest_139_2",
+      "WestRoom15_1_1"
+    ],
+    "base": "SM_City15_Split136_BlockWest134_2_4e090c16",
+    "towels": 0,
+    "pegs": 18
+  },
+  "Linen17R_12": {
+    "layers": [
+      [
+        "Panel",
+        7632,
+        11484
+      ],
+      [
+        "Oxide",
+        26232,
+        40680
+      ],
+      [
+        "Iron",
+        13928,
+        23724
+      ],
+      [
+        "Lamp",
+        348,
+        522
+      ],
+      [
+        "Wood",
+        24,
+        36
+      ],
+      [
+        "PorcelainSigns15",
+        12,
+        18
+      ],
+      [
+        "PantryPane",
+        716,
+        1074
+      ],
+      [
+        "RoomPaper11",
+        2276,
+        3414
+      ],
+      [
+        "RoomFit11",
+        21208,
+        36942
+      ],
+      [
+        "RoomFold11",
+        8592,
+        12888
+      ],
+      [
+        "Medallion",
+        388,
+        582
+      ],
+      [
+        "Cloth",
+        3612,
+        16524
+      ],
+      [
+        "Runoff",
+        1012,
+        1518
+      ],
+      [
+        "Spines15",
+        2592,
+        3888
+      ],
+      [
+        "October",
+        44,
+        66
+      ],
+      [
+        "Gallery133",
+        156,
+        234
+      ]
+    ],
+    "digest": "82e8d1c1ce9589d15ea99ba3a2d7bac1fd961284a25d5ce1691f62ce845602d1",
+    "actors": [
+      "Zavodskaya15_2"
+    ],
+    "base": "SM_Linen17Q_4",
+    "towels": 12,
+    "pegs": 24
+  },
+  "Linen17R_13": {
+    "layers": [
+      [
+        "Panel",
+        3008,
+        4548
+      ],
+      [
+        "Oxide",
+        8920,
+        13866
+      ],
+      [
+        "Iron",
+        6168,
+        10614
+      ],
+      [
+        "Lamp",
+        120,
+        180
+      ],
+      [
+        "Wood",
+        24,
+        36
+      ],
+      [
+        "PorcelainSigns15",
+        8,
+        12
+      ],
+      [
+        "PantryPane",
+        220,
+        330
+      ],
+      [
+        "RoomPaper11",
+        696,
+        1044
+      ],
+      [
+        "RoomFit11",
+        5944,
+        10002
+      ],
+      [
+        "RoomFold11",
+        2640,
+        3960
+      ],
+      [
+        "Gallery133",
+        44,
+        66
+      ],
+      [
+        "Runoff",
+        296,
+        444
+      ],
+      [
+        "Medallion",
+        124,
+        186
+      ],
+      [
+        "Spines15",
+        888,
+        1332
+      ],
+      [
+        "October",
+        16,
+        24
+      ],
+      [
+        "Cloth",
+        1626,
+        7992
+      ]
+    ],
+    "digest": "bb8db91e825d4ac10d1a169a1318939df334e34ceea8d77f32aa22eed8e85b6b",
+    "actors": [
+      "Zavodskaya15_4"
+    ],
+    "base": "SM_Linen17Q_5",
+    "towels": 6,
+    "pegs": 12
+  },
+  "Linen17R_14": {
+    "layers": [
+      [
+        "Panel",
+        4208,
+        6348
+      ],
+      [
+        "Oxide",
+        13658,
+        21564
+      ],
+      [
+        "Iron",
+        6676,
+        11670
+      ],
+      [
+        "Lamp",
+        192,
+        288
+      ],
+      [
+        "Wood",
+        24,
+        36
+      ],
+      [
+        "PorcelainSigns15",
+        12,
+        18
+      ],
+      [
+        "PantryPane",
+        380,
+        570
+      ],
+      [
+        "RoomPaper11",
+        1224,
+        1836
+      ],
+      [
+        "RoomFit11",
+        12504,
+        22266
+      ],
+      [
+        "RoomFold11",
+        4560,
+        6840
+      ],
+      [
+        "Spines15",
+        1656,
+        2484
+      ],
+      [
+        "Medallion",
+        208,
+        312
+      ],
+      [
+        "Cloth",
+        1209,
+        4590
+      ],
+      [
+        "Runoff",
+        592,
+        888
+      ],
+      [
+        "Gallery133",
+        68,
+        102
+      ],
+      [
+        "October",
+        20,
+        30
+      ]
+    ],
+    "digest": "a5ca4f942bf89d84b1d64885cef1e28c670d32cc94fa66fbde03e44d2731cec3",
+    "actors": [
+      "Zavodskaya15_6"
+    ],
+    "base": "SM_Linen17Q_6",
+    "towels": 3,
+    "pegs": 6
+  },
+  "Linen17R_15": {
+    "layers": [
+      [
+        "Panel",
+        4416,
+        6660
+      ],
+      [
+        "Oxide",
+        14088,
+        22056
+      ],
+      [
+        "Iron",
+        7860,
+        13848
+      ],
+      [
+        "Lamp",
+        196,
+        294
+      ],
+      [
+        "Wood",
+        24,
+        36
+      ],
+      [
+        "PorcelainSigns15",
+        12,
+        18
+      ],
+      [
+        "PantryPane",
+        380,
+        570
+      ],
+      [
+        "RoomPaper11",
+        1204,
+        1806
+      ],
+      [
+        "RoomFit11",
+        10188,
+        17262
+      ],
+      [
+        "RoomFold11",
+        4560,
+        6840
+      ],
+      [
+        "Spines15",
+        1248,
+        1872
+      ],
+      [
+        "Medallion",
+        220,
+        330
+      ],
+      [
+        "Cloth",
+        1842,
+        8316
+      ],
+      [
+        "Gallery133",
+        80,
+        120
+      ],
+      [
+        "Runoff",
+        540,
+        810
+      ],
+      [
+        "October",
+        16,
+        24
+      ]
+    ],
+    "digest": "b68de64e0468723a6e5889d1a9c464aa5139317ecc4b47da13a97168d020d3c2",
+    "actors": [
+      "Zavodskaya15_7"
+    ],
+    "base": "SM_Linen17Q_7",
+    "towels": 6,
+    "pegs": 12
+  }
+}

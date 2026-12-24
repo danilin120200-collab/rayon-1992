@@ -1,0 +1,36 @@
+{
+  "VektorOffice17R": {
+    "unchanged_triangles": 20454,
+    "added_triangles": 7052,
+    "net_triangles": 3832,
+    "spines": 14,
+    "cap_height_mm": [
+      46.0,
+      55.0
+    ],
+    "print_count": 73,
+    "counter_preserved": true,
+    "max_half_uv_area_error_pct": 2.51,
+    "backing": {
+      "samples": 365,
+      "minimum_separation_mm": 2.3
+    }
+  },
+  "Nina17R": {
+    "unchanged_triangles": 43536,
+    "added_triangles": 9335,
+    "net_triangles": 5187,
+    "spines": 22,
+    "cap_height_mm": [
+      48.8,
+      55.0
+    ],
+    "print_count": 75,
+    "counter_preserved": true,
+    "max_half_uv_area_error_pct": 3.02,
+    "backing": {
+      "samples": 375,
+      "minimum_separation_mm": 3.0
+    }
+  }
+}
