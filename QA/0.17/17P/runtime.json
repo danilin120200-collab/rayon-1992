@@ -1,0 +1,424 @@
+{
+  "Vector17P": {
+    "captureCount": 54,
+    "logSHA256": "edd6ab2d6aef9590564ef69a6019b54d73b64fd44bcdb3ef31e686f76b24cc2c",
+    "events": {
+      "17P.Mill.Start": 1,
+      "17P.Mill.Stop": 1,
+      "17P.Roots.Bound": 1,
+      "17P.Lever.Bound": 1
+    },
+    "issues": [],
+    "millAudio": {
+      "Playing AudioComponent": 1,
+      "Stopping AudioComponent": 1
+    }
+  },
+  "WalkP": {
+    "captureCount": 67,
+    "logSHA256": "d6ebc1fb7a90450c8d91486d0f569e0e34ed95b07d60e684f67faaf5cd123b99",
+    "events": {
+      "Climb.Land": 1,
+      "17P.Bench.Around": 1,
+      "17P.Bench.Ready": 1,
+      "Hero17.Anim.A17_BenchC": 1,
+      "17P.Bench.Exit": 1,
+      "17P.Grip.PalmErrorCm": 6,
+      "17P.Yard.End": 1,
+      "17P.Roots.Bound": 1,
+      "17P.Lever.Bound": 1
+    },
+    "issues": [],
+    "17P.Yard.End": [
+      "X=-2460.400 Y=17300.000 Z=380.150"
+    ],
+    "17P.Bench.Exit": [
+      "X=1111.000 Y=-440.000 Z=90.150"
+    ],
+    "17P.Grip.PalmErrorCm": [
+      "X=0.000 Y=0.000 Z=-1.400",
+      "X=0.000 Y=0.000 Z=-1.400",
+      "X=0.000 Y=0.000 Z=-1.400",
+      "X=0.000 Y=0.000 Z=-1.400",
+      "X=0.000 Y=0.000 Z=-1.400",
+      "X=0.000 Y=0.000 Z=-1.400"
+    ],
+    "additionalAirGrab": 0
+  },
+  "Shift": {
+    "captureCount": 59,
+    "logSHA256": "abbed9bccddfb097ac231f4b728737ca1d9e954080434c7bc4aeb1b6e9914c39",
+    "events": {
+      "Hero17.Anim.A17_ShiftP": 6,
+      "17P.FM.Queued": 1,
+      "17P.FM.Resume": 1,
+      "Hero17.Anim.A17_RadioC": 1,
+      "17P.Roots.Bound": 1,
+      "17P.Lever.Bound": 1
+    },
+    "issues": [],
+    "vehicle": {
+      "case": "Shift",
+      "completed": 1,
+      "errors": [],
+      "limits": [
+        "synthetic gears, knuckle-to-knob count/min/median/max in cm, expected ~4.8, no fingertip contact proof"
+      ],
+      "gears": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          0,
+          -1
+        ]
+      ],
+      "shiftClipStarts": 6,
+      "shiftCompletions": 6,
+      "rightKnuckleCm": [
+        [
+          7,
+          4.75,
+          4.83,
+          6.54
+        ],
+        [
+          7,
+          4.71,
+          5.77,
+          6.8
+        ],
+        [
+          7,
+          4.22,
+          4.78,
+          5.09
+        ],
+        [
+          7,
+          4.79,
+          5.44,
+          6.86
+        ],
+        [
+          7,
+          4.26,
+          4.79,
+          4.79
+        ],
+        [
+          7,
+          4.75,
+          5.45,
+          6.8
+        ]
+      ]
+    }
+  },
+  "Road17P": {
+    "captureCount": 76,
+    "logSHA256": "37dd8ce7f99f0a9066eab60cee8484b84cc1f8ecaf1625d5412460db609dc6e1",
+    "events": {
+      "17P.Road.End": 1,
+      "17P.Deck.Mounted": 2,
+      "17P.Deck.Off": 2,
+      "17P.Shift.Done": 4,
+      "17P.Roots.Bound": 1,
+      "17P.Lever.Bound": 1
+    },
+    "issues": []
+  },
+  "Wash134": {
+    "captureCount": 46,
+    "logSHA256": "239e64ca11220bddb7170b0b051809adee47d92e9c2edbf7b2b1f03894cb2e4d",
+    "events": {
+      "Test.Wash134": 1,
+      "17P.Sink.Center": 1,
+      "Hero17.Anim.A17_WashCP": 1,
+      "Hero17.Anim.A17_BrushCP": 1,
+      "17C.Face.Restored": 1,
+      "17P.Roots.Bound": 1,
+      "17P.Lever.Bound": 1
+    },
+    "issues": [],
+    "17P.Sink.Center": [
+      "X=2074.300 Y=782.400 Z=74.700"
+    ]
+  },
+  "Move134": {
+    "captureCount": 42,
+    "logSHA256": "682ae62ee6e6bead2e9262c352f12cdf6936a03c58162744b90e284f976ad0cf",
+    "events": {
+      "Motion134.Squat": 1,
+      "Motion134.Pass": 1,
+      "Motion134.Upright": 1,
+      "Hero17.Anim.A17_LowerP": 2,
+      "Hero17.Anim.A17_CrouchP": 3,
+      "Hero17.Anim.A17_CrouchWalkP": 2,
+      "Test.Move134": 1,
+      "17P.Roots.Bound": 1,
+      "17P.Lever.Bound": 1
+    },
+    "issues": []
+  },
+  "Apple17C": {
+    "captureCount": 28,
+    "logSHA256": "3fff81e77246e42db5cd609ec7579f7186eb0fdf58a68fd532e4d5c6669ab35b",
+    "events": {
+      "NPC17.Viktor.Take": 1,
+      "Fruit.Given": 1,
+      "Test17C.Transfer": 1,
+      "17P.Neighbor.Rest": 1,
+      "17P.Roots.Bound": 1,
+      "17P.Lever.Bound": 1
+    },
+    "issues": []
+  },
+  "Given": {
+    "captureCount": 1,
+    "logSHA256": "b8659f2be727b1cfae191f4184f4b55a7df50831619eca1c3e227c90353194ab",
+    "events": {
+      "Slot14.Restored.1": 1,
+      "17P.Neighbor.Rest": 1,
+      "17P.Roots.Bound": 1,
+      "17P.Lever.Bound": 1
+    },
+    "issues": []
+  },
+  "Props14": {
+    "captureCount": 6,
+    "logSHA256": "de4a4e5cf3ea6ee9d3ade9bdab866b8f60de1e0ae346ef3d734ed14f0daf27b4",
+    "events": {
+      "17P.Bench.Fracture": 1,
+      "Props14.NoSeat": 1,
+      "17P.Roots.Bound": 1,
+      "17P.Lever.Bound": 1
+    },
+    "issues": []
+  },
+  "Parkour132": {
+    "captureCount": 48,
+    "logSHA256": "734a57edc8e804020ed866b8ed28a519f12d3d1313a8675e9ca028391d6d5c0b",
+    "events": {
+      "Climb.Land": 2,
+      "Test.Parkour132": 1,
+      "Hero17.Anim.A17_ClimbC": 2,
+      "17P.Grip.PalmErrorCm": 11,
+      "17P.Roots.Bound": 1,
+      "17P.Lever.Bound": 1
+    },
+    "issues": [],
+    "17P.Grip.PalmErrorCm": [
+      "X=0.000 Y=0.000 Z=-1.400",
+      "X=0.000 Y=0.000 Z=-1.400",
+      "X=0.000 Y=0.000 Z=-1.400",
+      "X=0.000 Y=0.000 Z=-1.400",
+      "X=0.000 Y=0.000 Z=-1.400",
+      "X=0.000 Y=0.000 Z=-1.400",
+      "X=0.000 Y=0.000 Z=-1.400",
+      "X=0.000 Y=0.000 Z=-1.400",
+      "X=0.000 Y=0.000 Z=-1.400",
+      "X=0.000 Y=0.000 Z=-1.400",
+      "X=0.000 Y=0.000 Z=-1.400"
+    ],
+    "additionalAirGrab": 0
+  },
+  "Balcony134": {
+    "captureCount": 32,
+    "logSHA256": "46cd9562a39a3e507abb4026bf0f69fda98d0ef80d372339f582857475f27595",
+    "events": {
+      "Hero17.Anim.A17_ClimbC": 1,
+      "Climb.Land": 1,
+      "Test.Balcony134": 1,
+      "17P.Roots.Bound": 1,
+      "17P.Lever.Bound": 1
+    },
+    "issues": [],
+    "17P.Grip.PalmErrorCm": [
+      "X=0.000 Y=0.000 Z=-1.400",
+      "X=0.000 Y=0.000 Z=-1.400",
+      "X=0.000 Y=0.000 Z=-1.400",
+      "X=-0.005 Y=-0.533 Z=-4.628",
+      "X=-0.001 Y=-0.360 Z=-3.522",
+      "X=0.000 Y=0.000 Z=-1.400",
+      "X=0.000 Y=0.000 Z=-1.400",
+      "X=-0.027 Y=-0.233 Z=-2.394"
+    ],
+    "additionalAirGrab": 0
+  },
+  "Air15": {
+    "captureCount": 15,
+    "logSHA256": "622e71aacd32f83b55265e53255bd52df534d8acc910cda9e591510011c81a07",
+    "events": {
+      "Balcony133.Catch": 1,
+      "Hero17.Anim.A17_ClimbC": 1,
+      "Climb.Land": 1,
+      "Test.Air15": 1,
+      "17P.Roots.Bound": 1,
+      "17P.Lever.Bound": 1
+    },
+    "issues": [],
+    "additionalAirGrab": 0
+  },
+  "Trees16": {
+    "captureCount": 11,
+    "logSHA256": "e1c971c0ecd950a347501165f19f403bd527610b8e8d9fcc0bde9469df6aa2bc",
+    "events": {
+      "Test16.Trees16": 1,
+      "17P.Roots.Bound": 1,
+      "17P.Lever.Bound": 1
+    },
+    "issues": []
+  },
+  "Pace": {
+    "captureCount": 0,
+    "logSHA256": "85a8284af7440c6c7ed4b985bcb85170f1934e271f0721276dedad8cfba18be6",
+    "events": {
+      "17P.Shift.FromTo": 4,
+      "17P.Roots.Bound": 1,
+      "17P.Lever.Bound": 1
+    },
+    "issues": [],
+    "vehicle": {
+      "case": "Pace",
+      "completed": 1,
+      "errors": [],
+      "limits": [
+        "automatic gear request and animation start only, inspect hands separately"
+      ],
+      "gears": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "shiftClipStarts": 4,
+      "shiftCompletions": 4,
+      "paceMarkers": [
+        "Pace.Start",
+        "Pace.Middle",
+        "Pace.Fast",
+        "Pace.Cruise"
+      ]
+    }
+  },
+  "Gate": {
+    "captureCount": 23,
+    "logSHA256": "11b19522e7dbbf143901afb8d6f2a2b80755d9ac65ba87a02d93054b0bf42979",
+    "events": {
+      "17P.Beam.ThresholdCm": 2,
+      "17P.Roots.Bound": 1,
+      "17P.Lever.Bound": 1
+    },
+    "issues": [],
+    "vehicle": {
+      "case": "Gate",
+      "completed": 1,
+      "errors": [],
+      "limits": [
+        "two trigger samples only, not exact 150/157 cm crossings or arm angle"
+      ],
+      "gears": [],
+      "shiftClipStarts": 0,
+      "shiftCompletions": 0,
+      "gapCm_carX_carY": [
+        [
+          128.35,
+          -3609.0,
+          -12198.0
+        ],
+        [
+          179.75,
+          -3609.0,
+          -12934.0
+        ]
+      ]
+    }
+  },
+  "Deck": {
+    "captureCount": 23,
+    "logSHA256": "5a4008dc5ac1c8fe125075400b6e0541ae10044b67147b06b6835eb68554999a",
+    "events": {
+      "17P.Deck.Mounted": 2,
+      "17P.Deck.Off": 2,
+      "17P.Roots.Bound": 1,
+      "17P.Lever.Bound": 1
+    },
+    "issues": [],
+    "vehicle": {
+      "case": "Deck",
+      "completed": 1,
+      "errors": [],
+      "limits": [
+        "speed forced on fuel island, root coordinates only, cannot rule out damage or test stairs"
+      ],
+      "gears": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "shiftClipStarts": 2,
+      "shiftCompletions": 2,
+      "events": [
+        [
+          "Mounted",
+          -4371.912,
+          23568.0,
+          -0.2
+        ],
+        [
+          "Off",
+          -4570.059,
+          23568.0,
+          -0.2
+        ],
+        [
+          "Mounted",
+          -4616.293,
+          23568.0,
+          -0.2
+        ],
+        [
+          "Off",
+          -4807.835,
+          23568.0,
+          -0.2
+        ]
+      ]
+    }
+  }
+}

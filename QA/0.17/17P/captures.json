@@ -322,5 +322,99 @@
         "caption": "Сосед больше не следит за ним"
       }
     ]
+  },
+  {
+    "file": "garage.jpg",
+    "sha256": "2897710C7C85A4067CD98BB17617D3813030C6CE691458FE86C044CF08096467",
+    "source": [
+      {
+        "path": "run17_p2Parkour132\\Saved\\Screenshots\\Windows\\ScreenShot00002.png",
+        "sha256": "7058AA8FBABD7AB588CE7C73ABBA845A2975E351D2DA5E3C7DE08CBF1F758662",
+        "caption": "Хват за крышу гаража"
+      },
+      {
+        "path": "run17_p2Parkour132\\Saved\\Screenshots\\Windows\\ScreenShot00013.png",
+        "sha256": "B30C65D0C363D7018115B040193161EF1B6F7678C893D44FF8DF57AEFBCB5851",
+        "caption": "На крыше гаража"
+      },
+      {
+        "path": "run17_p2Parkour132\\Saved\\Screenshots\\Windows\\ScreenShot00019.png",
+        "sha256": "474E6665258FC0EFC72C3123CFC03E9AC42605C350A9955D1CFE3E2FEBB3C352",
+        "caption": "Козырёк дома 7"
+      },
+      {
+        "path": "run17_p2Parkour132\\Saved\\Screenshots\\Windows\\ScreenShot00029.png",
+        "sha256": "1949B1D6CD523ADA70EDA588CBF1DD8169721D5E1E484C59337F2DB440584678",
+        "caption": "После подъёма"
+      }
+    ]
+  },
+  {
+    "file": "balcony.jpg",
+    "sha256": "B9CCB529439B5DA751D3706CF1D8D7FB2C269E5ABCF38B2E5A71A08CBE2D4733",
+    "source": [
+      {
+        "path": "run17_p2Air15\\Saved\\Screenshots\\Windows\\ScreenShot00004.png",
+        "sha256": "3BD3E048D6E676AF4014FD32818EC414679204DAC8B26172914E7ED4D3CB36B5",
+        "caption": "Прыжок с козырька"
+      },
+      {
+        "path": "run17_p2Air15\\Saved\\Screenshots\\Windows\\ScreenShot00014.png",
+        "sha256": "0918094821454E4413A450578B4930495E4329796FCE59CBE421B296F3A1FC4D",
+        "caption": "После приземления"
+      },
+      {
+        "path": "run17_p2Balcony134\\Saved\\Screenshots\\Windows\\ScreenShot00007.png",
+        "sha256": "0A13F1D032628BED93EA6CF23340852BB096D51760A6471B671A668EC3073078",
+        "caption": "Перенос веса у перил"
+      },
+      {
+        "path": "run17_p2Balcony134\\Saved\\Screenshots\\Windows\\ScreenShot00031.png",
+        "sha256": "CF6501909D65598F1FD046BF84A1982F5E8635ABCB549598140EA60E1A9313B8",
+        "caption": "На балконе"
+      }
+    ]
+  },
+  {
+    "file": "kiosk.jpg",
+    "sha256": "CD1BFABE557A13999E7787D020996C05391BE93220CCEA58774412E5D5C8E5D0",
+    "source": [
+      {
+        "path": "run17_m1Trees16\\Saved\\Screenshots\\Windows\\ScreenShot00009.png",
+        "sha256": "C15760BE183B7F38B4F3C031BEB35C91EDFEA42A9243711A02934A8550D4F912",
+        "caption": "До  ·  киоск"
+      },
+      {
+        "path": "run17_p2Trees16\\Saved\\Screenshots\\Windows\\ScreenShot00009.png",
+        "sha256": "488CE2EFBA84835FFF5A66239D1629A9952DEA8F6C7A8F957FF957DDA6D20AFA",
+        "caption": "17P2  ·  тот же ракурс"
+      }
+    ]
+  },
+  {
+    "file": "gate.jpg",
+    "sha256": "52AEA4B97F6084E6D22E277115AD79A321DDC07DD4233015D725A4A08EE6432C",
+    "source": [
+      {
+        "path": "run17_p2Gate\\Saved\\Screenshots\\Windows\\ScreenShot00017.png",
+        "sha256": "50ED16A68C7EE405EF384A99C28D811BCDDE1979300A5F0417E8616DF9029E15",
+        "caption": "Стрела поднялась перед въездом"
+      },
+      {
+        "path": "run17_p2Gate\\Saved\\Screenshots\\Windows\\ScreenShot00019.png",
+        "sha256": "AA2D516DA6754A9762DD5D02E9B30C49979988ECE0875DB554EF5AFEB1CCE2B0",
+        "caption": "ВАЗ проехал шлагбаум"
+      },
+      {
+        "path": "run17_p2Deck\\Saved\\Screenshots\\Windows\\ScreenShot00017.png",
+        "sha256": "D722AC9F5BA749914283E8D1B7A8DB117FC558ED48C25BD1CEA86AD09304A9DD",
+        "caption": "Площадка АЗС  ·  заезд"
+      },
+      {
+        "path": "run17_p2Deck\\Saved\\Screenshots\\Windows\\ScreenShot00019.png",
+        "sha256": "8D78107ED642CA5B9858155E1D0912E6A0DAA7C0CDB378248AC9507F87BD2886",
+        "caption": "Площадка АЗС  ·  съезд"
+      }
+    ]
   }
 ]

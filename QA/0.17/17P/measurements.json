@@ -1,0 +1,60 @@
+{
+  "benchCheckP2a": {
+    "sha256": {
+      "run17_benchCheckP2a.log": "95235bd3b87111719db6cc614843332f2b025088180126e4be9028c29e817125",
+      "Profile(20261224_093941).csv": "0ccca70093f3e2f04bc20b62c0b8786fca8f1292cd877e0f770e38c84192d2f2",
+      "run17_benchCheckP2a.smi": "d0c87b8aa8a1fbd9f3158aba04d10d9fe57bbc40618e32513b9761452f966efc"
+    },
+    "topGpuMs": [
+      [
+        2.641,
+        "Lights"
+      ],
+      [
+        1.648,
+        "ShadowDepths"
+      ],
+      [
+        1.0,
+        "Basepass"
+      ],
+      [
+        0.67,
+        "ShadowProjection"
+      ],
+      [
+        0.623,
+        "SSAO"
+      ]
+    ]
+  },
+  "benchCheckP2b": {
+    "sha256": {
+      "run17_benchCheckP2b.log": "aaabdf393814cdbb281e0dab3d83284b48f2d5d055d8ead825c3091fd8c8b5b9",
+      "Profile(20261224_094116).csv": "824f90394c634ea67046d71256c705708b5c792c3103d845b9508a01a6c18ff4",
+      "run17_benchCheckP2b.smi": "79143ce935904628b741180299fb3c7ac1979a7adc71dba7959736e52482e84b"
+    },
+    "topGpuMs": [
+      [
+        2.553,
+        "Lights"
+      ],
+      [
+        1.603,
+        "ShadowDepths"
+      ],
+      [
+        0.969,
+        "Basepass"
+      ],
+      [
+        0.652,
+        "ShadowProjection"
+      ],
+      [
+        0.608,
+        "SSAO"
+      ]
+    ]
+  }
+}
