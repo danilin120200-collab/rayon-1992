@@ -1,0 +1,22 @@
+{
+  "Seven": {
+    "rays": 3283,
+    "missed": 0,
+    "camera": [
+      0.38,
+      -0.16,
+      1.14
+    ],
+    "deltaTriangles": 852
+  },
+  "Penny": {
+    "rays": 3283,
+    "missed": 0,
+    "camera": [
+      0.38,
+      -0.16,
+      1.14
+    ],
+    "deltaTriangles": 852
+  }
+}

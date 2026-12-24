@@ -1,0 +1,28 @@
+{
+  "Cabin17Q2Seven": {
+    "actors": [
+      "Dash15_502",
+      "Dash15_504",
+      "Dash15_506",
+      "Dash15_112",
+      "Dash15_142",
+      "Dash15_143",
+      "Dash15_144"
+    ],
+    "sha256": "f802601ba7193b5f3ed53c2c96847361e3f44c60d098eaa3b689bfe52d285fe4",
+    "triangles": 14354
+  },
+  "Cabin17Q2Penny": {
+    "actors": [
+      "Dash15_501",
+      "Dash15_503",
+      "Dash15_505",
+      "Dash15_110",
+      "Dash15_111",
+      "Dash15_114",
+      "Dash15_115"
+    ],
+    "sha256": "5efc26ef84bba20eba8b9aaa40994d6b6da167d3d6cae5c2ad576670dc4fd336",
+    "triangles": 7800
+  }
+}
