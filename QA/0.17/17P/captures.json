@@ -1,0 +1,326 @@
+[
+  {
+    "file": "checkpoint.jpg",
+    "sha256": "139DC9807B0051CA079FCB5DF60833F53608589F4DE5B39423DB1C2C8FA7D024",
+    "source": [
+      {
+        "path": "run17_p1Vector17P\\Saved\\Screenshots\\Windows\\ScreenShot00001.png",
+        "sha256": "3A5BB4EAC7A0F62411AF52A60332486FC5F47AAB8FFECAF53DFB242D61D0A146",
+        "caption": "17P  ·  Первый запуск"
+      },
+      {
+        "path": "run17_p2Vector17P\\Saved\\Screenshots\\Windows\\ScreenShot00001.png",
+        "sha256": "E9BEEA2D5159EB04A9350850575313BFD149FFE5C34DAECE489469AA6E099759",
+        "caption": "17P2  ·  Охранник КПП"
+      },
+      {
+        "path": "run17_p1Vector17P\\Saved\\Screenshots\\Windows\\ScreenShot00030.png",
+        "sha256": "A396100CEE3B832E0C032B1C009DEA5FDE89EFC5B3F8BA017F9793AE906B7A41",
+        "caption": "17P  ·  Оператор станка"
+      },
+      {
+        "path": "run17_p2Vector17P\\Saved\\Screenshots\\Windows\\ScreenShot00028.png",
+        "sha256": "8CF3063DCF8EAF78E525D4D9A423AE58C4BF762524885CE3DD21BF7367FBDC79",
+        "caption": "17P2  ·  Оператор станка"
+      }
+    ]
+  },
+  {
+    "file": "factory.jpg",
+    "sha256": "9445A1AE75C8D1B8BE6D75B95B78AB5D2C6094BA7D4A9F18FCF97F15D228C918",
+    "source": [
+      {
+        "path": "run17_p2Vector17P\\Saved\\Screenshots\\Windows\\ScreenShot00008.png",
+        "sha256": "7051C51C969091805EF3B191EBF14C96800DDC30B63951353210F2CBFF0CA463",
+        "caption": "Журнал и телефон"
+      },
+      {
+        "path": "run17_p2Vector17P\\Saved\\Screenshots\\Windows\\ScreenShot00014.png",
+        "sha256": "4EFD4A0560D8D38F97259E3EA629D97524D24D6C3CE43583219F9D61FD473B91",
+        "caption": "Раздевалка"
+      },
+      {
+        "path": "run17_p2Vector17P\\Saved\\Screenshots\\Windows\\ScreenShot00018.png",
+        "sha256": "2410B0374A68181FB16BCA9E8E578350C850D0FD4B85079F5D50482C25CD09CC",
+        "caption": "Табличка у входа"
+      },
+      {
+        "path": "run17_p2Vector17P\\Saved\\Screenshots\\Windows\\ScreenShot00032.png",
+        "sha256": "5759AC54DCE3A6C822F3EB6B9F9E1CC458BCC940356824DD783E8D5FC994888B",
+        "caption": "Цех"
+      }
+    ]
+  },
+  {
+    "file": "fuel.jpg",
+    "sha256": "7D8F2DDB2E46CE41688F3653CD8FE0C4A8517DC84DBF97FE50667FECBBA788CF",
+    "source": [
+      {
+        "path": "run17_p2Vector17P\\Saved\\Screenshots\\Windows\\ScreenShot00044.png",
+        "sha256": "D1F45CB99C750B4E0783F323D6C46FB59BC89FECDFC573E685A81C96E5F64EAC",
+        "caption": "А-76  ·  16 л за 62 руб. 40 коп."
+      },
+      {
+        "path": "run17_p2Vector17P\\Saved\\Screenshots\\Windows\\ScreenShot00050.png",
+        "sha256": "BEEC9503CFBCC14FEB08A0658A937D35CEE7BE51E2510B2F0A790CB47E5466E5",
+        "caption": "АИ-93  ·  10 л за 46 руб. 50 коп."
+      }
+    ]
+  },
+  {
+    "file": "mill-cash.jpg",
+    "sha256": "F5578A05CDF72EB168C8286FD795D4CBEADC5234611FAE9479AD95E76120D167",
+    "source": [
+      {
+        "path": "run17_p2Vector17P\\Saved\\Screenshots\\Windows\\ScreenShot00030.png",
+        "sha256": "F0701119A19461FE83F3931C559A4BE12CDACDF175D131ED0942C9C055DE3015",
+        "caption": "Механизм станка"
+      },
+      {
+        "path": "run17_p2Vector17P\\Saved\\Screenshots\\Windows\\ScreenShot00039.png",
+        "sha256": "D151486EA2867D57E2574A64C770593331150E13C7B3E4F8F0F286B4F7441F17",
+        "caption": "Окно кассы"
+      }
+    ]
+  },
+  {
+    "file": "door.jpg",
+    "sha256": "8592D3B6D816A60281ACED5143AAB9A4615EA83F070EAB3A992C9AB076A9FB81",
+    "source": [
+      {
+        "path": "run17_p2WalkP\\Saved\\Screenshots\\Windows\\ScreenShot00033.png",
+        "sha256": "3B783BF84ED3F1ECB8FFFACC3281C1960EAC77F410B3CBE9B183F439E34AE5FA",
+        "caption": "Первый этаж  ·  окно со стороны ограды"
+      },
+      {
+        "path": "run17_p2WalkP\\Saved\\Screenshots\\Windows\\ScreenShot00038.png",
+        "sha256": "F99AFBB663EB77EC3FADE198114509369F3653D9941077E6270C3ACAEDE55CCC",
+        "caption": "Первый этаж  ·  соседнее окно"
+      },
+      {
+        "path": "run17_p2WalkP\\Saved\\Screenshots\\Windows\\ScreenShot00043.png",
+        "sha256": "5905A3199C2B57F967DB680B7D881C49E0D6ACB82F152D2D294438AEEB64DFCD",
+        "caption": "Квартира  ·  дверь"
+      },
+      {
+        "path": "run17_p2WalkP\\Saved\\Screenshots\\Windows\\ScreenShot00048.png",
+        "sha256": "1EB6F8D0DBF211188384D9174818A9085873437B4BFBBB842D56048261424BAD",
+        "caption": "Лестница  ·  площадка у окна"
+      }
+    ]
+  },
+  {
+    "file": "squat.jpg",
+    "sha256": "C0ED64C93517BC27E635CB6397BADE791AF014412BEF579766A9E0C025248CA0",
+    "source": [
+      {
+        "path": "run17_m1Move134\\Saved\\Screenshots\\Windows\\ScreenShot00003.png",
+        "sha256": "ED18C3A60B150BA5F26F07872D306BD88003A38F85A20A516056FCEA9FE932E6",
+        "caption": "До  ·  начало приседания"
+      },
+      {
+        "path": "run17_p2Move134\\Saved\\Screenshots\\Windows\\ScreenShot00003.png",
+        "sha256": "D6B3792E3AF3D9E357E9E71FF22C83C0E79273987C62986BC82E665D75AC9DFC",
+        "caption": "17P2  ·  начало приседания"
+      },
+      {
+        "path": "run17_m1Move134\\Saved\\Screenshots\\Windows\\ScreenShot00016.png",
+        "sha256": "71D934862BBF5DDEBB64497C7CB5B81A62862E687FFCF34E1A1EED1F53D829B2",
+        "caption": "До  ·  нижняя точка"
+      },
+      {
+        "path": "run17_p2Move134\\Saved\\Screenshots\\Windows\\ScreenShot00016.png",
+        "sha256": "0E95171A0E4CBE72F3820F3B86765B21541A72C18AF69896ACBA23687A04F33D",
+        "caption": "17P2  ·  нижняя точка"
+      }
+    ]
+  },
+  {
+    "file": "bench.jpg",
+    "sha256": "88958418C8372BBDB308D4B7D285A93A843049AE67B2D22E39D6E14A5EEEA733",
+    "source": [
+      {
+        "path": "run17_p2WalkP\\Saved\\Screenshots\\Windows\\ScreenShot00000.png",
+        "sha256": "38BCF5513B658A1BC3037ABAF0A58CAEBEFF857D28C91B2A60D4962439981AB9",
+        "caption": "Со стороны спинки"
+      },
+      {
+        "path": "run17_p2WalkP\\Saved\\Screenshots\\Windows\\ScreenShot00004.png",
+        "sha256": "6AD0A02AF99899AB88A5EA75DD0EC3FF4CB40E03BCA10BA1D3EC85C15729EAAC",
+        "caption": "Обход урны"
+      },
+      {
+        "path": "run17_p2WalkP\\Saved\\Screenshots\\Windows\\ScreenShot00015.png",
+        "sha256": "5E7A4DDFE168C8AEF8C9F945F24784995B1880BBA2EEDE3E6B88C59BF9CA7B84",
+        "caption": "На скамейке"
+      },
+      {
+        "path": "run17_p2WalkP\\Saved\\Screenshots\\Windows\\ScreenShot00019.png",
+        "sha256": "957AE633489E019102B1BEA3BFF8327588FBAD4F1EA8501F56CC68A43791B44C",
+        "caption": "После подъёма"
+      }
+    ]
+  },
+  {
+    "file": "entry.jpg",
+    "sha256": "7441CE7735FABC0AC0962FC6C1479AB30AC644CF6B58E8742F632D8DD40C30CA",
+    "source": [
+      {
+        "path": "run17_p2WalkP\\Saved\\Screenshots\\Windows\\ScreenShot00054.png",
+        "sha256": "4452B8279F4F5CAFF3A398098964452CFBBB2987A4BA28E2D300E112E2D14321",
+        "caption": "Перед прыжком"
+      },
+      {
+        "path": "run17_p2WalkP\\Saved\\Screenshots\\Windows\\ScreenShot00059.png",
+        "sha256": "8516C422BD17D98B0D2A6664949EA5C0EDA7B7E67316F52C4A6A28816C97B41E",
+        "caption": "Захват края"
+      },
+      {
+        "path": "run17_p2WalkP\\Saved\\Screenshots\\Windows\\ScreenShot00061.png",
+        "sha256": "FE8C33B37451408F174900B67925759BE92873AF02DDE2E8808E334867B118F9",
+        "caption": "Перенос веса"
+      },
+      {
+        "path": "run17_p2WalkP\\Saved\\Screenshots\\Windows\\ScreenShot00065.png",
+        "sha256": "A303D2B37421CF1EF72FEE186A43FFF922C47DDFE604E9CB4A440623C609159B",
+        "caption": "На козырьке"
+      }
+    ]
+  },
+  {
+    "file": "vaz.jpg",
+    "sha256": "BF4BA07A6E87E143F124CA7A7C9507E02582983AD79B8DDCB1231304A5AFB30F",
+    "source": [
+      {
+        "path": "run17_p2Road17P\\Saved\\Screenshots\\Windows\\ScreenShot00007.png",
+        "sha256": "E97C5A1C753D03C13320B2DC4172581332DF9571AA8D44536FF5552EF497F647",
+        "caption": "Стык левых дверей"
+      },
+      {
+        "path": "run17_p2Road17P\\Saved\\Screenshots\\Windows\\ScreenShot00014.png",
+        "sha256": "2F7436DC6761F7B2722F482084CEF99425125392BF1F41DAE6C15229BEE5DB6C",
+        "caption": "Левое переднее колесо"
+      },
+      {
+        "path": "run17_p2Road17P\\Saved\\Screenshots\\Windows\\ScreenShot00047.png",
+        "sha256": "251EC334D468BF625501222043C5449718AF1DC621BAB61E3D5F379466352263",
+        "caption": "Вид сбоку  ·  просвет под порогом"
+      },
+      {
+        "path": "run17_p2Road17P\\Saved\\Screenshots\\Windows\\ScreenShot00060.png",
+        "sha256": "DAC815BE058194EC7BD882ACF26D55FB3F13503CAE0492173D320810C68EC67B",
+        "caption": "Ступени подъезда  ·  задний ход"
+      }
+    ]
+  },
+  {
+    "file": "shift.jpg",
+    "sha256": "6A28BF299C0860856B38B5CDC1C33C4B2E65B9D2CAED3559405B28A10B4ACF7B",
+    "source": [
+      {
+        "path": "run17_p2Shift\\Saved\\Screenshots\\Windows\\ScreenShot00018.png",
+        "sha256": "B195BA8C837E82EAA391A8B01B88094CEB98D99F7E4959FCA3AA63EF58CDF52D",
+        "caption": "Рука на руле"
+      },
+      {
+        "path": "run17_p2Shift\\Saved\\Screenshots\\Windows\\ScreenShot00021.png",
+        "sha256": "86225B22DC24EE6B0F814231D2CB0DABE5CCAA23DEE815CAB78C26CC8E25E91F",
+        "caption": "Переключение"
+      },
+      {
+        "path": "run17_p2Shift\\Saved\\Screenshots\\Windows\\ScreenShot00028.png",
+        "sha256": "28F471F3E37CF6E5E58E4D6453D0C015C1BC894CC541B2D6E8ECDB320FC841BA",
+        "caption": "У рычага"
+      },
+      {
+        "path": "run17_p2Shift\\Saved\\Screenshots\\Windows\\ScreenShot00032.png",
+        "sha256": "97C0331000843CD186C10E0B944435ED1E1FE02C5FBE3B5344DB87763CA592A4",
+        "caption": "Переключение радио"
+      }
+    ]
+  },
+  {
+    "file": "wash.jpg",
+    "sha256": "3F3A27B013FC41CA80C00D8BEA2B8EE6B01340F29D135BC397F7DE075FFF4C2A",
+    "source": [
+      {
+        "path": "run17_nz1Wash134\\Saved\\Screenshots\\Windows\\ScreenShot00016.png",
+        "sha256": "609E669141531A50B9C457C554CD76B90EFE8AC2A8EB33E52563BB4DFD4D5071",
+        "caption": "До  ·  умывание"
+      },
+      {
+        "path": "run17_p2Wash134\\Saved\\Screenshots\\Windows\\ScreenShot00016.png",
+        "sha256": "F6260DCB903F60EDD9CFA8A2D47D6CADF0A4872AAA7BACCC1F2A4F11E0BB0E4A",
+        "caption": "17P2  ·  ладони у щёк"
+      },
+      {
+        "path": "run17_nz1Wash134\\Saved\\Screenshots\\Windows\\ScreenShot00026.png",
+        "sha256": "FE71F9A2F1BECE48D085116622923D4C61DC6BDC73C2DCD13873F88A3AE2568C",
+        "caption": "До  ·  у зеркала"
+      },
+      {
+        "path": "run17_p2Wash134\\Saved\\Screenshots\\Windows\\ScreenShot00026.png",
+        "sha256": "835DEAA149CA16BD36F7BF4EEA0FF994070A558FB51DC4986CF4DB9A95CEA49E",
+        "caption": "17P2  ·  чистка зубов"
+      }
+    ]
+  },
+  {
+    "file": "shrub.jpg",
+    "sha256": "47D6ABAB07C7A4D2EF290F4D1008E91B77DE6C8B7335AF7D49799306D60CBA25",
+    "source": [
+      {
+        "path": "run17_p2WalkP\\Saved\\Screenshots\\Windows\\ScreenShot00025.png",
+        "sha256": "B4E1848B245609FBA9AE89B461D85B927B636853AF5616847E5A150F488A1DAF",
+        "caption": "Остановка в кустах"
+      },
+      {
+        "path": "run17_p2WalkP\\Saved\\Screenshots\\Windows\\ScreenShot00031.png",
+        "sha256": "3AD28775A77E99BDDE2EAD5F182CD923EBC5D1B22B3A5967273C4D331512988E",
+        "caption": "После выхода из куста"
+      }
+    ]
+  },
+  {
+    "file": "break.jpg",
+    "sha256": "AD60203500B9F92A9C45A042FEF8AC80721131ADF06D36E23499C4BA2F8054E4",
+    "source": [
+      {
+        "path": "run17_p2Props14\\Saved\\Screenshots\\Windows\\ScreenShot00004.png",
+        "sha256": "7DBFDD128AC93F58CB583C3F25537E220507157A4194BB2B7EFF717139D66BA9",
+        "caption": "После удара  ·  разлёт деталей"
+      },
+      {
+        "path": "run17_p2Props14\\Saved\\Screenshots\\Windows\\ScreenShot00005.png",
+        "sha256": "41E1C08C801880941A7864D43CE3D6D30D2519D3F73B23283184D457122F57C7",
+        "caption": "Разрушенная скамейка"
+      }
+    ]
+  },
+  {
+    "file": "apple.jpg",
+    "sha256": "2E5ECFA459B9E06F9795053924BE32BEEC12C04981C7CEA933D0AF3A772B1731",
+    "source": [
+      {
+        "path": "run17_p2Apple17C\\Saved\\Screenshots\\Windows\\ScreenShot00010.png",
+        "sha256": "FF9B711A479555FDE455BAFED1AAE900ADA932664E5C9815B036FD838E9BEB5C",
+        "caption": "Передача яблока"
+      },
+      {
+        "path": "run17_p2Apple17C\\Saved\\Screenshots\\Windows\\ScreenShot00012.png",
+        "sha256": "88DDE405360E11F51E4B63F696F3D3FE909B840CF433A5F1F097689AE307CDA7",
+        "caption": "Яблоко у соседа"
+      },
+      {
+        "path": "run17_p2Apple17C\\Saved\\Screenshots\\Windows\\ScreenShot00016.png",
+        "sha256": "D2E718E5D5D15E220BD204A7267744AC16E596F87ADCA90B70EF17BBC3F7908D",
+        "caption": "Денис отошёл"
+      },
+      {
+        "path": "run17_p2Apple17C\\Saved\\Screenshots\\Windows\\ScreenShot00027.png",
+        "sha256": "EC6CCADFAB4191F4ECA8DD353A8021A8017E4DEF54C9FF7D17E32798EDC4C0CE",
+        "caption": "Сосед больше не следит за ним"
+      }
+    ]
+  }
+]
