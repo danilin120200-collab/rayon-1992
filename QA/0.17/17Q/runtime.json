@@ -1,0 +1,411 @@
+{
+  "q2Reach17Q": {
+    "screenshots": 52,
+    "exit": "clean",
+    "markers": {
+      "Video.Preset3": 1,
+      "17Q.Bundle.Bound": 1,
+      "17Q.Check.ClearStreet": 2,
+      "A17_ClimbQ": 1,
+      "A17_DismountQ": 1,
+      "Climb.Land": 2,
+      "Balcony133.Leave": 1,
+      "Video.Saved": 1
+    },
+    "17Q.Deck": [
+      [
+        1347.0,
+        575.0,
+        451.05
+      ]
+    ],
+    "17Q.Street": [
+      [
+        1223.0,
+        575.0,
+        90.15
+      ]
+    ],
+    "17Q.Grip.PalmErrorCm": [
+      [
+        0.0,
+        0.0,
+        -1.4
+      ],
+      [
+        0.0,
+        0.0,
+        -1.4
+      ],
+      [
+        0.0,
+        0.0,
+        -1.4
+      ],
+      [
+        0.0,
+        0.0,
+        -1.4
+      ],
+      [
+        0.0,
+        0.0,
+        -1.4
+      ],
+      [
+        0.0,
+        0.0,
+        -1.4
+      ],
+      [
+        0.0,
+        0.0,
+        -1.4
+      ],
+      [
+        -0.002,
+        -0.263,
+        -2.314
+      ],
+      [
+        0.0,
+        0.0,
+        -1.4
+      ],
+      [
+        0.0,
+        0.0,
+        -1.4
+      ],
+      [
+        0.0,
+        0.0,
+        -1.4
+      ]
+    ],
+    "17Q.Release.PalmErrorCm": [
+      [
+        -0.034,
+        -1.366,
+        -8.753
+      ]
+    ],
+    "peak_grip_cm": 2.329
+  },
+  "q2Locker133": {
+    "screenshots": 39,
+    "exit": "clean",
+    "markers": {
+      "Video.Preset3": 1,
+      "17Q.Bundle.Bound": 1,
+      "A17_LockerTakeQ": 1,
+      "A17_LockerStoreQ": 1,
+      "17Q.Locker.Grip": 98,
+      "Kit.Gloves": 1,
+      "Video.Saved": 1
+    }
+  },
+  "q2Depot17Q": {
+    "screenshots": 57,
+    "exit": "clean",
+    "markers": {
+      "Video.Preset3": 1,
+      "17Q.Bundle.Bound": 1,
+      "17Q.Depot.Cashier": 1,
+      "Video.Saved": 1
+    },
+    "17Q.Depot.Cashier": [
+      [
+        -5245.364,
+        24142.0,
+        90.15
+      ]
+    ]
+  },
+  "q2Fleet17Q": {
+    "screenshots": 6,
+    "exit": "clean",
+    "markers": {
+      "Video.Preset3": 1,
+      "17Q.Bundle.Bound": 1,
+      "Car.Open": 1,
+      "Car.Drive": 1,
+      "Video.Saved": 1
+    }
+  },
+  "q2Hair17Q": {
+    "screenshots": 10,
+    "exit": "clean",
+    "markers": {
+      "Video.Preset3": 1,
+      "17Q.Bundle.Bound": 1,
+      "Video.Saved": 1
+    }
+  },
+  "q2Cockpit": {
+    "screenshots": 8,
+    "exit": "clean",
+    "markers": {
+      "Video.Preset3": 1,
+      "17Q.Bundle.Bound": 1,
+      "17N.Horn.On": 2,
+      "17N.Horn.Release": 2,
+      "17Q.Horn.IndexDelta": 2,
+      "Car.Open": 1,
+      "Car.Drive": 1,
+      "Video.Saved": 1
+    },
+    "17Q.Horn.IndexDelta": [
+      [
+        2.446,
+        1.104,
+        -0.427
+      ],
+      [
+        1.879,
+        1.622,
+        -0.054
+      ]
+    ]
+  },
+  "q2Workout": {
+    "screenshots": 18,
+    "exit": "clean",
+    "markers": {
+      "Video.Preset3": 1,
+      "17Q.Bundle.Bound": 1,
+      "A17_LockerTakeQ": 1,
+      "A17_LockerStoreQ": 1,
+      "Kit.Gloves": 1,
+      "Video.Saved": 1
+    }
+  },
+  "q2Pace": {
+    "screenshots": 0,
+    "exit": "clean",
+    "markers": {
+      "Video.Preset3": 1,
+      "17Q.Bundle.Bound": 1,
+      "Car.Open": 1,
+      "Car.Drive": 1,
+      "Video.Saved": 1
+    }
+  },
+  "q2Meter17Q": {
+    "screenshots": 0,
+    "exit": "clean",
+    "markers": {
+      "Video.Preset3": 1,
+      "17Q.Bundle.Bound": 1,
+      "17Q.Check.ClearStreet": 4,
+      "A17_ClimbQ": 1,
+      "A17_DismountQ": 1,
+      "Climb.Land": 2,
+      "Balcony133.Leave": 1,
+      "Video.Saved": 1
+    },
+    "17Q.Deck": [
+      [
+        1347.0,
+        575.0,
+        451.05
+      ]
+    ],
+    "17Q.Street": [
+      [
+        1223.0,
+        575.0,
+        90.15
+      ]
+    ],
+    "17Q.Grip.PalmErrorCm": [
+      [
+        0.0,
+        0.0,
+        -1.4
+      ],
+      [
+        0.0,
+        0.0,
+        -1.4
+      ],
+      [
+        0.0,
+        0.0,
+        -1.4
+      ],
+      [
+        0.0,
+        0.0,
+        -1.4
+      ],
+      [
+        0.0,
+        0.0,
+        -1.4
+      ],
+      [
+        0.0,
+        0.0,
+        -1.4
+      ],
+      [
+        0.0,
+        0.0,
+        -1.4
+      ],
+      [
+        0.0,
+        0.0,
+        -1.4
+      ],
+      [
+        0.0,
+        -0.139,
+        -1.746
+      ],
+      [
+        0.0,
+        0.0,
+        -1.4
+      ],
+      [
+        0.0,
+        0.0,
+        -1.4
+      ],
+      [
+        0.0,
+        0.0,
+        -1.4
+      ]
+    ],
+    "17Q.Release.PalmErrorCm": [
+      [
+        -0.446,
+        -1.111,
+        -6.561
+      ]
+    ],
+    "peak_grip_cm": 1.752
+  },
+  "q2PaceRepeat": {
+    "screenshots": 0,
+    "exit": "clean",
+    "markers": {
+      "Video.Preset3": 1,
+      "17Q.Bundle.Bound": 1,
+      "Car.Open": 1,
+      "Car.Drive": 1,
+      "Video.Saved": 1
+    }
+  },
+  "q2Menu": {
+    "screenshots": 8,
+    "exit": "clean",
+    "markers": {
+      "Video.Preset3": 2,
+      "17Q.Bundle.Bound": 1,
+      "Nav.Open": 2,
+      "Video.Saved": 5
+    }
+  },
+  "q2Apple17C": {
+    "screenshots": 28,
+    "exit": "clean",
+    "markers": {
+      "Video.Preset3": 1,
+      "17Q.Bundle.Bound": 1,
+      "Video.Saved": 1
+    }
+  },
+  "q2Air15": {
+    "screenshots": 16,
+    "exit": "clean",
+    "markers": {
+      "Video.Preset3": 1,
+      "17Q.Bundle.Bound": 1,
+      "A17_ClimbQ": 1,
+      "Climb.Land": 1,
+      "Video.Saved": 1
+    }
+  },
+  "q2Parkour132": {
+    "screenshots": 48,
+    "exit": "clean",
+    "markers": {
+      "Video.Preset3": 1,
+      "17Q.Bundle.Bound": 1,
+      "A17_ClimbQ": 2,
+      "Climb.Land": 2,
+      "Video.Saved": 1
+    },
+    "17Q.Grip.PalmErrorCm": [
+      [
+        0.0,
+        0.0,
+        -1.4
+      ],
+      [
+        0.0,
+        0.0,
+        -1.4
+      ],
+      [
+        0.0,
+        0.0,
+        -1.4
+      ],
+      [
+        0.0,
+        0.0,
+        -1.4
+      ],
+      [
+        0.0,
+        0.0,
+        -1.4
+      ],
+      [
+        0.0,
+        0.0,
+        -1.4
+      ],
+      [
+        0.0,
+        0.0,
+        -1.4
+      ],
+      [
+        0.0,
+        0.0,
+        -1.4
+      ],
+      [
+        0.0,
+        0.0,
+        -1.4
+      ],
+      [
+        0.0,
+        0.0,
+        -1.4
+      ],
+      [
+        0.0,
+        0.0,
+        -1.4
+      ]
+    ],
+    "peak_grip_cm": 1.4
+  },
+  "q2Vector17P": {
+    "screenshots": 56,
+    "exit": "clean",
+    "markers": {
+      "Video.Preset3": 1,
+      "17Q.Bundle.Bound": 1,
+      "Video.Saved": 1
+    }
+  }
+}

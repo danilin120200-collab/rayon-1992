@@ -1,0 +1,354 @@
+[
+  {
+    "file": "people.jpg",
+    "sha256": "61B2C2AE0058A719B33ECDA9B737E1B8B56718D0E62AB8E137825A013F626EBF",
+    "source": [
+      {
+        "path": "run17_q2Hair17Q\\Saved\\Screenshots\\Windows\\ScreenShot00000.png",
+        "sha256": "90BA8AE6DF69BBC7B676239A6F94CF1F66DD48757D36E27DC4A7AA9FDF92DCA2",
+        "caption": "17Q2  ·  Волосы Дениса сверху"
+      },
+      {
+        "path": "run17_q2Hair17Q\\Saved\\Screenshots\\Windows\\ScreenShot00001.png",
+        "sha256": "6C3CDDFA68AC07E60E102435B429E3F3B9D919E85D4C4DA6BFE756BAE7890DCC",
+        "caption": "17Q2  ·  Затылок при боковом свете"
+      },
+      {
+        "path": "run17_q2Hair17Q\\Saved\\Screenshots\\Windows\\ScreenShot00006.png",
+        "sha256": "0D09B3E437D8A5C8B8BCF1224B9B70D9AFF50EA6A9BB6E8935FF6C423C3F6CBC",
+        "caption": "17Q2  ·  Красный шлем"
+      },
+      {
+        "path": "run17_q2Hair17Q\\Saved\\Screenshots\\Windows\\ScreenShot00007.png",
+        "sha256": "F559708BF288B29458451F5908B804EDFE3B87766E91F284AE75B642960C827F",
+        "caption": "17Q2  ·  Синий шлем"
+      }
+    ]
+  },
+  {
+    "file": "locker.jpg",
+    "sha256": "A928CBA17671EEAE73784FFDEEBB53E469078CD2AE1A39877F80C046B3173968",
+    "source": [
+      {
+        "path": "run17_q2Hair17Q\\Saved\\Screenshots\\Windows\\ScreenShot00004.png",
+        "sha256": "E7F33B913A3DC2E50E45DCD2E7D08DD0597BC497B6D7281DE227C0F7D04E64E6",
+        "caption": "17Q2  ·  Личная табличка"
+      },
+      {
+        "path": "run17_q2Locker133\\Saved\\Screenshots\\Windows\\ScreenShot00035.png",
+        "sha256": "935B02D476428BEA69BCF0E9E2AD85D42D8950E51D7AC092787E497559D6C218",
+        "caption": "17Q2  ·  Шкафчик № 28 в раздевалке"
+      },
+      {
+        "path": "run17_q2Locker133\\Saved\\Screenshots\\Windows\\ScreenShot00007.png",
+        "sha256": "7B4F31E4A5CB62CDBAB4A4E18B4BC2F46CA475D58E6DD57ECA0766A98AA0919C",
+        "caption": "17Q2  ·  Комплект из шкафчика"
+      },
+      {
+        "path": "run17_q2Locker133\\Saved\\Screenshots\\Windows\\ScreenShot00009.png",
+        "sha256": "B3E6306F78AEBC4F471FFDBFA36774435B43B55E21DCE1CB41C7D572B8C56C8C",
+        "caption": "17Q2  ·  Хват за шнур"
+      },
+      {
+        "path": "run17_q2Locker133\\Saved\\Screenshots\\Windows\\ScreenShot00021.png",
+        "sha256": "2CE1333034EA86C92AE651F4DFD1E5DCEEE2B743030B0E7CF4FBA30EFB113D57",
+        "caption": "17Q2  ·  Возврат после тренировки"
+      },
+      {
+        "path": "run17_q2Locker133\\Saved\\Screenshots\\Windows\\ScreenShot00023.png",
+        "sha256": "D320F0C069CE91312927292500A55633BEF16EE979789BD79E6A199BAAB98C06",
+        "caption": "17Q2  ·  Комплект остаётся в руке до полки"
+      }
+    ]
+  },
+  {
+    "file": "checkpoint.jpg",
+    "sha256": "B28228FAA743DA5C2B08FAD2E24202F5BBB948766D4DFDED189AE7E47A31B20A",
+    "source": [
+      {
+        "path": "run17_q2Depot17Q\\Saved\\Screenshots\\Windows\\ScreenShot00001.png",
+        "sha256": "13B22CC61DF34C9C28710559EFFE7A9D30C0F56C7D9A408E372EE034A9AB748F",
+        "caption": "17Q2  ·  Рабочее место вахтёра"
+      },
+      {
+        "path": "run17_q2Depot17Q\\Saved\\Screenshots\\Windows\\ScreenShot00005.png",
+        "sha256": "635BF61803A8F5F5215ECD8EB7EB0AB2E2585F4B77CBDB9C9D2BD3843ACFA02E",
+        "caption": "17Q2  ·  Телефон"
+      },
+      {
+        "path": "run17_q2Depot17Q\\Saved\\Screenshots\\Windows\\ScreenShot00010.png",
+        "sha256": "3833A63BD3534B136D218C67C99F011AA8B6542ED33CB2051036383BBD6C986E",
+        "caption": "17Q2  ·  Журнал и чашка"
+      },
+      {
+        "path": "run17_q2Depot17Q\\Saved\\Screenshots\\Windows\\ScreenShot00018.png",
+        "sha256": "B1E88C24E61D1DB1481FADC0DCF3E9CEE71E696E02089221DFA4FD2AE1670F7F",
+        "caption": "17Q2  ·  Маркировка папок"
+      }
+    ]
+  },
+  {
+    "file": "workshop.jpg",
+    "sha256": "542AC2FECD083C9853916129931FA8C2E813D74F9530A57A13913B1ABC223A20",
+    "source": [
+      {
+        "path": "run17_q2Depot17Q\\Saved\\Screenshots\\Windows\\ScreenShot00022.png",
+        "sha256": "13E5AF089B4F5555B149017465268EF0606A60F83214E75ECBC92896D12808A7",
+        "caption": "17Q2  ·  Сборочный стол"
+      },
+      {
+        "path": "run17_q2Depot17Q\\Saved\\Screenshots\\Windows\\ScreenShot00026.png",
+        "sha256": "5DB5E38878F6B1EC8BE7F74AAD7A9F6BC3CFDA3211B8957F3910817D7DAC7754",
+        "caption": "17Q2  ·  Тиски"
+      },
+      {
+        "path": "run17_q2Depot17Q\\Saved\\Screenshots\\Windows\\ScreenShot00030.png",
+        "sha256": "AB179C171B63ABC45991703B8678645EA297EEA468A311DA8EBCFE091722BE28",
+        "caption": "17Q2  ·  Слесарный стол"
+      },
+      {
+        "path": "run17_q2Depot17Q\\Saved\\Screenshots\\Windows\\ScreenShot00034.png",
+        "sha256": "72832CC320282EAE383D641929C38AD1D2605BBEDD9F8E39EBDCE493033169E7",
+        "caption": "17Q2  ·  Детали и оснастка"
+      }
+    ]
+  },
+  {
+    "file": "station.jpg",
+    "sha256": "C7ACC1F5530CB57C7F5641F14E6EC507156A3CD2C780DCBA35BBA23AAA492D7D",
+    "source": [
+      {
+        "path": "run17_q2Depot17Q\\Saved\\Screenshots\\Windows\\ScreenShot00038.png",
+        "sha256": "3FB620A94AAE5EA41F4F6B4EC635288E207A51018E1802ECC4CBCEA19A21A62D",
+        "caption": "17Q2  ·  Окно кассы"
+      },
+      {
+        "path": "run17_q2Depot17Q\\Saved\\Screenshots\\Windows\\ScreenShot00043.png",
+        "sha256": "DB9E0A9AC18A259D1AC0CBAE60376149C8080195DC7397ED1CB0ADC8C162448B",
+        "caption": "17Q2  ·  Полки"
+      },
+      {
+        "path": "run17_q2Depot17Q\\Saved\\Screenshots\\Windows\\ScreenShot00047.png",
+        "sha256": "CFF068D2050522D0F5FDCBE6FCFD1E5B437A22AFA4FAA79AB8DE53E688746D14",
+        "caption": "17Q2  ·  График работы"
+      },
+      {
+        "path": "run17_q2Depot17Q\\Saved\\Screenshots\\Windows\\ScreenShot00055.png",
+        "sha256": "B36E9CF4B5BF44F673426C58D2A4AA923CDECF88E257CFE6C8FA3FB090163E47",
+        "caption": "17Q2  ·  Проверка упора в лоток"
+      }
+    ]
+  },
+  {
+    "file": "cars.jpg",
+    "sha256": "D84EDF70E95571686DA95D8ADC100A0CCE02136D82DCCFB97186CF18CF3702A3",
+    "source": [
+      {
+        "path": "run17_q1Fleet17Q\\Saved\\Screenshots\\Windows\\ScreenShot00003.png",
+        "sha256": "8AD5ED20B7B30FDA563EB3998CDF7F69B2937974DD8211858772A0A5554AEFA7",
+        "caption": "17Q  ·  Под панелью проглядывает асфальт"
+      },
+      {
+        "path": "run17_q2Fleet17Q\\Saved\\Screenshots\\Windows\\ScreenShot00003.png",
+        "sha256": "F1E31BC73C92F30191771F3DD96A812C9509BBB190905D151E7F52A5AA058E72",
+        "caption": "17Q2  ·  Сплошной пол и коврики"
+      },
+      {
+        "path": "run17_q1Fleet17Q\\Saved\\Screenshots\\Windows\\ScreenShot00005.png",
+        "sha256": "4294DDF575AF55E3FE299946A559133F113C3EE8E6DF48B20CBA18D0887A3B6D",
+        "caption": "17Q  ·  Кольцо клаксона у козырька"
+      },
+      {
+        "path": "run17_q2Fleet17Q\\Saved\\Screenshots\\Windows\\ScreenShot00005.png",
+        "sha256": "D79BE7BA21953278B70452788DCB008A1887B3367800848E2198598E05E4F0AE",
+        "caption": "17Q2  ·  Приборы сдвинуты вглубь"
+      }
+    ]
+  },
+  {
+    "file": "driver.jpg",
+    "sha256": "568855062B427DB845A8685945BA3FAA2384771C0A697F6B16FDD25AA7EEA8CE",
+    "source": [
+      {
+        "path": "run17_q2Fleet17Q\\Saved\\Screenshots\\Windows\\ScreenShot00000.png",
+        "sha256": "ACB96AB4CF78103225D8BC2DBD817449394ED54BB4171D5C84E82252D51F62EE",
+        "caption": "17Q2  ·  Крыло после удара"
+      },
+      {
+        "path": "run17_q2Fleet17Q\\Saved\\Screenshots\\Windows\\ScreenShot00002.png",
+        "sha256": "B8D6027500AA1EBBA23CFD24F8B122560F77B9ED913AE2230CD3134C23062E93",
+        "caption": "17Q2  ·  Салон через стекло"
+      },
+      {
+        "path": "run17_q2Cockpit\\Saved\\Screenshots\\Windows\\ScreenShot00000.png",
+        "sha256": "80F38B7B62DA6C7248E7FED56E350B99A8187C78017DF98AED0637FD25421579",
+        "caption": "17Q2  ·  Нажатие клаксона"
+      },
+      {
+        "path": "run17_q2Cockpit\\Saved\\Screenshots\\Windows\\ScreenShot00004.png",
+        "sha256": "843EFF9A10DC171E02361BD875DB4699AF8438B2C7AE8DB268D8D4ED95AA038A",
+        "caption": "17Q2  ·  Возврат руки на руль"
+      }
+    ]
+  },
+  {
+    "file": "descent.jpg",
+    "sha256": "45A8448478A3C56FE249055C649B741BDD5BC67C892827966EB62826FB5393B0",
+    "source": [
+      {
+        "path": "run17_q2Reach17Q\\Saved\\Screenshots\\Windows\\ScreenShot00025.png",
+        "sha256": "85BA12923F469EB105B6BDC597FC99A7C489D78F84159BC2B2514B152166CA21",
+        "caption": "17Q2  ·  Опора на перила"
+      },
+      {
+        "path": "run17_q2Reach17Q\\Saved\\Screenshots\\Windows\\ScreenShot00028.png",
+        "sha256": "17D6791B4CA3881CA61BEC0DC43C2601362F0016BC3B72535316D869F66C830D",
+        "caption": "17Q2  ·  Перенос ноги"
+      },
+      {
+        "path": "run17_q2Reach17Q\\Saved\\Screenshots\\Windows\\ScreenShot00039.png",
+        "sha256": "6DB54669798638CEA39600B0F5589752A3FA5F4F3B13979AB8404C2D96EDE3DE",
+        "caption": "17Q2  ·  Спуск за ограждение"
+      },
+      {
+        "path": "run17_q2Reach17Q\\Saved\\Screenshots\\Windows\\ScreenShot00047.png",
+        "sha256": "B022EDB7418205325EB3DFC3B773DC576E3AE3327DAF2EB2B03DA01006371C89",
+        "caption": "17Q2  ·  Приземление у подъезда"
+      },
+      {
+        "path": "run17_q2Reach17Q\\Saved\\Screenshots\\Windows\\ScreenShot00050.png",
+        "sha256": "2816FC2F133AF37B80C9FDAEA49BCF723CAB3978684F82608A17A412899AAEDD",
+        "caption": "17Q2  ·  Бельё за спиной"
+      },
+      {
+        "path": "run17_q2Reach17Q\\Saved\\Screenshots\\Windows\\ScreenShot00051.png",
+        "sha256": "9F12E0260A3A4BB062369D08B14A83DE81202814F1D324A8587D05CAA6C96E34",
+        "caption": "17Q2  ·  Просвет сбоку"
+      }
+    ]
+  },
+  {
+    "file": "climb.jpg",
+    "sha256": "930FC103312C01AAE7161BF4FA25DBDDDB3981D93D8970EFD9B4484AF49774E2",
+    "source": [
+      {
+        "path": "run17_p2Balcony134\\Saved\\Screenshots\\Windows\\ScreenShot00003.png",
+        "sha256": "3549DE7D085B4B2EAF6CDA72F9E3AC22C4F9C0EA1FA0C51443EDF08A77766264",
+        "caption": "17P2  ·  Боковой зацеп"
+      },
+      {
+        "path": "run17_q2Reach17Q\\Saved\\Screenshots\\Windows\\ScreenShot00004.png",
+        "sha256": "36BC447A744C72DA0584A149768B4E342113B3AF3418720C3621370A0D0393F6",
+        "caption": "17Q2  ·  Боковой зацеп"
+      },
+      {
+        "path": "run17_p2Air15\\Saved\\Screenshots\\Windows\\ScreenShot00005.png",
+        "sha256": "8659A536C9AE00C37FE0FCFC2EC90996FEEDF54B2ACAE328468A8EE19817115D",
+        "caption": "17P2  ·  Прыжок с разбега"
+      },
+      {
+        "path": "run17_q2Air15\\Saved\\Screenshots\\Windows\\ScreenShot00005.png",
+        "sha256": "996B70B4543BE1CE936202ED45F6C691D1BFCE4BCC1925E4132CD142E14B0D1F",
+        "caption": "17Q2  ·  Прыжок с разбега"
+      }
+    ]
+  },
+  {
+    "file": "district.jpg",
+    "sha256": "D8FC4815E5D3495AD69531B3F821BE9AB39216B16AE91F3CAF0B08B4EAF2B56D",
+    "source": [
+      {
+        "path": "run17_p2Apple17C\\Saved\\Screenshots\\Windows\\ScreenShot00020.png",
+        "sha256": "A345DE590453C3A8C6CBA0079656D850CCD1934BE88E5881EECE685B5EFBF19F",
+        "caption": "17P2  ·  Сосед после передачи яблока"
+      },
+      {
+        "path": "run17_q2Apple17C\\Saved\\Screenshots\\Windows\\ScreenShot00020.png",
+        "sha256": "FEF36222515B51AFD09A229CB40D8800DE0304D99F9C9A66DD0857D503052D8C",
+        "caption": "17Q2  ·  Сосед после передачи яблока"
+      },
+      {
+        "path": "run17_p2Vector17P\\Saved\\Screenshots\\Windows\\ScreenShot00001.png",
+        "sha256": "E9BEEA2D5159EB04A9350850575313BFD149FFE5C34DAECE489469AA6E099759",
+        "caption": "17P2  ·  КПП"
+      },
+      {
+        "path": "run17_q2Vector17P\\Saved\\Screenshots\\Windows\\ScreenShot00001.png",
+        "sha256": "69CAAC9EF6C9CED4DF1E7D99677B27E6D08A3AA81B714F8E15FB13E8802EDFC2",
+        "caption": "17Q2  ·  КПП"
+      },
+      {
+        "path": "run17_p2Vector17P\\Saved\\Screenshots\\Windows\\ScreenShot00030.png",
+        "sha256": "F0701119A19461FE83F3931C559A4BE12CDACDF175D131ED0942C9C055DE3015",
+        "caption": "17P2  ·  Оператор станка"
+      },
+      {
+        "path": "run17_q2Vector17P\\Saved\\Screenshots\\Windows\\ScreenShot00030.png",
+        "sha256": "F1F6092DF4BDC33B62A323B038D308180DF27AF3990E3F79BCC5A7125431E26F",
+        "caption": "17Q2  ·  Оператор станка"
+      }
+    ]
+  },
+  {
+    "file": "training.jpg",
+    "sha256": "216FB90B39F67F12197E44F06073B3E88242175549A92295536829CEE5CD88F9",
+    "source": [
+      {
+        "path": "run17_q2Workout\\Saved\\Screenshots\\Windows\\ScreenShot00003.png",
+        "sha256": "6D99279EFCF0F61EFCB9D34F6E63D714DF3DDC453296594690D9E62A56906C28",
+        "caption": "17Q2  ·  Раздевалка"
+      },
+      {
+        "path": "run17_q2Workout\\Saved\\Screenshots\\Windows\\ScreenShot00007.png",
+        "sha256": "2CB49B0C1F02DD2305F6AF583022B2B3313014CEA00E88C75ABEF57359C77B11",
+        "caption": "17Q2  ·  Выход в зал"
+      },
+      {
+        "path": "run17_q2Workout\\Saved\\Screenshots\\Windows\\ScreenShot00010.png",
+        "sha256": "3708CA7A1436D5705CF73C77830D7A3239ECF5F3D40494B94A00EA093A13D348",
+        "caption": "17Q2  ·  Удар по мешку"
+      },
+      {
+        "path": "run17_q2Workout\\Saved\\Screenshots\\Windows\\ScreenShot00015.png",
+        "sha256": "88B39DB26708105D4C76A89A47FE16A1EAE26D7DC131303F869C370BB3FD74E8",
+        "caption": "17Q2  ·  Возврат снаряжения"
+      }
+    ]
+  },
+  {
+    "file": "canopy.jpg",
+    "sha256": "778BF65414EB859B2F180FFE381F655FB28D6E3A7E0E11C1867FB7D49E4A2A96",
+    "source": [
+      {
+        "path": "run17_p2Parkour132\\Saved\\Screenshots\\Windows\\ScreenShot00002.png",
+        "sha256": "7058AA8FBABD7AB588CE7C73ABBA845A2975E351D2DA5E3C7DE08CBF1F758662",
+        "caption": "17P2  ·  Кромка гаража"
+      },
+      {
+        "path": "run17_q2Parkour132\\Saved\\Screenshots\\Windows\\ScreenShot00002.png",
+        "sha256": "80F1E333B430D7ED56A9B406BFC9B3108DF85D028A2F1B1458A05A32606272ED",
+        "caption": "17Q2  ·  Кромка гаража"
+      },
+      {
+        "path": "run17_p2Parkour132\\Saved\\Screenshots\\Windows\\ScreenShot00019.png",
+        "sha256": "474E6665258FC0EFC72C3123CFC03E9AC42605C350A9955D1CFE3E2FEBB3C352",
+        "caption": "17P2  ·  Козырёк у подъезда"
+      },
+      {
+        "path": "run17_q2Parkour132\\Saved\\Screenshots\\Windows\\ScreenShot00019.png",
+        "sha256": "AA8AFAEEF175EBACA142CB3451B68BCFE0F5E44EA733FC620BF65B30608D1331",
+        "caption": "17Q2  ·  Козырёк у подъезда"
+      },
+      {
+        "path": "run17_p2Parkour132\\Saved\\Screenshots\\Windows\\ScreenShot00027.png",
+        "sha256": "2A5540D9348554E81E229FCD28A8C725CC33A7C949525A345753E04CC145D21D",
+        "caption": "17P2  ·  Подъём на козырёк"
+      },
+      {
+        "path": "run17_q2Parkour132\\Saved\\Screenshots\\Windows\\ScreenShot00027.png",
+        "sha256": "ACCC3C61A60C554B791115C9EC799EF331597B029972433B3D789816D104D262",
+        "caption": "17Q2  ·  Подъём на козырёк"
+      }
+    ]
+  }
+]
