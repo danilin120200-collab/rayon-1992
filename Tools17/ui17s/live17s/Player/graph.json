@@ -1,0 +1,19 @@
+{
+  "profile": "player",
+  "base": {
+    "sha256": "2cfad8e64482d2f25a3df97fe35e451ce46cb29a423174bde6f3e52e52150998",
+    "total_bytes": 1231897,
+    "begin_bytes": 332384,
+    "delays": 1377,
+    "roads": 36,
+    "poi": 11
+  },
+  "candidate": {
+    "sha256": "61db37371c10bd0a7af6fc62b9ae7004c597dc02d8123e669e6b61874561e965",
+    "total_bytes": 976809,
+    "begin_bytes": 63408,
+    "delays": 56,
+    "roads": 36,
+    "poi": 11
+  }
+}

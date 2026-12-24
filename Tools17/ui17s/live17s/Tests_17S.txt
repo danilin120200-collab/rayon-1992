@@ -1,0 +1,54 @@
+РАЙОН 1992  |  HUD 17S  |  24 декабря 2026 года
+Результаты автономных проверок в Linux
+
+В комплекте пройдены все 44 теста без пропусков. Полная рабочая серия из 82 тестов включает эти 44 и 38 предыдущих проверок. В отдельном сравнении навигации использовано 1 309 пар точек. Проверены все 301 значение игрового лимита FPS, обе ветви отката режима, права обработчиков паузы на возобновление радио и структура преобразованного графа. Синтетические журналы и файлы использованы только для тестирования анализаторов и сборочных процедур.
+
+Статус проверки на Unreal Engine и в Win64 остаётся открытым. Данные о времени загрузки, реальных кадрах, производительности, звуке и предупреждениях движка не получены. Сценарий Windows записывает их локально в пределах доступных измерений.
+
+Повтор запуска
+python -B -m unittest discover -v -s Tools17/ui17s -p "*_test.py"
+
+OK  test_local_changes_and_duplicates_survive (boot_live_test.LiveBoot.test_local_changes_and_duplicates_survive)
+OK  test_reference_sizes (boot_live_test.LiveBoot.test_reference_sizes)
+OK  test_reject_unsafe_edits (boot_live_test.LiveBoot.test_reject_unsafe_edits)
+OK  test_save_map_settings_and_scenarios (boot_live_test.LiveBoot.test_save_map_settings_and_scenarios)
+OK  test_cap_violations_and_insufficient_evidence (fps_live_test.FPSMatrix.test_cap_violations_and_insufficient_evidence)
+OK  test_disposable_directory (fps_live_test.FPSMatrix.test_disposable_directory)
+OK  test_graph (fps_live_test.FPSMatrix.test_graph)
+OK  test_matrix (fps_live_test.FPSMatrix.test_matrix)
+OK  test_readback_and_event_order (fps_live_test.FPSMatrix.test_readback_and_event_order)
+OK  test_commands (integration_live_test.Integration.test_commands)
+OK  test_graph (integration_live_test.Integration.test_graph)
+OK  test_incomplete (integration_live_test.Integration.test_incomplete)
+OK  test_legacy_or_changed (integration_live_test.Integration.test_legacy_or_changed)
+OK  test_lfs_and_reparse (integration_live_test.Integration.test_lfs_and_reparse)
+OK  test_local_diagnostics (integration_live_test.Integration.test_local_diagnostics)
+OK  test_movie_rejects_bad_frames (integration_live_test.Integration.test_movie_rejects_bad_frames)
+OK  test_receipt (integration_live_test.Integration.test_receipt)
+OK  test_stage (integration_live_test.Integration.test_stage)
+OK  test_clipping (nav_live_test.LiveAtlas.test_clipping)
+OK  test_drag_release (nav_live_test.LiveAtlas.test_drag_release)
+OK  test_graph (nav_live_test.LiveAtlas.test_graph)
+OK  test_map_distance_independent_of_viewport (nav_live_test.LiveAtlas.test_map_distance_independent_of_viewport)
+OK  test_marker_direction (nav_live_test.LiveAtlas.test_marker_direction)
+OK  test_patch (nav_live_test.LiveAtlas.test_patch)
+OK  test_zoom_anchor_and_drag (nav_live_test.LiveAtlas.test_zoom_anchor_and_drag)
+OK  test_fade_graph (pause_live_test.Pause.test_fade_graph)
+OK  test_no_click_seams (pause_live_test.Pause.test_no_click_seams)
+OK  test_pause_boundary (pause_live_test.Pause.test_pause_boundary)
+OK  test_radio_deadline (pause_live_test.Pause.test_radio_deadline)
+OK  test_scopes_and_input_ownership (pause_live_test.Pause.test_scopes_and_input_ownership)
+OK  test_isolated_copy (portable_live_test.Portable.test_isolated_copy)
+OK  test_refuse_overlap_and_existing (portable_live_test.Portable.test_refuse_overlap_and_existing)
+OK  test_reject_incompatible (portable_live_test.Portable.test_reject_incompatible)
+OK  test_cap_priority (prefs_live_test.LiveSettings.test_cap_priority)
+OK  test_fps (prefs_live_test.LiveSettings.test_fps)
+OK  test_save (prefs_live_test.LiveSettings.test_save)
+OK  test_scope (prefs_live_test.LiveSettings.test_scope)
+OK  test_timeout (prefs_live_test.LiveSettings.test_timeout)
+OK  test_archive_and_arguments (qa_live_test.LiveQA.test_archive_and_arguments)
+OK  test_atlas_proof (qa_live_test.LiveQA.test_atlas_proof)
+OK  test_flow (qa_live_test.LiveQA.test_flow)
+OK  test_missing_log_and_dialog_timeout (qa_live_test.LiveQA.test_missing_log_and_dialog_timeout)
+OK  test_restored_after_world_is_failure (qa_live_test.LiveQA.test_restored_after_world_is_failure)
+OK  test_save_is_copied_and_real_screenshot_names (qa_live_test.LiveQA.test_save_is_copied_and_real_screenshot_names)
