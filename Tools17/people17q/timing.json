@@ -1,0 +1,54 @@
+{
+  "LockerTakeQ": {
+    "deltaDeg": 16.859,
+    "track": "index_02_l",
+    "frame": 59,
+    "hand_r": [
+      8.84,
+      150
+    ],
+    "hand_l": [
+      3.86,
+      29
+    ],
+    "foot_r": [
+      0.0,
+      143
+    ],
+    "foot_l": [
+      1.07,
+      151
+    ],
+    "n": 156,
+    "contactMaxCm": {
+      "handle": 0.075,
+      "cord": 0.0
+    }
+  },
+  "LockerStoreQ": {
+    "deltaDeg": 15.087,
+    "track": "upperarm_r",
+    "frame": 149,
+    "hand_r": [
+      8.84,
+      150
+    ],
+    "hand_l": [
+      3.66,
+      83
+    ],
+    "foot_r": [
+      0.0,
+      143
+    ],
+    "foot_l": [
+      1.07,
+      151
+    ],
+    "n": 156,
+    "contactMaxCm": {
+      "cord": 0.052,
+      "handle": 0.075
+    }
+  }
+}

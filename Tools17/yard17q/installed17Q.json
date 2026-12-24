@@ -1,0 +1,16 @@
+{
+  "clips": {
+    "ClimbQ": {
+      "path": "/Game/Motion17/A17_ClimbQ",
+      "keys": 61,
+      "changedTracks": 64,
+      "maxSampledErrorDeg": 8e-05
+    },
+    "DismountQ": {
+      "path": "/Game/Motion17/A17_DismountQ",
+      "keys": 61,
+      "changedTracks": 64,
+      "maxSampledErrorDeg": 8e-05
+    }
+  }
+}

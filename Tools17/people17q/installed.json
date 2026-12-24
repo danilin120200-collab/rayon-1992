@@ -1,0 +1,517 @@
+{
+  "clips": {
+    "LockerTakeQ": {
+      "path": "/Game/Motion17/A17_LockerTakeQ",
+      "keys": 157,
+      "changedTracks": 64,
+      "maxSampledErrorDeg": 8e-05
+    },
+    "LockerStoreQ": {
+      "path": "/Game/Motion17/A17_LockerStoreQ",
+      "keys": 157,
+      "changedTracks": 64,
+      "maxSampledErrorDeg": 8e-05
+    }
+  },
+  "hair": {
+    "Hero": {
+      "Cards": {
+        "path": "/Game/Cast/Wardrobe17/MI_HeroCards17Q",
+        "values": {
+          "hairMelanin": 0.7749999761581421,
+          "hairRedness": 0.09099999815225601,
+          "WhiteAmount": 0.012000000569969416,
+          "HairRoughness": 0.69,
+          "RoughnessOverall": 0.75,
+          "Spec0": 0.114,
+          "Spec1": 0.171,
+          "MelaninVariationFine": 0.218,
+          "OpacityNear": 1.48,
+          "OpacityPowNear": 0.69,
+          "OpacityFar": 2.75,
+          "OpacityPowFar": 0.431,
+          "PixelDepthOffset": 0.0
+        }
+      },
+      "Shell": {
+        "path": "/Game/Cast/Wardrobe17/MI_HeroShell17Q",
+        "values": {
+          "hairMelanin": 0.7749999761581421,
+          "hairRedness": 0.09099999815225601,
+          "WhiteAmount": 0.012000000569969416,
+          "HairRoughness": 0.77,
+          "RoughnessOverall": 0.86,
+          "Spec0": 0.058,
+          "Spec1": 0.105,
+          "MelaninVariationFine": 0.09
+        }
+      }
+    },
+    "Neighbor": {
+      "Cards": {
+        "path": "/Game/Cast/Wardrobe17/MI_NeighborCards17Q",
+        "values": {
+          "hairMelanin": 0.5299999713897705,
+          "hairRedness": 0.17000000178813934,
+          "WhiteAmount": 0.07949999906122684,
+          "HairRoughness": 0.69,
+          "RoughnessOverall": 0.75,
+          "Spec0": 0.114,
+          "Spec1": 0.171,
+          "MelaninVariationFine": 0.218,
+          "OpacityNear": 1.65,
+          "OpacityPowNear": 0.69,
+          "OpacityFar": 2.75,
+          "OpacityPowFar": 0.431,
+          "PixelDepthOffset": 0.0
+        }
+      },
+      "Shell": {
+        "path": "/Game/Cast/Wardrobe17/MI_NeighborShell17Q",
+        "values": {
+          "hairMelanin": 0.5299999713897705,
+          "hairRedness": 0.17000000178813934,
+          "WhiteAmount": 0.07949999906122684,
+          "HairRoughness": 0.77,
+          "RoughnessOverall": 0.86,
+          "Spec0": 0.058,
+          "Spec1": 0.105,
+          "MelaninVariationFine": 0.09
+        }
+      }
+    },
+    "Sergey": {
+      "Cards": {
+        "path": "/Game/Cast/Wardrobe17/MI_SergeyCards17Q",
+        "values": {
+          "hairMelanin": 0.7200000286102295,
+          "hairRedness": 0.0949999988079071,
+          "WhiteAmount": 0.17250000312924385,
+          "HairRoughness": 0.69,
+          "RoughnessOverall": 0.75,
+          "Spec0": 0.114,
+          "Spec1": 0.171,
+          "MelaninVariationFine": 0.218,
+          "OpacityNear": 1.65,
+          "OpacityPowNear": 0.69,
+          "OpacityFar": 2.75,
+          "OpacityPowFar": 0.431,
+          "PixelDepthOffset": 0.0
+        }
+      },
+      "Shell": {
+        "path": "/Game/Cast/Wardrobe17/MI_SergeyShell17Q",
+        "values": {
+          "hairMelanin": 0.7200000286102295,
+          "hairRedness": 0.0949999988079071,
+          "WhiteAmount": 0.17250000312924385,
+          "HairRoughness": 0.77,
+          "RoughnessOverall": 0.86,
+          "Spec0": 0.058,
+          "Spec1": 0.105,
+          "MelaninVariationFine": 0.09
+        }
+      }
+    },
+    "Andrey": {
+      "Cards": {
+        "path": "/Game/Cast/Wardrobe17/MI_AndreyCards17Q",
+        "values": {
+          "hairMelanin": 0.550000011920929,
+          "hairRedness": 0.2800000011920929,
+          "WhiteAmount": 0.07124999910593033,
+          "HairRoughness": 0.69,
+          "RoughnessOverall": 0.75,
+          "Spec0": 0.114,
+          "Spec1": 0.171,
+          "MelaninVariationFine": 0.218,
+          "OpacityNear": 1.65,
+          "OpacityPowNear": 0.69,
+          "OpacityFar": 2.75,
+          "OpacityPowFar": 0.431,
+          "PixelDepthOffset": 0.0
+        }
+      },
+      "Shell": {
+        "path": "/Game/Cast/Wardrobe17/MI_AndreyShell17Q",
+        "values": {
+          "hairMelanin": 0.550000011920929,
+          "hairRedness": 0.2800000011920929,
+          "WhiteAmount": 0.07124999910593033,
+          "HairRoughness": 0.77,
+          "RoughnessOverall": 0.86,
+          "Spec0": 0.058,
+          "Spec1": 0.105,
+          "MelaninVariationFine": 0.09
+        }
+      }
+    },
+    "Yura": {
+      "Cards": {
+        "path": "/Game/Cast/Wardrobe17/MI_YuraCards17Q",
+        "values": {
+          "hairMelanin": 0.8600000143051147,
+          "hairRedness": 0.0949999988079071,
+          "WhiteAmount": 0.014999999664723873,
+          "HairRoughness": 0.69,
+          "RoughnessOverall": 0.75,
+          "Spec0": 0.114,
+          "Spec1": 0.171,
+          "MelaninVariationFine": 0.218,
+          "OpacityNear": 1.65,
+          "OpacityPowNear": 0.69,
+          "OpacityFar": 2.75,
+          "OpacityPowFar": 0.431,
+          "PixelDepthOffset": 0.0
+        }
+      },
+      "Shell": {
+        "path": "/Game/Cast/Wardrobe17/MI_YuraShell17Q",
+        "values": {
+          "hairMelanin": 0.8600000143051147,
+          "hairRedness": 0.0949999988079071,
+          "WhiteAmount": 0.014999999664723873,
+          "HairRoughness": 0.77,
+          "RoughnessOverall": 0.86,
+          "Spec0": 0.058,
+          "Spec1": 0.105,
+          "MelaninVariationFine": 0.09
+        }
+      }
+    },
+    "Grigory": {
+      "Cards": {
+        "path": "/Game/Cast/Wardrobe17/MI_GrigoryCards17Q",
+        "values": {
+          "hairMelanin": 0.41999998688697815,
+          "hairRedness": 0.0949999988079071,
+          "WhiteAmount": 0.3824999928474426,
+          "HairRoughness": 0.69,
+          "RoughnessOverall": 0.75,
+          "Spec0": 0.114,
+          "Spec1": 0.171,
+          "MelaninVariationFine": 0.218,
+          "OpacityNear": 1.65,
+          "OpacityPowNear": 0.69,
+          "OpacityFar": 2.75,
+          "OpacityPowFar": 0.431,
+          "PixelDepthOffset": 0.0
+        }
+      },
+      "Shell": {
+        "path": "/Game/Cast/Wardrobe17/MI_GrigoryShell17Q",
+        "values": {
+          "hairMelanin": 0.41999998688697815,
+          "hairRedness": 0.0949999988079071,
+          "WhiteAmount": 0.3824999928474426,
+          "HairRoughness": 0.77,
+          "RoughnessOverall": 0.86,
+          "Spec0": 0.058,
+          "Spec1": 0.105,
+          "MelaninVariationFine": 0.09
+        }
+      }
+    },
+    "Boris": {
+      "Cards": {
+        "path": "/Game/Cast/Wardrobe17/MI_BorisCards17Q",
+        "values": {
+          "hairMelanin": 0.6499999761581421,
+          "hairRedness": 0.0949999988079071,
+          "WhiteAmount": 0.013499999418854713,
+          "HairRoughness": 0.69,
+          "RoughnessOverall": 0.75,
+          "Spec0": 0.114,
+          "Spec1": 0.171,
+          "MelaninVariationFine": 0.218,
+          "OpacityNear": 1.65,
+          "OpacityPowNear": 0.69,
+          "OpacityFar": 2.75,
+          "OpacityPowFar": 0.431,
+          "PixelDepthOffset": 0.0
+        }
+      },
+      "Shell": {
+        "path": "/Game/Cast/Wardrobe17/MI_BorisShell17Q",
+        "values": {
+          "hairMelanin": 0.6499999761581421,
+          "hairRedness": 0.0949999988079071,
+          "WhiteAmount": 0.013499999418854713,
+          "HairRoughness": 0.77,
+          "RoughnessOverall": 0.86,
+          "Spec0": 0.058,
+          "Spec1": 0.105,
+          "MelaninVariationFine": 0.09
+        }
+      }
+    },
+    "Oleg": {
+      "Cards": {
+        "path": "/Game/Cast/Wardrobe17/MI_OlegCards17Q",
+        "values": {
+          "hairMelanin": 0.5400000214576721,
+          "hairRedness": 0.0949999988079071,
+          "WhiteAmount": 0.04499999899417162,
+          "HairRoughness": 0.69,
+          "RoughnessOverall": 0.75,
+          "Spec0": 0.114,
+          "Spec1": 0.171,
+          "MelaninVariationFine": 0.218,
+          "OpacityNear": 1.65,
+          "OpacityPowNear": 0.69,
+          "OpacityFar": 2.75,
+          "OpacityPowFar": 0.431,
+          "PixelDepthOffset": 0.0
+        }
+      },
+      "Shell": {
+        "path": "/Game/Cast/Wardrobe17/MI_OlegShell17Q",
+        "values": {
+          "hairMelanin": 0.5400000214576721,
+          "hairRedness": 0.0949999988079071,
+          "WhiteAmount": 0.04499999899417162,
+          "HairRoughness": 0.77,
+          "RoughnessOverall": 0.86,
+          "Spec0": 0.058,
+          "Spec1": 0.105,
+          "MelaninVariationFine": 0.09
+        }
+      }
+    },
+    "Sasha": {
+      "Cards": {
+        "path": "/Game/Cast/Wardrobe17/MI_SashaCards17Q",
+        "values": {
+          "hairMelanin": 0.3400000035762787,
+          "hairRedness": 0.2800000011920929,
+          "WhiteAmount": 0.029999999329447746,
+          "HairRoughness": 0.69,
+          "RoughnessOverall": 0.75,
+          "Spec0": 0.114,
+          "Spec1": 0.171,
+          "MelaninVariationFine": 0.218,
+          "OpacityNear": 1.65,
+          "OpacityPowNear": 0.69,
+          "OpacityFar": 2.75,
+          "OpacityPowFar": 0.431,
+          "PixelDepthOffset": 0.0
+        }
+      },
+      "Shell": {
+        "path": "/Game/Cast/Wardrobe17/MI_SashaShell17Q",
+        "values": {
+          "hairMelanin": 0.3400000035762787,
+          "hairRedness": 0.2800000011920929,
+          "WhiteAmount": 0.029999999329447746,
+          "HairRoughness": 0.77,
+          "RoughnessOverall": 0.86,
+          "Spec0": 0.058,
+          "Spec1": 0.105,
+          "MelaninVariationFine": 0.09
+        }
+      }
+    },
+    "Misha": {
+      "Cards": {
+        "path": "/Game/Cast/Wardrobe17/MI_MishaCards17Q",
+        "values": {
+          "hairMelanin": 0.5199999809265137,
+          "hairRedness": 0.0949999988079071,
+          "WhiteAmount": 0.06224999763071537,
+          "HairRoughness": 0.69,
+          "RoughnessOverall": 0.75,
+          "Spec0": 0.114,
+          "Spec1": 0.171,
+          "MelaninVariationFine": 0.218,
+          "OpacityNear": 1.65,
+          "OpacityPowNear": 0.69,
+          "OpacityFar": 2.75,
+          "OpacityPowFar": 0.431,
+          "PixelDepthOffset": 0.0
+        }
+      },
+      "Shell": {
+        "path": "/Game/Cast/Wardrobe17/MI_MishaShell17Q",
+        "values": {
+          "hairMelanin": 0.5199999809265137,
+          "hairRedness": 0.0949999988079071,
+          "WhiteAmount": 0.06224999763071537,
+          "HairRoughness": 0.77,
+          "RoughnessOverall": 0.86,
+          "Spec0": 0.058,
+          "Spec1": 0.105,
+          "MelaninVariationFine": 0.09
+        }
+      }
+    },
+    "Gleb": {
+      "Cards": {
+        "path": "/Game/Cast/Wardrobe17/MI_GlebCards17Q",
+        "values": {
+          "hairMelanin": 0.7300000190734863,
+          "hairRedness": 0.0949999988079071,
+          "WhiteAmount": 0.006749999709427357,
+          "HairRoughness": 0.69,
+          "RoughnessOverall": 0.75,
+          "Spec0": 0.114,
+          "Spec1": 0.171,
+          "MelaninVariationFine": 0.218,
+          "OpacityNear": 1.65,
+          "OpacityPowNear": 0.69,
+          "OpacityFar": 2.75,
+          "OpacityPowFar": 0.431,
+          "PixelDepthOffset": 0.0
+        }
+      },
+      "Shell": {
+        "path": "/Game/Cast/Wardrobe17/MI_GlebShell17Q",
+        "values": {
+          "hairMelanin": 0.7300000190734863,
+          "hairRedness": 0.0949999988079071,
+          "WhiteAmount": 0.006749999709427357,
+          "HairRoughness": 0.77,
+          "RoughnessOverall": 0.86,
+          "Spec0": 0.058,
+          "Spec1": 0.105,
+          "MelaninVariationFine": 0.09
+        }
+      }
+    },
+    "Igor": {
+      "Cards": {
+        "path": "/Game/Cast/Wardrobe17/MI_IgorCards17Q",
+        "values": {
+          "hairMelanin": 0.8999999761581421,
+          "hairRedness": 0.0949999988079071,
+          "WhiteAmount": 0.02249999949708581,
+          "HairRoughness": 0.69,
+          "RoughnessOverall": 0.75,
+          "Spec0": 0.114,
+          "Spec1": 0.171,
+          "MelaninVariationFine": 0.218,
+          "OpacityNear": 1.65,
+          "OpacityPowNear": 0.69,
+          "OpacityFar": 2.75,
+          "OpacityPowFar": 0.431,
+          "PixelDepthOffset": 0.0
+        }
+      },
+      "Shell": {
+        "path": "/Game/Cast/Wardrobe17/MI_IgorShell17Q",
+        "values": {
+          "hairMelanin": 0.8999999761581421,
+          "hairRedness": 0.0949999988079071,
+          "WhiteAmount": 0.02249999949708581,
+          "HairRoughness": 0.77,
+          "RoughnessOverall": 0.86,
+          "Spec0": 0.058,
+          "Spec1": 0.105,
+          "MelaninVariationFine": 0.09
+        }
+      }
+    },
+    "Petr": {
+      "Cards": {
+        "path": "/Game/Cast/Wardrobe17/MI_PetrCards17Q",
+        "values": {
+          "hairMelanin": 0.5600000023841858,
+          "hairRedness": 0.0949999988079071,
+          "WhiteAmount": 0.12825000286102295,
+          "HairRoughness": 0.69,
+          "RoughnessOverall": 0.75,
+          "Spec0": 0.114,
+          "Spec1": 0.171,
+          "MelaninVariationFine": 0.218,
+          "OpacityNear": 1.65,
+          "OpacityPowNear": 0.69,
+          "OpacityFar": 2.75,
+          "OpacityPowFar": 0.431,
+          "PixelDepthOffset": 0.0
+        }
+      },
+      "Shell": {
+        "path": "/Game/Cast/Wardrobe17/MI_PetrShell17Q",
+        "values": {
+          "hairMelanin": 0.5600000023841858,
+          "hairRedness": 0.0949999988079071,
+          "WhiteAmount": 0.12825000286102295,
+          "HairRoughness": 0.77,
+          "RoughnessOverall": 0.86,
+          "Spec0": 0.058,
+          "Spec1": 0.105,
+          "MelaninVariationFine": 0.09
+        }
+      }
+    },
+    "Nikolay": {
+      "Cards": {
+        "path": "/Game/Cast/Wardrobe17/MI_NikolayCards17Q",
+        "values": {
+          "hairMelanin": 0.5099999904632568,
+          "hairRedness": 0.0949999988079071,
+          "WhiteAmount": 0.47999998927116394,
+          "HairRoughness": 0.69,
+          "RoughnessOverall": 0.75,
+          "Spec0": 0.114,
+          "Spec1": 0.171,
+          "MelaninVariationFine": 0.218,
+          "OpacityNear": 1.65,
+          "OpacityPowNear": 0.69,
+          "OpacityFar": 2.75,
+          "OpacityPowFar": 0.431,
+          "PixelDepthOffset": 0.0
+        }
+      },
+      "Shell": {
+        "path": "/Game/Cast/Wardrobe17/MI_NikolayShell17Q",
+        "values": {
+          "hairMelanin": 0.5099999904632568,
+          "hairRedness": 0.0949999988079071,
+          "WhiteAmount": 0.47999998927116394,
+          "HairRoughness": 0.77,
+          "RoughnessOverall": 0.86,
+          "Spec0": 0.058,
+          "Spec1": 0.105,
+          "MelaninVariationFine": 0.09
+        }
+      }
+    }
+  },
+  "equipment": {
+    "Kit17F_Borishat": {
+      "asset": "/Game/Courtyard/SM_HeadgearBoris17Q.SM_HeadgearBoris17Q",
+      "vertices": 4958,
+      "faces": 9564
+    },
+    "Kit17F_Oleghat": {
+      "asset": "/Game/Courtyard/SM_HeadgearOleg17Q.SM_HeadgearOleg17Q",
+      "vertices": 4958,
+      "faces": 9564
+    },
+    "Kit17F_Mishahat": {
+      "asset": "/Game/Courtyard/SM_HeadgearMisha17Q.SM_HeadgearMisha17Q",
+      "vertices": 4958,
+      "faces": 9564
+    },
+    "Kit17F_Glebhat": {
+      "asset": "/Game/Courtyard/SM_HeadgearGleb17Q.SM_HeadgearGleb17Q",
+      "vertices": 4958,
+      "faces": 9564
+    },
+    "Kit17F_Igorhat": {
+      "asset": "/Game/Courtyard/SM_HeadgearIgor17Q.SM_HeadgearIgor17Q",
+      "vertices": 4958,
+      "faces": 9564
+    },
+    "Bundle17Q": {
+      "asset": "/Game/Courtyard/SM_Bundle17Q.SM_Bundle17Q",
+      "vertices": 3243,
+      "faces": 6194
+    },
+    "Plate17Q": {
+      "asset": "/Game/Courtyard/SM_Plate17Q.SM_Plate17Q",
+      "vertices": 2060,
+      "faces": 1124
+    }
+  }
+}

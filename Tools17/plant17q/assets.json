@@ -1,0 +1,194 @@
+{
+  "WorkshopDressing17Q": {
+    "label": "WorkshopDressing15",
+    "base": "SM_WorkshopDressing15",
+    "removed": {
+      "VectorPrint15": 0,
+      "Nickel": 2580,
+      "Iron": 3324,
+      "Oxide": 1404,
+      "Wood": 0
+    },
+    "input_sha256": "f896dd7d8b806a3d376a4970b08ef0c25a840630e0d02fc337e8f4fb3d17e2cb",
+    "layers": [
+      [
+        "VectorPrint15",
+        2400,
+        3600
+      ],
+      [
+        "Nickel",
+        23532,
+        50604
+      ],
+      [
+        "Iron",
+        27056,
+        50250
+      ],
+      [
+        "Oxide",
+        10896,
+        22698
+      ],
+      [
+        "Wood",
+        1080,
+        2556
+      ]
+    ],
+    "digest": "97adc36ae197f43db04be71e216da15777a0071310a5345b769fd91b0c676def"
+  },
+  "VektorOffice17Q": {
+    "label": "WorksGate133",
+    "base": "SM_VektorOffice17P",
+    "removed": {
+      "Panel": 0,
+      "Oxide": 0,
+      "TempBrick09": 0,
+      "Iron": 6496,
+      "VectorWorks133": 0,
+      "Lamp": 0,
+      "Wood": 264,
+      "Porcelain": 612,
+      "Nickel": 348
+    },
+    "input_sha256": "a15d5e42cd2d2a1a1067b019c118658f6c36bf1325074f3bd56444c661b978ec",
+    "layers": [
+      [
+        "Panel",
+        456,
+        684
+      ],
+      [
+        "Oxide",
+        624,
+        936
+      ],
+      [
+        "TempBrick09",
+        408,
+        612
+      ],
+      [
+        "Iron",
+        33660,
+        63888
+      ],
+      [
+        "VectorWorks133",
+        20,
+        30
+      ],
+      [
+        "Lamp",
+        120,
+        180
+      ],
+      [
+        "Wood",
+        612,
+        1008
+      ],
+      [
+        "Porcelain",
+        1230,
+        3384
+      ],
+      [
+        "Nickel",
+        124,
+        300
+      ]
+    ],
+    "digest": "c5e6d438a5123604f4b938fa43f4dd3b8e1afb400d1e7e6ecba174ffb8c100a3"
+  },
+  "Nina17Q": {
+    "label": "Cashier15",
+    "base": "SM_Nina17P",
+    "removed": {
+      "TempBrick09": 0,
+      "Panel": 0,
+      "Oxide": 0,
+      "Iron": 1008,
+      "Wood": 0,
+      "RoomPaper11": 0,
+      "RoomFit11": 0,
+      "October": 0,
+      "KioskKnit09": 0,
+      "KioskHands09": 0,
+      "Lamp": 0,
+      "Smoke15": 0,
+      "PorcelainSigns15": 0
+    },
+    "input_sha256": "4f1a9c15d5b7cbd26eb8089483e6558a8829279f0910c1f71fbf1a58f763dcfe",
+    "layers": [
+      [
+        "TempBrick09",
+        168,
+        252
+      ],
+      [
+        "Panel",
+        72,
+        108
+      ],
+      [
+        "Oxide",
+        320,
+        636
+      ],
+      [
+        "Iron",
+        18852,
+        37206
+      ],
+      [
+        "Wood",
+        1372,
+        2388
+      ],
+      [
+        "RoomPaper11",
+        24,
+        36
+      ],
+      [
+        "RoomFit11",
+        24,
+        36
+      ],
+      [
+        "October",
+        4,
+        6
+      ],
+      [
+        "KioskKnit09",
+        11147,
+        63180
+      ],
+      [
+        "KioskHands09",
+        7224,
+        39072
+      ],
+      [
+        "Lamp",
+        72,
+        108
+      ],
+      [
+        "Smoke15",
+        4,
+        6
+      ],
+      [
+        "PorcelainSigns15",
+        12,
+        18
+      ]
+    ],
+    "digest": "b57bbdb2b49f0b6e8593cbe4012048c6678703f26cf73ecff7929965e40bb1da"
+  }
+}

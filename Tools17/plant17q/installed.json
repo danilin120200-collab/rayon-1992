@@ -1,0 +1,89 @@
+{
+  "WorkshopDressing15": {
+    "mesh": "/Game/Courtyard/SM_WorkshopDressing17Q.SM_WorkshopDressing17Q",
+    "input": "97adc36ae197f43db04be71e216da15777a0071310a5345b769fd91b0c676def",
+    "collision": "NoCollision",
+    "slots": [
+      "M_VectorPrint15",
+      "M_Nickel",
+      "M_Iron",
+      "M_Oxide",
+      "M_Wood"
+    ]
+  },
+  "WorksGate133": {
+    "mesh": "/Game/Courtyard/SM_VektorOffice17Q.SM_VektorOffice17Q",
+    "input": "c5e6d438a5123604f4b938fa43f4dd3b8e1afb400d1e7e6ecba174ffb8c100a3",
+    "collision": "NoCollision",
+    "slots": [
+      "M_Panel",
+      "M_Oxide",
+      "M_TempBrick09",
+      "M_Iron",
+      "M_VectorWorks133",
+      "M_Lamp",
+      "M_Wood",
+      "M_Porcelain",
+      "M_Nickel"
+    ]
+  },
+  "Cashier15": {
+    "mesh": "/Game/Courtyard/SM_Nina17Q.SM_Nina17Q",
+    "input": "b57bbdb2b49f0b6e8593cbe4012048c6678703f26cf73ecff7929965e40bb1da",
+    "collision": "NoCollision",
+    "slots": [
+      "M_TempBrick09",
+      "M_Yard13Paving",
+      "M_Oxide",
+      "M_Iron",
+      "M_Wood",
+      "M_RoomPaper11",
+      "M_RoomFit11",
+      "M_October",
+      "M_KioskKnit09",
+      "M_KioskHands09",
+      "M_Lamp",
+      "M_Smoke15",
+      "M_PorcelainSigns15"
+    ]
+  },
+  "NinaSill17Q": {
+    "position": [
+      -5309.5,
+      24142.0,
+      63.0
+    ],
+    "size": [
+      41.0,
+      244.0,
+      126.0
+    ],
+    "profile": "BlockAll"
+  },
+  "NinaTray17Q": {
+    "position": [
+      -5290.0,
+      24142.0,
+      63.0
+    ],
+    "size": [
+      21.0,
+      75.0,
+      126.0
+    ],
+    "profile": "BlockAll"
+  },
+  "VektorLedge17Q": {
+    "position": [
+      -3892.0,
+      -12473.0,
+      58.0
+    ],
+    "size": [
+      33.0,
+      235.0,
+      116.0
+    ],
+    "profile": "BlockAll"
+  }
+}

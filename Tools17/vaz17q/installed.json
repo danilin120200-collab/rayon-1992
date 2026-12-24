@@ -1,0 +1,91 @@
+{
+  "parked": {
+    "Penny_110": [
+      "SM_Cabin17QPenny",
+      "<Struct 'Vector' (0x0000026889DB13C8) {x: -2.000000, y: -1070.000000, z: -0.200000}>",
+      "<Struct 'Rotator' (0x0000026889DB13C8) {pitch: 0.000000, yaw: -91.673248, roll: 0.000000}>"
+    ],
+    "Penny_111": [
+      "SM_Cabin17QPenny",
+      "<Struct 'Vector' (0x0000026889DB12D8) {x: -1848.000000, y: 1660.000000, z: -0.200000}>",
+      "<Struct 'Rotator' (0x0000026889DB12D8) {pitch: 0.000000, yaw: -3.896113, roll: 0.000000}>"
+    ],
+    "Seven_112": [
+      "SM_Cabin17QSeven",
+      "<Struct 'Vector' (0x0000026889DB13C8) {x: -1930.000000, y: -1985.000000, z: -0.200000}>",
+      "<Struct 'Rotator' (0x0000026889DB13C8) {pitch: 0.000000, yaw: -15.469860, roll: 0.000000}>"
+    ],
+    "Penny_114": [
+      "SM_Cabin17QPenny",
+      "<Struct 'Vector' (0x0000026889DB12D8) {x: -3856.000000, y: -1926.000000, z: -0.200000}>",
+      "<Struct 'Rotator' (0x0000026889DB12D8) {pitch: 0.000000, yaw: -90.527328, roll: 0.000000}>"
+    ],
+    "Penny_115": [
+      "SM_Cabin17QPenny",
+      "<Struct 'Vector' (0x0000026889DB13C8) {x: -4310.000000, y: 4600.000000, z: -0.200000}>",
+      "<Struct 'Rotator' (0x0000026889DB13C8) {pitch: 0.000000, yaw: -2.864789, roll: 0.000000}>"
+    ],
+    "Seven_142": [
+      "SM_Cabin17QSeven",
+      "<Struct 'Vector' (0x0000026889DB12D8) {x: -4305.000000, y: 6310.000000, z: -0.200000}>",
+      "<Struct 'Rotator' (0x0000026889DB12D8) {pitch: 0.000000, yaw: -1.031324, roll: 0.000000}>"
+    ],
+    "Seven_143": [
+      "SM_Cabin17QSeven",
+      "<Struct 'Vector' (0x0000026889DB13C8) {x: -3126.000000, y: 9005.000000, z: -0.200000}>",
+      "<Struct 'Rotator' (0x0000026889DB13C8) {pitch: 0.000000, yaw: 89.266823, roll: -0.000000}>"
+    ],
+    "Seven_144": [
+      "SM_Cabin17QSeven",
+      "<Struct 'Vector' (0x0000026889DB12D8) {x: -4367.000000, y: 13996.000000, z: -0.200000}>",
+      "<Struct 'Rotator' (0x0000026889DB12D8) {pitch: 0.000000, yaw: -90.756516, roll: 0.000000}>"
+    ],
+    "Penny_501": [
+      "SM_Cabin17QPenny",
+      "<Struct 'Vector' (0x0000026889DB13C8) {x: -2923.120836, y: -13689.900000, z: -0.200000}>",
+      "<Struct 'Rotator' (0x0000026889DB13C8) {pitch: 0.000000, yaw: -88.599136, roll: 0.000000}>"
+    ],
+    "Seven_502": [
+      "SM_Cabin17QSeven",
+      "<Struct 'Vector' (0x0000026889DB12D8) {x: -2179.642463, y: -13689.900000, z: -0.200000}>",
+      "<Struct 'Rotator' (0x0000026889DB12D8) {pitch: 0.000000, yaw: 88.519318, roll: -0.000000}>"
+    ],
+    "Penny_503": [
+      "SM_Cabin17QPenny",
+      "<Struct 'Vector' (0x0000026889DB13C8) {x: -1590.143818, y: -13689.900000, z: -0.200000}>",
+      "<Struct 'Rotator' (0x0000026889DB13C8) {pitch: 0.000000, yaw: 90.130493, roll: -0.000000}>"
+    ],
+    "Seven_504": [
+      "SM_Cabin17QSeven",
+      "<Struct 'Vector' (0x0000026889DB12D8) {x: -2416.886770, y: -12534.100000, z: -0.200000}>",
+      "<Struct 'Rotator' (0x0000026889DB12D8) {pitch: 0.000000, yaw: 89.510078, roll: -0.000000}>"
+    ],
+    "Penny_505": [
+      "SM_Cabin17QPenny",
+      "<Struct 'Vector' (0x0000026889DB13C8) {x: -1845.410905, y: -12534.100000, z: -0.200000}>",
+      "<Struct 'Rotator' (0x0000026889DB13C8) {pitch: 0.000000, yaw: -89.691391, roll: 0.000000}>"
+    ],
+    "Seven_506": [
+      "SM_Cabin17QSeven",
+      "<Struct 'Vector' (0x0000026889DB12D8) {x: -1077.724167, y: -12534.100000, z: -0.200000}>",
+      "<Struct 'Rotator' (0x0000026889DB12D8) {pitch: 0.000000, yaw: 90.454529, roll: -0.000000}>"
+    ]
+  },
+  "meshes": [
+    "Hatch17Q0",
+    "Hatch17Q1",
+    "Hatch17Q2",
+    "Hatch17Q3",
+    "Hatch17Q4",
+    "Cabin17QSeven",
+    "Cabin17QPenny"
+  ],
+  "clips": {
+    "HornQ": [
+      49,
+      30,
+      64,
+      0.0
+    ]
+  }
+}

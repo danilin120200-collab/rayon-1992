@@ -1,0 +1,52 @@
+{
+  "ClimbQ": {
+    "deltaDeg": 28.907,
+    "track": "lowerarm_r",
+    "frame": 5,
+    "hand_r": [
+      15.36,
+      5
+    ],
+    "hand_l": [
+      16.43,
+      6
+    ],
+    "foot_r": [
+      5.59,
+      53
+    ],
+    "foot_l": [
+      6.46,
+      50
+    ],
+    "n": 60,
+    "contactMaxCm": {
+      "ledge": 0.0
+    }
+  },
+  "DismountQ": {
+    "deltaDeg": 26.223,
+    "track": "foot_l",
+    "frame": 21,
+    "hand_r": [
+      7.25,
+      9
+    ],
+    "hand_l": [
+      7.28,
+      29
+    ],
+    "foot_r": [
+      7.63,
+      24
+    ],
+    "foot_l": [
+      6.07,
+      17
+    ],
+    "n": 60,
+    "contactMaxCm": {
+      "ledge": 0.0
+    }
+  }
+}

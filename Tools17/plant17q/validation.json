@@ -1,0 +1,16 @@
+{
+  "WorkshopDressing17Q": {
+    "triangleCount": 43236,
+    "labelsFacingViewer": 214
+  },
+  "VektorOffice17Q": {
+    "triangleCount": 23674,
+    "labelsFacingViewer": 2486,
+    "liquidDepthBelowRimMm": 21.5,
+    "deskTopFaces": 2
+  },
+  "Nina17Q": {
+    "triangleCount": 47684,
+    "labelsFacingViewer": 2331
+  }
+}
