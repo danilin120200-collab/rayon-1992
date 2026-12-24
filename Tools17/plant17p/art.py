@@ -43,7 +43,18 @@ def finish(m):
  spec[m.name].update(layers=world['meshes'][m.name],digest=hashlib.sha256((out/(m.name+'.bin')).read_bytes()).hexdigest())
 def recut(m,k,v,ix):
  x,y,z=v[:,:3].T
- if m.name=='VektorOffice17P':
+ if m.name=='Meters17P' and k=='PorcelainSigns15':
+  # Retain the canopy signs and the headings at the top of each drum.
+  # The old grade and old drum digits are physically removed from all four faces.
+  grades=(np.abs(z-.877)<.065)&(np.abs(np.abs(y+46)-.246)<.0001)
+  assert grades[ix].all(1).sum()==8
+  ix=ix[~grades[ix].all(1)]
+  for centre in (1.562,1.353):
+   bottom=(np.abs(z-(centre-.0865))<.0001)&(np.abs(np.abs(y+46)-.278)<.0001)
+   assert int(bottom.sum())==8
+   z[bottom]=centre+.044
+   v[bottom,7]-=(.044+.0865)/.173*(250-6)/2048
+ elif m.name=='VektorOffice17P':
   # Both desk props and every old floating piece of the handset are removed as complete triangles.
   phone=(x<-125.22)&(x>-125.7)&(y>-39.7)&(y<-39.04)&(z>1.025)&(z<1.32)
   papers=(x>-124.94)&(x<-124.31)&(y>-39.37)&(y<-39.04)&(z>1.025)&(z<1.13)
@@ -235,13 +246,52 @@ def booth():
  for i in range(7):
   b('Iron',242.017+.023*i,-53.682,1.519,.012,.007,.035,'b6bf83')
  finish(m)
+def tariff(m,x,sig,grade,rate):
+ # Painted stencils on the existing brass grade bracket. All dimensions in metres.
+ # Use strokes in mesh space, including the comma and Cyrillic rouble/litre mark.
+ def xy(u,v,depth):
+  return x-sig*u,-46+sig*(.2455+depth),.877+v
+ def plate(a,b,c,d,depth,col):
+  m.quad('Iron',xy(a,b,depth),xy(c,b,depth),xy(c,d,depth),xy(a,d,depth),col,.19)
+ cream='e9dcb6';ink='322f28';glass='28505b' if grade=='АИ-93' else '76412a'
+ plate(-.224,-.063,.224,.063,0.,cream)
+ plate(-.220,-.059,-.039,.059,.001,glass)
+ plate(-.039,-.059,.220,.059,.001,ink)
+ plate(-.034,-.054,.215,.054,.002,cream)
+ # Local stroke definitions run from 0 to 4 across and 0 to 8 up.
+ seg=dict(a=(0,8,4,8),b=(4,8,4,4),c=(4,4,4,0),d=(4,0,0,0),
+          e=(0,0,0,4),f=(0,4,0,8),g=(0,4,4,4),i=(0,0,4,8),
+          j=(0,0,1.4,8),k=(1.4,8,4,8),p=(0,0,2,8),q=(2,8,4,0),
+          h=(1,3,3,3),t=(.8,-1,1.4,.7),s=(0,-1,4,9))
+ glyph={'А':'pqh','И':'efibc','Р':'efabg','Л':'jkbc','/':'s',',':'t','-':'g',
+        '0':'abcdef','3':'abgcd','4':'fgbc','5':'afgcd','6':'afgecd','7':'abc','9':'abcdfg',' ':''}
+ def stencil(txt,origin,scale,depth,col):
+  widths=[3 if ch in ', ' else 6 for ch in txt]
+  left=origin-sum(widths)*scale*.5
+  for ch,advance in zip(txt,widths):
+   for letter in glyph[ch]:
+    a,b,c,d=seg[letter]
+    u=(c-a)/hypot(c-a,d-b);v=(d-b)/hypot(c-a,d-b)
+    def end(t,s):
+     i,j=(a,b) if t<0 else (c,d)
+     return xy(left+(1+i+.47*(u*t-v*s))*scale,(j-4+.47*(v*t+u*s))*scale,depth)
+    m.quad('Iron',end(-1,-1),end(1,-1),end(1,1),end(-1,1),col,.11)
+   left+=advance*scale
+ stencil(grade,-.1295,.0055,.003,cream)
+ stencil(f'{rate//100},{rate%100:02d} Р/Л',.0905,.0052,.0035,ink)
 def counters():
- m=read('Meters','Forecourt15','city15');b=m.box
+ m=read('Meters','Forecourt15','city15')
  drums=['abcdef','bc','abged','abgcd','fgbc','afgcd','afgecd','abc','abcdefg','abcdfg']
  tick=dict(a=(0,.031,.023,.006),b=(.012,.016,.006,.027),c=(.012,-.016,.006,.027),d=(0,-.031,.023,.006),e=(-.012,-.016,.006,.027),f=(-.012,.016,.006,.027),g=(0,0,.023,.006))
- # Four distinct previous sales at a consistent AI-93 pump rate of 4.65 rub/L.
- for i,(x,sig,litres) in enumerate([(238,1,16.),(238,-1,22.4),(244,1,31.2),(244,-1,10.)]):
-  for z,n in [(1.562,round(litres*465)),(1.353,round(litres*100))]:
+ # The previous sale displayed on each side is independent of gameplay refuelling.
+ # Calculate with integer kopecks and centilitres. One physical dispenser, one grade.
+ sales=[]
+ for x,sig,cl in [(238,1,1600),(238,-1,2240),(244,1,3120),(244,-1,1000)]:
+  grade,rate=('А-76',390) if x==238 else ('АИ-93',465)
+  tariff(m,x,sig,grade,rate)
+  cost=(cl*rate+50)//100
+  sales.append(dict(x=x,face=sig,grade=grade,kopecks_per_litre=rate,centilitres=cl,kopecks=cost))
+  for z,n in [(1.562,cost),(1.353,cl)]:
    # Keep the enamel legend on the existing atlas, replace only the duplicated mechanical readouts below the legend.
    y=-46+sig*.2792
    z-=.017
@@ -250,7 +300,7 @@ def counters():
     cy=y+sig*depth
     a=x-sig*(dx-w/2);b=x-sig*(dx+w/2)
     m.quad('Iron',(a,cy,z+dz-h/2),(b,cy,z+dz-h/2),(b,cy,z+dz+h/2),(a,cy,z+dz+h/2),c,.147)
-   bar(0,0,.502,.123,0.,'c1b087')
+   bar(0,-.004,.517,.131,0.,'c1b087')
    for j,num in enumerate('%07d'%n):
     u=(j-3)*.063
     bar(u,0,.058,.103,.0008,'282525' if j<5 else '793428')
@@ -258,6 +308,7 @@ def counters():
      a,h,w,t=tick[ch]
      bar(u+a,h,w,t,.0016,'f1dfba')
  finish(m)
+ spec[m.name]['sales']=sales
 def hats():
  for i,(who,col) in enumerate(zip(['Sergey','Andrey','Yura','Grigory','Nikolay'],['465460','4f6158','766045','3c464d','3d514d'])):
   m=read('Cap'+who,'Kit17F_'+who+'hat','crowd17f');d=m.rod
@@ -265,26 +316,36 @@ def hats():
   # Author in Victor's neutral head axes about the actual head socket. Directions X left, Y forward, Z up.
   # Use a fitted band and a cut visor, avoiding the old heavy leather UV grain and protruding seam tubes.
   guard=i==4
-  bottom=.091 if guard else .092+.002*(i%2)
+  bottom=.094 if guard else .093+.002*(i%2)
+  band_h=.025 if guard else .019
+  # Elevate the front only so the visor clears the brow without exposing the nape.
+  def rise(a):
+   return .005*sin(a)+(.006 if guard else .003)*max(0.,sin(a))**2
   def profile(a,v):
+   if guard:
+    # A peaked service cap, flaring into a stiff outer rim and a nearly flat crown.
+    u=min(v/.60,1.)
+    w=max(0.,(v-.60)/.40)
+    r=(1+.09*sin(pi*.5*u))*(1-w**1.25)
+    h=bottom+band_h+.065*u+.018*w*(2-w)
+    return (.097*r*cos(a),.012+.116*r*sin(a)+.008*u,h+rise(a)*(1-w))
    t=v*pi/2
    rad=cos(t)**.80
    p=.003*sin(6*a)*sin(2*t)
-   if guard:rad*=1+.04*sin(pi*v)
    x=(.097*rad+p)*cos(a)+.002*v*sin(i*2)
-   y=.012+(.116*rad+p)*sin(a)+(.009 if not guard else .001)*sin(pi*v)
-   z=bottom+.019+(.097 if guard else .094+.002*(i%2))*sin(t)+.005*sin(a)*cos(t)
+   y=.012+(.116*rad+p)*sin(a)+.009*sin(pi*v)
+   z=bottom+band_h+(.094+.002*(i%2))*sin(t)+rise(a)*cos(t)
    return (x,y,z)
   def band(a,v):
    r=1-.028*(1-v)
-   return (.097*r*cos(a),.012+.116*r*sin(a),bottom+.019*v+.005*sin(a))
+   return (.097*r*cos(a),.012+.116*r*sin(a),bottom+band_h*v+rise(a))
   def crown(u,v):return profile(u*tau,v*.996)
   def edge(u,v):return band(u*tau,v)
   def bill(u,v):
    a=(u-.5)*2.46
    x,y,z=band(pi*.5-a,.19)
    l=(1-(a/1.23)**2)
-   return (x+.007*sin(a)*l*v,y+(.054 if guard else .045)*l*v,z-.015*l*v-.009*sin(a)**2)
+   return (x+.007*sin(a)*l*v,y+(.054 if guard else .045)*l*v,z-.011*l*v-.006*sin(a)**2)
   def sheet(fn,shade,cols,rows,flip=False):
    start=len(m.layers[k][0])
    p=[];normals=[];uv=[];idx=[]
@@ -299,12 +360,25 @@ def hats():
       tri=[q,q+1,q+cols+2,q,q+cols+2,q+cols+1]
       idx.extend(tri[::-1] if flip else tri)
    m.add(k,p,normals,uv,shade,idx)
-  sheet(crown,col,48,14)
+  sheet(crown,col,48,15)
+  # Cap the last small ring with a fan instead of leaving a hole under the button.
+  axis=profile(0.,1.)
+  peak=[axis]+[crown(j/48,1.) for j in range(49)]
+  m.add(k,peak,(0.,0.,1.),[(.29+q[0],.17+q[1]) for q in peak],col,
+        [t for j in range(48) for t in (0,j+1,j+2)])
   sheet(edge,'252d2f' if guard else col,48,3)
+  def lining(u,v):
+   x,y,z=band(u*tau,0.)
+   return (x*(1-.18*v),.012+(y-.012)*(1-.18*v),z+.003*v)
+  sheet(lining,'282725',48,1,True)
   sheet(bill,'2f322d' if guard else col,24,4)
   def under(u,v):
    x,y,z=bill(u,v);return (x,y,z-.003)
   sheet(under,'30332f',24,4,True)
+  def rim(u,v):
+   x,y,z=bill(u,1.)
+   return (x,y,z-.003*v)
+  sheet(rim,'292723',24,1)
   def tube(pts,r,c):
    for a,b in zip(pts,pts[1:]):d(k,a,b,r,c,5,cap=False)
   tube([bill(j/24,1) for j in range(25)],.00175,'302f2b')
@@ -314,12 +388,16 @@ def hats():
    x,y,z=profile(0,1)
    d('Nickel',(x,y,z-.002),(x,y,z+.003),.006,col,12)
   else:
-   d('Nickel',(0,.124,.119),(0,.134,.119),.011,'b49953',16,.009)
-   d('Nickel',(0,.134,.119),(0,.135,.119),.006,'793026',14)
+   tube([profile(j*tau/48,.6) for j in range(49)],.0016,'26342f')
+   d('Nickel',(0,.124,.139),(0,.139,.139),.011,'b49953',16,.009)
+   d('Nickel',(0,.139,.139),(0,.140,.139),.006,'793026',14)
   # Convert Victor-neutral to socket-local by inverse head quaternion (+90 about Y), then swap XY for mesh exchange.
   for mat,(vs,ts) in m.layers.items():
    for j,(x,y,z,nx,ny,nz,u,v,r,g,b) in enumerate(vs):
     vs[j]=(y,z,-x,ny,nz,-nx,u*.224,v*.224,r,g,b)
+   # This exchange transform has determinant -1. Reverse the winding once
+   # in author space so the usual XY swap in the UE importer sees front faces.
+   ts[1::3],ts[2::3]=ts[2::3],ts[1::3]
   finish(m)
 def main():
  office();booth();counters()
@@ -327,4 +405,16 @@ def main():
  finish(read('Coats','Overalls'))
  hats()
  (here/'assets.json').write_text(json.dumps(spec,indent=2)+'\n','utf8')
-if __name__=='__main__':main()
+if __name__=='__main__':
+ if '--meters-only' in sys.argv or '--hats-only' in sys.argv:
+  manifest=here/'assets.json'
+  previous=json.loads(manifest.read_text('utf8'))
+  if '--meters-only' in sys.argv:
+   counters()
+   assert list(spec)==['Meters17P']
+  else:
+   hats()
+   assert len(spec)==5 and all(k.startswith('Cap') for k in spec)
+  previous.update(spec)
+  manifest.write_text(json.dumps(previous,indent=2)+'\n','utf8')
+ else:main()

@@ -1,5 +1,7 @@
 Rayon1992/Content/Cast/Wardrobe17/MI_GroomHero17P.uasset
+Rayon1992/Content/Cast/Wardrobe17/MI_GroomHeroShell17P.uasset
 Rayon1992/Content/Cast/Wardrobe17/MI_GroomNeighbor17P.uasset
+Rayon1992/Content/Cast/Wardrobe17/MI_GroomNeighborShell17P.uasset
 Rayon1992/Content/Courtyard/SM_CapAndrey17P.uasset
 Rayon1992/Content/Courtyard/SM_CapGrigory17P.uasset
 Rayon1992/Content/Courtyard/SM_CapNikolay17P.uasset
@@ -18,6 +20,7 @@ Rayon1992/Content/Courtyard/SM_Curtains17P_08.uasset
 Rayon1992/Content/Courtyard/SM_Curtains17P_09.uasset
 Rayon1992/Content/Courtyard/SM_Curtains17P_10.uasset
 Rayon1992/Content/Courtyard/SM_Curtains17P_11.uasset
+Rayon1992/Content/Courtyard/SM_DenisRoots17P.uasset
 Rayon1992/Content/Courtyard/SM_FlankL17P.uasset
 Rayon1992/Content/Courtyard/SM_Gear17P.uasset
 Rayon1992/Content/Courtyard/SM_Meters17P.uasset
@@ -58,5 +61,6 @@ Rayon1992/Content/Motion17/A17_WashCP.uasset
 Rayon1992/Content/Motion17/A17_YuraP.uasset
 Rayon1992/Content/Sound/VectorMill17P.uasset
 Rayon1992/Content/Street/Block.umap
+Rayon1992/Content/Surface/M_DenisRoots17P.uasset
 Rayon1992/Content/Surface/M_Flora16Hedge.uasset
 Rayon1992/Content/Surface/M_Flora16Stick.uasset

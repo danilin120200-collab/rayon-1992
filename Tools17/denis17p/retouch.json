@@ -1,0 +1,106 @@
+{
+  "Hero": {
+    "asset": "/Game/Cast/Wardrobe17/MI_GroomHeroShell17P",
+    "card": "MI_GroomHero17P",
+    "slot": 2,
+    "keys": [
+      "stockHelmet",
+      "card",
+      "newHelmet"
+    ],
+    "changes": {
+      "hairMelanin": [
+        0.85,
+        0.775,
+        0.775
+      ],
+      "hairRedness": [
+        0.25,
+        0.091,
+        0.091
+      ],
+      "WhiteAmount": [
+        0.18,
+        0.016,
+        0.016
+      ],
+      "HairRoughness": [
+        0.37,
+        0.59,
+        0.59
+      ],
+      "RoughnessOverall": [
+        0.50619,
+        0.68,
+        0.68
+      ],
+      "Spec0": [
+        0.5,
+        0.235,
+        0.19975
+      ],
+      "Spec1": [
+        1.0,
+        0.405,
+        0.34425
+      ],
+      "MelaninVariationFine": [
+        0.7,
+        0.32,
+        0.176
+      ]
+    }
+  },
+  "Neighbor": {
+    "asset": "/Game/Cast/Wardrobe17/MI_GroomNeighborShell17P",
+    "card": "MI_GroomNeighbor17P",
+    "slot": 2,
+    "keys": [
+      "stockHelmet",
+      "card",
+      "newHelmet"
+    ],
+    "changes": {
+      "hairMelanin": [
+        0.85,
+        0.53,
+        0.53
+      ],
+      "hairRedness": [
+        0.25,
+        0.17,
+        0.17
+      ],
+      "WhiteAmount": [
+        0.18,
+        0.106,
+        0.106
+      ],
+      "HairRoughness": [
+        0.37,
+        0.59,
+        0.59
+      ],
+      "RoughnessOverall": [
+        0.50619,
+        0.68,
+        0.68
+      ],
+      "Spec0": [
+        0.5,
+        0.235,
+        0.19975
+      ],
+      "Spec1": [
+        1.0,
+        0.405,
+        0.34425
+      ],
+      "MelaninVariationFine": [
+        0.7,
+        0.29,
+        0.1595
+      ]
+    }
+  }
+}

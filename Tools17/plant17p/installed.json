@@ -37,7 +37,7 @@
   },
   "Forecourt15": {
     "mesh": "/Game/Courtyard/SM_Meters17P.SM_Meters17P",
-    "input": "d44d01cc40667d7b2714fae51e0f4521464a9abb9c8e721b305bdc6c0d5cfa48",
+    "input": "dd849cc0c35b1801a16450de4a41eec33a29c8d9b6111ff2df505abe12288935",
     "collision": "NoCollision",
     "slots": [
       "M_Oxide",
@@ -46,6 +46,40 @@
       "M_Lamp",
       "M_PorcelainSigns15",
       "M_PantryPane"
+    ],
+    "sales": [
+      {
+        "x": 238,
+        "face": 1,
+        "grade": "\u0410-76",
+        "kopecks_per_litre": 390,
+        "centilitres": 1600,
+        "kopecks": 6240
+      },
+      {
+        "x": 238,
+        "face": -1,
+        "grade": "\u0410-76",
+        "kopecks_per_litre": 390,
+        "centilitres": 2240,
+        "kopecks": 8736
+      },
+      {
+        "x": 244,
+        "face": 1,
+        "grade": "\u0410\u0418-93",
+        "kopecks_per_litre": 465,
+        "centilitres": 3120,
+        "kopecks": 14508
+      },
+      {
+        "x": 244,
+        "face": -1,
+        "grade": "\u0410\u0418-93",
+        "kopecks_per_litre": 465,
+        "centilitres": 1000,
+        "kopecks": 4650
+      }
     ]
   },
   "PlantShell133": {
@@ -79,7 +113,7 @@
   },
   "Kit17F_Sergeyhat": {
     "mesh": "/Game/Courtyard/SM_CapSergey17P.SM_CapSergey17P",
-    "input": "93485bfcd5b95c12df87d1114b1f64c02c8911fb0ff1e08d2cdd31573e88f0e9",
+    "input": "66c146cf6d891707981c43897fd42b3d7449b34d44b346c3823dedf9582aa94b",
     "collision": "NoCollision",
     "slots": [
       "M_VectorTwill15",
@@ -88,7 +122,7 @@
   },
   "Kit17F_Andreyhat": {
     "mesh": "/Game/Courtyard/SM_CapAndrey17P.SM_CapAndrey17P",
-    "input": "0b241d6b23f7bfc64be1cd53c3fd1746b2b12a3570a09b0ecfd42147aab086af",
+    "input": "de1864219b4555b8229963bf8e6bd4a9f2c98ce62b4a9923845f752d4b352e7e",
     "collision": "NoCollision",
     "slots": [
       "M_VectorTwill15",
@@ -97,7 +131,7 @@
   },
   "Kit17F_Yurahat": {
     "mesh": "/Game/Courtyard/SM_CapYura17P.SM_CapYura17P",
-    "input": "1e56ee9e34fb5f6b04b7f2430f112b40a8e1696082dc1924b29de784b2d1e461",
+    "input": "1555db2742203bbc97043d70f7850e3c259e0f3465b55d5929e89de344ae2a8e",
     "collision": "NoCollision",
     "slots": [
       "M_VectorTwill15",
@@ -106,7 +140,7 @@
   },
   "Kit17F_Grigoryhat": {
     "mesh": "/Game/Courtyard/SM_CapGrigory17P.SM_CapGrigory17P",
-    "input": "8b32460d166869e79bf96a7747a96c4b60be6a8f2ccbfec03ea0fe8e458b2c05",
+    "input": "ffedd5cf846b78ad4c8c334a72fc871d85a4434341e3cb75c9a9fc91ee46bb77",
     "collision": "NoCollision",
     "slots": [
       "M_VectorTwill15",
@@ -115,7 +149,7 @@
   },
   "Kit17F_Nikolayhat": {
     "mesh": "/Game/Courtyard/SM_CapNikolay17P.SM_CapNikolay17P",
-    "input": "1e6766eb2957e105c31c0a044dbecf406750155c7e80136778e8512375bf6ed8",
+    "input": "c4b68b3e24f011ee95d717b59ac86ee4c7bc38b4697b9a6f8a47eac8506dca70",
     "collision": "NoCollision",
     "slots": [
       "M_FighterCotton09",
