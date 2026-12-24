@@ -1,0 +1,2201 @@
+{
+  "rSide17R": {
+    "package": "CheckR",
+    "exit": "clean",
+    "shots": 21,
+    "events": {
+      "17R.PartnerCollider17R.Bound": 1,
+      "17Q.Bundle.Bound": 1,
+      "17R.Hook17R.Bound": 1,
+      "17R.Side.Transfer": 2,
+      "Hero17.Anim.A17_CrossRailR": 2,
+      "Climb.Land": 2,
+      "17R.Side.There": 1,
+      "17R.Side.Back": 1
+    },
+    "contacts": {
+      "17R.Side.Transfer": [
+        [
+          1347.0,
+          865.0,
+          453.3
+        ],
+        [
+          1347.0,
+          695.0,
+          453.3
+        ]
+      ],
+      "17R.Side.There": [
+        [
+          1347.0,
+          865.0,
+          451.05
+        ]
+      ],
+      "17R.Side.Back": [
+        [
+          1347.0,
+          695.0,
+          451.05
+        ]
+      ]
+    }
+  },
+  "rSteps17R": {
+    "package": "CheckR",
+    "exit": "clean",
+    "shots": 21,
+    "events": {
+      "17R.PartnerCollider17R.Bound": 1,
+      "17Q.Bundle.Bound": 1,
+      "17R.Hook17R.Bound": 1,
+      "17R.Descend.Begin": 1,
+      "17R.Descend.End": 1,
+      "17R.Steps.End": 1
+    },
+    "contacts": {
+      "17R.Steps.End": [
+        [
+          1772.853,
+          76.0,
+          162.15
+        ]
+      ]
+    }
+  },
+  "rDistrict17R": {
+    "package": "CheckR",
+    "exit": "clean",
+    "shots": 8,
+    "events": {
+      "17R.PartnerCollider17R.Bound": 1,
+      "17Q.Bundle.Bound": 1,
+      "17R.Hook17R.Bound": 1,
+      "17R.District.End": 1
+    },
+    "contacts": {}
+  },
+  "rGate15": {
+    "package": "CheckR",
+    "exit": "clean",
+    "shots": 2,
+    "events": {
+      "17R.PartnerCollider17R.Bound": 1,
+      "17Q.Bundle.Bound": 1,
+      "17R.Hook17R.Bound": 1,
+      "Gate15.OnFoot.OK": 1,
+      "Car.Open": 1,
+      "Car.SpringMount": 1,
+      "Hero17.Anim.A17_BoardLeftR": 1,
+      "Car.Drive": 1,
+      "Hero17.Anim.A17_DriverR": 1,
+      "FM135.Tuned": 1,
+      "Gate15.Far.OK": 1,
+      "17R.Gate.BumperCm": 1,
+      "Gate15.Approach.OK": 1,
+      "Gate15.Crossing.OK": 1,
+      "Gate15.Rear.OK": 1,
+      "Gate15.Clear.OK": 1,
+      "Test.Gate15": 1
+    },
+    "contacts": {
+      "17R.Gate.BumperCm": [
+        [
+          413.35,
+          -0.0,
+          627.3
+        ]
+      ]
+    }
+  },
+  "rBoard": {
+    "package": "CheckR",
+    "exit": "clean",
+    "shots": 16,
+    "events": {
+      "17R.PartnerCollider17R.Bound": 1,
+      "17Q.Bundle.Bound": 1,
+      "17R.Hook17R.Bound": 1,
+      "Car.Open": 2,
+      "Car.SpringMount": 1,
+      "Hero17.Anim.A17_BoardLeftR": 3,
+      "Car.Drive": 2,
+      "Hero17.Anim.A17_DriverR": 2,
+      "FM135.Tuned": 1,
+      "Car.ExitDriver": 2,
+      "Car.Leave": 2,
+      "Car.Parked": 2,
+      "Hero17.Anim.A17_BoardRightR": 1,
+      "Test.Board": 1
+    },
+    "contacts": {
+      "Car.Parked": [
+        [
+          -358.745,
+          62.537,
+          93.8
+        ],
+        [
+          -358.745,
+          62.537,
+          93.8
+        ]
+      ]
+    }
+  },
+  "rReach17Q": {
+    "package": "CheckR",
+    "exit": "clean",
+    "shots": 52,
+    "events": {
+      "17R.PartnerCollider17R.Bound": 1,
+      "17Q.Bundle.Bound": 1,
+      "17R.Hook17R.Bound": 1,
+      "Balcony133.Catch": 1,
+      "17Q.Grip.PalmErrorCm": 11,
+      "Climb.Land": 2,
+      "17Q.Deck": 1,
+      "Balcony133.Leave": 1,
+      "Balcony133.Free": 1,
+      "17Q.Street": 1
+    },
+    "contacts": {
+      "Balcony133.Catch": [
+        [
+          1347.0,
+          497.0,
+          461.8
+        ]
+      ],
+      "17Q.Grip.PalmErrorCm": [
+        [
+          0.0,
+          0.0,
+          -1.4
+        ],
+        [
+          0.0,
+          0.0,
+          -1.4
+        ],
+        [
+          0.0,
+          0.0,
+          -1.4
+        ],
+        [
+          0.0,
+          0.0,
+          -1.4
+        ],
+        [
+          0.0,
+          0.0,
+          -1.4
+        ],
+        [
+          0.0,
+          0.0,
+          -1.4
+        ],
+        [
+          0.0,
+          0.0,
+          -1.4
+        ],
+        [
+          -0.002,
+          -0.263,
+          -2.314
+        ],
+        [
+          0.0,
+          0.0,
+          -1.4
+        ],
+        [
+          0.0,
+          0.0,
+          -1.4
+        ],
+        [
+          0.0,
+          0.0,
+          -1.4
+        ]
+      ],
+      "17Q.Deck": [
+        [
+          1347.0,
+          575.0,
+          451.05
+        ]
+      ],
+      "Balcony133.Leave": [
+        [
+          1297.0,
+          575.0,
+          461.8
+        ]
+      ],
+      "17Q.Street": [
+        [
+          1223.0,
+          575.0,
+          90.15
+        ]
+      ]
+    }
+  },
+  "rLocker133": {
+    "package": "CheckR",
+    "exit": "clean",
+    "shots": 39,
+    "events": {
+      "17R.PartnerCollider17R.Bound": 1,
+      "17Q.Bundle.Bound": 1,
+      "17R.Hook17R.Bound": 1,
+      "Hero17.Anim.A17_LockerTakeR": 1,
+      "17Q.Locker.Grip": 98,
+      "Hero17.Anim.A17_LockerStoreR": 1,
+      "Test.Locker133": 1
+    },
+    "contacts": {
+      "17Q.Locker.Grip": [
+        [
+          0.358,
+          -0.211,
+          -0.303
+        ],
+        [
+          0.012,
+          -0.011,
+          -0.019
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.042,
+          -0.15,
+          -0.035
+        ],
+        [
+          -0.325,
+          -0.932,
+          -0.39
+        ],
+        [
+          -0.71,
+          -1.591,
+          -0.894
+        ]
+      ]
+    }
+  },
+  "rDuel": {
+    "package": "CheckR",
+    "exit": "clean",
+    "shots": 12,
+    "events": {
+      "17R.PartnerCollider17R.Bound": 1,
+      "17Q.Bundle.Bound": 1,
+      "17R.Hook17R.Bound": 1,
+      "Hero17.Anim.A17_LockerTakeR": 1,
+      "Hero17.Anim.A17_GloveRopesR": 1,
+      "Test.Duel": 1
+    },
+    "contacts": {}
+  },
+  "rDepot17Q": {
+    "package": "CheckR",
+    "exit": "clean",
+    "shots": 57,
+    "events": {
+      "17R.PartnerCollider17R.Bound": 1,
+      "17Q.Bundle.Bound": 1,
+      "17R.Hook17R.Bound": 1,
+      "17Q.Depot.Cashier": 1
+    },
+    "contacts": {
+      "17Q.Depot.Cashier": [
+        [
+          -5245.364,
+          24142.0,
+          90.15
+        ]
+      ]
+    }
+  },
+  "rFleet17Q": {
+    "package": "CheckR",
+    "exit": "clean",
+    "shots": 6,
+    "events": {
+      "17R.PartnerCollider17R.Bound": 1,
+      "17Q.Bundle.Bound": 1,
+      "17R.Hook17R.Bound": 1,
+      "Car.Open": 1,
+      "Car.SpringMount": 1,
+      "Hero17.Anim.A17_BoardLeftR": 1,
+      "Car.Drive": 1,
+      "Hero17.Anim.A17_DriverR": 1,
+      "FM135.Tuned": 1,
+      "Test.Fleet17Q": 1
+    },
+    "contacts": {}
+  },
+  "rCockpit": {
+    "package": "CheckR",
+    "exit": "clean",
+    "shots": 8,
+    "events": {
+      "17R.PartnerCollider17R.Bound": 1,
+      "17Q.Bundle.Bound": 1,
+      "17R.Hook17R.Bound": 1,
+      "Car.Open": 1,
+      "Car.SpringMount": 1,
+      "Hero17.Anim.A17_BoardLeftR": 1,
+      "Car.Drive": 1,
+      "Hero17.Anim.A17_DriverR": 4,
+      "FM135.Tuned": 1,
+      "17N.Horn.On": 2,
+      "Hero17.Anim.A17_HornR": 2,
+      "17R.Horn.PalmDelta": 2,
+      "17P.Shift.FromTo": 2,
+      "17R.Horn.Cancel": 1,
+      "Hero17.Anim.A17_ShiftR": 2,
+      "17P.Shift.Done": 2,
+      "17N.Horn.Release": 1,
+      "Test.Rim": 1
+    },
+    "contacts": {
+      "17R.Horn.PalmDelta": [
+        [
+          0.002,
+          -0.002,
+          -0.0
+        ],
+        [
+          -0.382,
+          0.488,
+          0.318
+        ]
+      ]
+    }
+  },
+  "rWorkout": {
+    "package": "CheckR",
+    "exit": "clean",
+    "shots": 18,
+    "events": {
+      "17R.PartnerCollider17R.Bound": 1,
+      "17Q.Bundle.Bound": 1,
+      "17R.Hook17R.Bound": 1,
+      "Hero17.Anim.A17_LockerTakeR": 1,
+      "Hero17.Anim.A17_LockerStoreR": 1,
+      "Test.Workout": 1
+    },
+    "contacts": {}
+  },
+  "rGlass": {
+    "package": "CheckR",
+    "exit": "clean",
+    "shots": 6,
+    "events": {
+      "17R.PartnerCollider17R.Bound": 1,
+      "17Q.Bundle.Bound": 1,
+      "17R.Hook17R.Bound": 1,
+      "Test.Glass": 1
+    },
+    "contacts": {}
+  },
+  "rWash134": {
+    "package": "CheckR",
+    "exit": "clean",
+    "shots": 13,
+    "events": {
+      "17R.PartnerCollider17R.Bound": 1,
+      "17Q.Bundle.Bound": 1,
+      "17R.Hook17R.Bound": 1,
+      "Test.Wash134": 1
+    },
+    "contacts": {}
+  },
+  "rRadio135": {
+    "package": "CheckR",
+    "exit": "clean",
+    "shots": 6,
+    "events": {
+      "17R.PartnerCollider17R.Bound": 1,
+      "17Q.Bundle.Bound": 1,
+      "17R.Hook17R.Bound": 1,
+      "Car.Open": 2,
+      "Car.SpringMount": 1,
+      "Hero17.Anim.A17_BoardLeftR": 4,
+      "Car.Drive": 2,
+      "Hero17.Anim.A17_DriverR": 4,
+      "FM135.Tuned": 1,
+      "FM135.Check.Cabin": 1,
+      "FM135.Off": 1,
+      "Hero17.Anim.A17_RadioR": 2,
+      "FM135.Check.Silent": 1,
+      "FM135.On": 1,
+      "FM135.Check.Resumed": 1,
+      "FM135.Check.Stopped": 1,
+      "FM135.Check.Restart": 1,
+      "Car.ExitDriver": 2,
+      "Car.Leave": 2,
+      "Car.Parked": 2,
+      "FM135.Check.Outside": 1,
+      "FM135.Check.Middle": 1,
+      "FM135.Check.Far": 1,
+      "FM135.Check.Near": 1,
+      "FM135.Check.Reboard": 1,
+      "FM135.Check.Parked": 1,
+      "Test.Radio135": 1
+    },
+    "contacts": {
+      "FM135.Check.Cabin": [
+        [
+          3.0,
+          0.47,
+          0.0
+        ]
+      ],
+      "FM135.Check.Silent": [
+        [
+          3.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "FM135.Check.Resumed": [
+        [
+          3.0,
+          0.47,
+          0.0
+        ]
+      ],
+      "FM135.Check.Stopped": [
+        [
+          3.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "FM135.Check.Restart": [
+        [
+          3.0,
+          0.47,
+          0.0
+        ]
+      ],
+      "Car.Parked": [
+        [
+          -358.745,
+          62.537,
+          93.8
+        ],
+        [
+          -358.745,
+          62.537,
+          93.8
+        ]
+      ],
+      "FM135.Check.Outside": [
+        [
+          0.0,
+          0.131,
+          0.0
+        ]
+      ],
+      "FM135.Check.Middle": [
+        [
+          0.0,
+          0.038,
+          0.0
+        ]
+      ],
+      "FM135.Check.Far": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "FM135.Check.Near": [
+        [
+          0.0,
+          0.131,
+          0.0
+        ]
+      ],
+      "FM135.Check.Reboard": [
+        [
+          3.0,
+          0.469,
+          0.0
+        ]
+      ],
+      "FM135.Check.Parked": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    }
+  },
+  "rRopes": {
+    "package": "CheckR",
+    "exit": "clean",
+    "shots": 10,
+    "events": {
+      "17R.PartnerCollider17R.Bound": 1,
+      "17Q.Bundle.Bound": 1,
+      "17R.Hook17R.Bound": 1,
+      "Hero17.Anim.A17_LockerTakeR": 1,
+      "Hero17.Anim.A17_GloveRopesR": 2,
+      "Test.Ropes": 1
+    },
+    "contacts": {}
+  },
+  "rRadioBusy": {
+    "package": "CheckR",
+    "exit": "clean",
+    "shots": 6,
+    "events": {
+      "17R.PartnerCollider17R.Bound": 1,
+      "17Q.Bundle.Bound": 1,
+      "17R.Hook17R.Bound": 1,
+      "Car.Open": 2,
+      "Car.SpringMount": 1,
+      "Hero17.Anim.A17_BoardLeftR": 4,
+      "Car.Drive": 2,
+      "Hero17.Anim.A17_DriverR": 4,
+      "FM135.Tuned": 1,
+      "FM135.Check.Cabin": 1,
+      "FM135.Playing": 1,
+      "FM135.Off": 1,
+      "Hero17.Anim.A17_RadioR": 2,
+      "FM135.Check.Silent": 1,
+      "FM135.On": 1,
+      "FM135.Check.Resumed": 1,
+      "FM135.Check.Stopped": 1,
+      "FM135.Check.Restart": 1,
+      "Car.ExitDriver": 2,
+      "Car.Leave": 2,
+      "Car.Parked": 2,
+      "FM135.Check.Outside": 1,
+      "FM135.Check.Middle": 1,
+      "FM135.Check.Far": 1,
+      "FM135.Check.Near": 1,
+      "FM135.Check.Reboard": 1,
+      "FM135.Check.Parked": 1,
+      "FM135.Continuous": 1,
+      "Test.Radio135": 1
+    },
+    "contacts": {
+      "FM135.Check.Cabin": [
+        [
+          3.0,
+          0.469,
+          0.0
+        ]
+      ],
+      "FM135.Check.Silent": [
+        [
+          3.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "FM135.Check.Resumed": [
+        [
+          3.0,
+          0.47,
+          0.0
+        ]
+      ],
+      "FM135.Check.Stopped": [
+        [
+          3.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "FM135.Check.Restart": [
+        [
+          3.0,
+          0.47,
+          0.0
+        ]
+      ],
+      "Car.Parked": [
+        [
+          -358.745,
+          62.537,
+          93.8
+        ],
+        [
+          -358.745,
+          62.537,
+          93.8
+        ]
+      ],
+      "FM135.Check.Outside": [
+        [
+          0.0,
+          0.131,
+          0.0
+        ]
+      ],
+      "FM135.Check.Middle": [
+        [
+          0.0,
+          0.038,
+          0.0
+        ]
+      ],
+      "FM135.Check.Far": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "FM135.Check.Near": [
+        [
+          0.0,
+          0.131,
+          0.0
+        ]
+      ],
+      "FM135.Check.Reboard": [
+        [
+          3.0,
+          0.467,
+          0.0
+        ]
+      ],
+      "FM135.Check.Parked": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    }
+  },
+  "r2Side17R": {
+    "package": "CheckR2",
+    "exit": "clean",
+    "shots": 21,
+    "events": {
+      "17R.PartnerCollider17R.Bound": 1,
+      "17Q.Bundle.Bound": 1,
+      "17R.Hook17R.Bound": 1,
+      "17R.Side.Transfer": 2,
+      "Hero17.Anim.A17_CrossRailR": 2,
+      "Climb.Land": 2,
+      "17R.Side.There": 1,
+      "17R.Side.Back": 1
+    },
+    "contacts": {
+      "17R.Side.Transfer": [
+        [
+          1347.0,
+          865.0,
+          453.3
+        ],
+        [
+          1347.0,
+          695.0,
+          453.3
+        ]
+      ],
+      "17R.Side.There": [
+        [
+          1347.0,
+          865.0,
+          451.05
+        ]
+      ],
+      "17R.Side.Back": [
+        [
+          1347.0,
+          695.0,
+          451.05
+        ]
+      ]
+    }
+  },
+  "r2District17R": {
+    "package": "CheckR2",
+    "exit": "clean",
+    "shots": 8,
+    "events": {
+      "17R.PartnerCollider17R.Bound": 1,
+      "17Q.Bundle.Bound": 1,
+      "17R.Hook17R.Bound": 1,
+      "17R.District.End": 1
+    },
+    "contacts": {}
+  },
+  "r2Gate15": {
+    "package": "CheckR2",
+    "exit": "clean",
+    "shots": 2,
+    "events": {
+      "17R.PartnerCollider17R.Bound": 1,
+      "17Q.Bundle.Bound": 1,
+      "17R.Hook17R.Bound": 1,
+      "Gate15.OnFoot.OK": 1,
+      "Car.Open": 1,
+      "Car.SpringMount": 1,
+      "Hero17.Anim.A17_BoardLeftR": 1,
+      "Car.Drive": 1,
+      "Hero17.Anim.A17_DriverR": 1,
+      "FM135.Tuned": 1,
+      "Gate15.Far.OK": 1,
+      "17R.Gate.BumperCm": 1,
+      "Gate15.Approach.OK": 1,
+      "Gate15.Crossing.OK": 1,
+      "Gate15.Rear.OK": 1,
+      "Gate15.Clear.OK": 1,
+      "Test.Gate15": 1
+    },
+    "contacts": {
+      "17R.Gate.BumperCm": [
+        [
+          413.35,
+          -0.0,
+          627.3
+        ]
+      ]
+    }
+  },
+  "r2Glass": {
+    "package": "CheckR2",
+    "exit": "clean",
+    "shots": 6,
+    "events": {
+      "17R.PartnerCollider17R.Bound": 1,
+      "17Q.Bundle.Bound": 1,
+      "17R.Hook17R.Bound": 1,
+      "Test.Glass": 1
+    },
+    "contacts": {}
+  },
+  "r2Pace": {
+    "package": "CheckR2",
+    "exit": "clean",
+    "shots": 0,
+    "events": {
+      "17R.PartnerCollider17R.Bound": 1,
+      "17Q.Bundle.Bound": 1,
+      "17R.Hook17R.Bound": 1,
+      "Car.Open": 1,
+      "Car.SpringMount": 1,
+      "Hero17.Anim.A17_BoardLeftR": 1,
+      "Car.Drive": 1,
+      "Hero17.Anim.A17_DriverR": 5,
+      "FM135.Tuned": 1,
+      "17P.Shift.FromTo": 4,
+      "Hero17.Anim.A17_ShiftR": 4,
+      "17P.Shift.Done": 4,
+      "Test.Pace": 1
+    },
+    "contacts": {}
+  },
+  "r2PaceRepeat": {
+    "package": "CheckR2",
+    "exit": "clean",
+    "shots": 0,
+    "events": {
+      "17R.PartnerCollider17R.Bound": 1,
+      "17Q.Bundle.Bound": 1,
+      "17R.Hook17R.Bound": 1,
+      "Car.Open": 1,
+      "Car.SpringMount": 1,
+      "Hero17.Anim.A17_BoardLeftR": 1,
+      "Car.Drive": 1,
+      "Hero17.Anim.A17_DriverR": 5,
+      "FM135.Tuned": 1,
+      "17P.Shift.FromTo": 4,
+      "Hero17.Anim.A17_ShiftR": 4,
+      "17P.Shift.Done": 4,
+      "Test.Pace": 1
+    },
+    "contacts": {}
+  },
+  "r2Meter17Q": {
+    "package": "CheckR2",
+    "exit": "clean",
+    "shots": 0,
+    "events": {
+      "17R.PartnerCollider17R.Bound": 1,
+      "17Q.Bundle.Bound": 1,
+      "17R.Hook17R.Bound": 1,
+      "Balcony133.Catch": 1,
+      "17Q.Grip.PalmErrorCm": 11,
+      "Climb.Land": 2,
+      "17Q.Deck": 1,
+      "Balcony133.Leave": 1,
+      "Balcony133.Free": 1,
+      "17Q.Street": 1
+    },
+    "contacts": {
+      "Balcony133.Catch": [
+        [
+          1347.0,
+          497.0,
+          461.8
+        ]
+      ],
+      "17Q.Grip.PalmErrorCm": [
+        [
+          0.0,
+          0.0,
+          -1.4
+        ],
+        [
+          0.0,
+          0.0,
+          -1.4
+        ],
+        [
+          0.0,
+          0.0,
+          -1.4
+        ],
+        [
+          0.0,
+          0.0,
+          -1.4
+        ],
+        [
+          0.0,
+          0.0,
+          -1.4
+        ],
+        [
+          0.0,
+          0.0,
+          -1.4
+        ],
+        [
+          0.0,
+          0.0,
+          -1.4
+        ],
+        [
+          0.0,
+          -0.185,
+          -1.887
+        ],
+        [
+          0.0,
+          0.0,
+          -1.4
+        ],
+        [
+          0.0,
+          0.0,
+          -1.4
+        ],
+        [
+          0.0,
+          0.0,
+          -1.4
+        ]
+      ],
+      "17Q.Deck": [
+        [
+          1347.0,
+          575.0,
+          451.05
+        ]
+      ],
+      "Balcony133.Leave": [
+        [
+          1297.0,
+          575.0,
+          461.8
+        ]
+      ],
+      "17Q.Street": [
+        [
+          1223.0,
+          575.0,
+          90.15
+        ]
+      ]
+    }
+  },
+  "r2HornBusy": {
+    "package": "CheckR2",
+    "exit": "clean",
+    "shots": 6,
+    "events": {
+      "17R.PartnerCollider17R.Bound": 1,
+      "17Q.Bundle.Bound": 1,
+      "17R.Hook17R.Bound": 1,
+      "Car.Open": 1,
+      "Car.SpringMount": 1,
+      "Hero17.Anim.A17_BoardLeftR": 1,
+      "Car.Drive": 1,
+      "Hero17.Anim.A17_DriverR": 7,
+      "FM135.Tuned": 1,
+      "17N.Horn.On": 1,
+      "Hero17.Anim.A17_HornR": 1,
+      "17P.Shift.FromTo": 6,
+      "17R.Horn.Cancel": 1,
+      "Hero17.Anim.A17_ShiftR": 6,
+      "17P.Shift.KnuckleDelta": 99,
+      "17P.Shift.Done": 6,
+      "Test.Rim": 1
+    },
+    "contacts": {
+      "17P.Shift.KnuckleDelta": [
+        [
+          0.395,
+          -1.07,
+          4.825
+        ],
+        [
+          0.346,
+          -1.09,
+          4.648
+        ],
+        [
+          0.346,
+          -1.09,
+          4.648
+        ],
+        [
+          0.346,
+          -1.09,
+          4.648
+        ],
+        [
+          0.346,
+          -1.09,
+          4.648
+        ],
+        [
+          0.346,
+          -1.09,
+          4.648
+        ],
+        [
+          0.346,
+          -1.09,
+          4.648
+        ],
+        [
+          0.346,
+          -1.09,
+          4.648
+        ],
+        [
+          0.346,
+          -1.09,
+          4.648
+        ],
+        [
+          0.376,
+          -1.107,
+          4.648
+        ],
+        [
+          0.952,
+          -1.44,
+          4.657
+        ],
+        [
+          1.387,
+          -1.692,
+          4.74
+        ],
+        [
+          1.745,
+          -1.894,
+          4.934
+        ],
+        [
+          0.761,
+          -1.278,
+          4.713
+        ],
+        [
+          0.553,
+          -0.73,
+          4.55
+        ],
+        [
+          0.762,
+          -0.363,
+          4.498
+        ],
+        [
+          0.986,
+          0.019,
+          4.484
+        ],
+        [
+          0.902,
+          -0.125,
+          4.579
+        ],
+        [
+          0.728,
+          -0.419,
+          4.647
+        ],
+        [
+          0.763,
+          -0.911,
+          5.925
+        ],
+        [
+          0.14,
+          -1.465,
+          4.632
+        ],
+        [
+          -0.048,
+          -1.818,
+          4.641
+        ],
+        [
+          -0.358,
+          -2.389,
+          4.743
+        ],
+        [
+          -0.24,
+          -2.184,
+          4.805
+        ],
+        [
+          -0.0,
+          -1.745,
+          4.783
+        ],
+        [
+          -0.205,
+          -0.908,
+          4.527
+        ],
+        [
+          -0.795,
+          -0.482,
+          4.404
+        ],
+        [
+          -1.075,
+          -0.329,
+          4.525
+        ],
+        [
+          -0.033,
+          -0.899,
+          4.594
+        ],
+        [
+          1.236,
+          -1.575,
+          4.667
+        ],
+        [
+          1.689,
+          -1.812,
+          4.834
+        ],
+        [
+          1.461,
+          -1.686,
+          4.857
+        ],
+        [
+          0.13,
+          -1.564,
+          4.775
+        ],
+        [
+          -0.013,
+          -1.856,
+          4.894
+        ],
+        [
+          -0.207,
+          -2.251,
+          5.108
+        ],
+        [
+          -0.078,
+          -2.01,
+          5.086
+        ],
+        [
+          0.069,
+          -1.728,
+          4.996
+        ],
+        [
+          0.679,
+          -1.121,
+          5.891
+        ],
+        [
+          0.694,
+          -0.665,
+          4.447
+        ],
+        [
+          0.777,
+          -0.401,
+          4.319
+        ],
+        [
+          0.945,
+          0.18,
+          4.119
+        ],
+        [
+          0.904,
+          0.014,
+          4.239
+        ],
+        [
+          0.843,
+          -0.178,
+          4.399
+        ],
+        [
+          0.622,
+          -0.619,
+          4.513
+        ],
+        [
+          -0.169,
+          -0.779,
+          4.452
+        ],
+        [
+          -0.748,
+          -0.631,
+          4.448
+        ],
+        [
+          0.87,
+          -0.587,
+          5.257
+        ],
+        [
+          0.284,
+          -1.463,
+          4.636
+        ],
+        [
+          0.142,
+          -1.794,
+          4.656
+        ],
+        [
+          -0.044,
+          -2.217,
+          4.727
+        ],
+        [
+          0.012,
+          -2.063,
+          4.776
+        ],
+        [
+          0.089,
+          -1.843,
+          4.819
+        ],
+        [
+          0.346,
+          -1.245,
+          4.693
+        ],
+        [
+          0.433,
+          -1.036,
+          4.651
+        ],
+        [
+          0.428,
+          -1.038,
+          4.651
+        ],
+        [
+          0.422,
+          -1.04,
+          4.651
+        ],
+        [
+          0.417,
+          -1.042,
+          4.651
+        ],
+        [
+          0.412,
+          -1.044,
+          4.651
+        ],
+        [
+          0.407,
+          -1.046,
+          4.651
+        ],
+        [
+          0.352,
+          -1.151,
+          4.679
+        ],
+        [
+          0.132,
+          -1.594,
+          4.804
+        ],
+        [
+          -0.161,
+          -2.164,
+          5.071
+        ],
+        [
+          -0.162,
+          -2.164,
+          5.123
+        ],
+        [
+          0.004,
+          -1.793,
+          5.068
+        ],
+        [
+          0.387,
+          -0.888,
+          4.543
+        ],
+        [
+          0.585,
+          -0.61,
+          4.316
+        ],
+        [
+          0.92,
+          -0.169,
+          4.142
+        ],
+        [
+          0.858,
+          -0.27,
+          4.226
+        ],
+        [
+          0.74,
+          -0.406,
+          4.397
+        ],
+        [
+          0.479,
+          -0.746,
+          4.513
+        ],
+        [
+          0.186,
+          -1.117,
+          4.646
+        ],
+        [
+          0.186,
+          -1.118,
+          4.646
+        ],
+        [
+          0.185,
+          -1.118,
+          4.645
+        ],
+        [
+          0.185,
+          -1.118,
+          4.645
+        ],
+        [
+          0.19,
+          -1.117,
+          4.648
+        ],
+        [
+          0.19,
+          -1.118,
+          4.648
+        ],
+        [
+          0.189,
+          -1.118,
+          4.648
+        ],
+        [
+          0.189,
+          -1.118,
+          4.648
+        ],
+        [
+          0.189,
+          -1.118,
+          4.648
+        ],
+        [
+          0.189,
+          -1.119,
+          4.648
+        ],
+        [
+          0.188,
+          -1.119,
+          4.648
+        ],
+        [
+          0.188,
+          -1.119,
+          4.648
+        ],
+        [
+          0.249,
+          -1.108,
+          4.86
+        ],
+        [
+          0.188,
+          -1.124,
+          4.649
+        ],
+        [
+          0.188,
+          -1.124,
+          4.649
+        ],
+        [
+          0.188,
+          -1.124,
+          4.649
+        ],
+        [
+          0.188,
+          -1.124,
+          4.649
+        ],
+        [
+          0.188,
+          -1.124,
+          4.649
+        ],
+        [
+          0.188,
+          -1.124,
+          4.649
+        ],
+        [
+          0.188,
+          -1.124,
+          4.649
+        ],
+        [
+          -0.044,
+          -0.941,
+          4.651
+        ],
+        [
+          -0.666,
+          -0.461,
+          4.685
+        ],
+        [
+          -0.98,
+          -0.211,
+          4.861
+        ],
+        [
+          -0.712,
+          -0.435,
+          4.844
+        ],
+        [
+          -0.107,
+          -1.494,
+          4.77
+        ],
+        [
+          -0.319,
+          -1.77,
+          4.897
+        ],
+        [
+          -0.582,
+          -2.11,
+          5.107
+        ],
+        [
+          -0.48,
+          -1.978,
+          5.133
+        ],
+        [
+          -0.233,
+          -1.655,
+          5.0
+        ]
+      ]
+    }
+  },
+  "r2PaceSolo": {
+    "package": "CheckR2",
+    "exit": "clean",
+    "shots": 0,
+    "events": {
+      "17R.PartnerCollider17R.Bound": 1,
+      "17Q.Bundle.Bound": 1,
+      "17R.Hook17R.Bound": 1,
+      "Car.Open": 1,
+      "Car.SpringMount": 1,
+      "Hero17.Anim.A17_BoardLeftR": 1,
+      "Car.Drive": 1,
+      "Hero17.Anim.A17_DriverR": 5,
+      "FM135.Tuned": 1,
+      "17P.Shift.FromTo": 4,
+      "Hero17.Anim.A17_ShiftR": 4,
+      "17P.Shift.Done": 4,
+      "Test.Pace": 1
+    },
+    "contacts": {}
+  },
+  "r2RadioTimed": {
+    "package": "CheckR2",
+    "exit": "clean",
+    "shots": 6,
+    "events": {
+      "17R.PartnerCollider17R.Bound": 1,
+      "17Q.Bundle.Bound": 1,
+      "17R.Hook17R.Bound": 1,
+      "Car.Open": 2,
+      "Car.SpringMount": 1,
+      "Hero17.Anim.A17_BoardLeftR": 4,
+      "Car.Drive": 2,
+      "Hero17.Anim.A17_DriverR": 4,
+      "FM135.Tuned": 1,
+      "Hero17.Anim.A17_HornR": 1,
+      "FM135.Check.Cabin": 1,
+      "FM135.Off": 1,
+      "17R.Horn.Cancel": 1,
+      "Hero17.Anim.A17_RadioR": 2,
+      "FM135.Check.Silent": 1,
+      "FM135.On": 1,
+      "FM135.Check.Resumed": 1,
+      "FM135.Check.Stopped": 1,
+      "FM135.Check.Restart": 1,
+      "Car.ExitDriver": 2,
+      "Car.Leave": 2,
+      "Car.Parked": 2,
+      "FM135.Check.Outside": 1,
+      "FM135.Check.Middle": 1,
+      "FM135.Check.Far": 1,
+      "FM135.Check.Near": 1,
+      "FM135.Check.Reboard": 1,
+      "FM135.Check.Parked": 1,
+      "Test.Radio135": 1
+    },
+    "contacts": {
+      "FM135.Check.Cabin": [
+        [
+          3.0,
+          0.469,
+          0.0
+        ]
+      ],
+      "FM135.Check.Silent": [
+        [
+          3.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "FM135.Check.Resumed": [
+        [
+          3.0,
+          0.47,
+          0.0
+        ]
+      ],
+      "FM135.Check.Stopped": [
+        [
+          3.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "FM135.Check.Restart": [
+        [
+          3.0,
+          0.47,
+          0.0
+        ]
+      ],
+      "Car.Parked": [
+        [
+          -358.745,
+          62.537,
+          93.8
+        ],
+        [
+          -358.745,
+          62.537,
+          93.8
+        ]
+      ],
+      "FM135.Check.Outside": [
+        [
+          0.0,
+          0.131,
+          0.0
+        ]
+      ],
+      "FM135.Check.Middle": [
+        [
+          0.0,
+          0.038,
+          0.0
+        ]
+      ],
+      "FM135.Check.Far": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "FM135.Check.Near": [
+        [
+          0.0,
+          0.131,
+          0.0
+        ]
+      ],
+      "FM135.Check.Reboard": [
+        [
+          3.0,
+          0.467,
+          0.0
+        ]
+      ],
+      "FM135.Check.Parked": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    }
+  },
+  "r2RadioAudio": {
+    "package": "CheckR2",
+    "exit": "clean",
+    "shots": 6,
+    "events": {
+      "17R.PartnerCollider17R.Bound": 1,
+      "17Q.Bundle.Bound": 1,
+      "17R.Hook17R.Bound": 1,
+      "Car.Open": 2,
+      "Car.SpringMount": 1,
+      "Hero17.Anim.A17_BoardLeftR": 4,
+      "Car.Drive": 2,
+      "Hero17.Anim.A17_DriverR": 4,
+      "FM135.Tuned": 1,
+      "17N.Horn.On": 1,
+      "Hero17.Anim.A17_HornR": 1,
+      "FM135.Check.Cabin": 1,
+      "FM135.Playing": 1,
+      "FM135.Off": 1,
+      "17R.Horn.Cancel": 1,
+      "Hero17.Anim.A17_RadioR": 2,
+      "FM135.Check.Silent": 1,
+      "FM135.On": 1,
+      "FM135.Check.Resumed": 1,
+      "FM135.Check.Stopped": 1,
+      "FM135.Check.Restart": 1,
+      "Car.ExitDriver": 2,
+      "Car.Leave": 2,
+      "Car.Parked": 2,
+      "FM135.Check.Outside": 1,
+      "FM135.Check.Middle": 1,
+      "FM135.Check.Far": 1,
+      "FM135.Check.Near": 1,
+      "FM135.Check.Reboard": 1,
+      "FM135.Check.Parked": 1,
+      "FM135.Continuous": 1,
+      "Test.Radio135": 1
+    },
+    "contacts": {
+      "FM135.Check.Cabin": [
+        [
+          3.0,
+          0.469,
+          0.0
+        ]
+      ],
+      "FM135.Check.Silent": [
+        [
+          3.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "FM135.Check.Resumed": [
+        [
+          3.0,
+          0.47,
+          0.0
+        ]
+      ],
+      "FM135.Check.Stopped": [
+        [
+          3.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "FM135.Check.Restart": [
+        [
+          3.0,
+          0.47,
+          0.0
+        ]
+      ],
+      "Car.Parked": [
+        [
+          -358.745,
+          62.537,
+          93.8
+        ],
+        [
+          -358.745,
+          62.537,
+          93.8
+        ]
+      ],
+      "FM135.Check.Outside": [
+        [
+          0.0,
+          0.131,
+          0.0
+        ]
+      ],
+      "FM135.Check.Middle": [
+        [
+          0.0,
+          0.038,
+          0.0
+        ]
+      ],
+      "FM135.Check.Far": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "FM135.Check.Near": [
+        [
+          0.0,
+          0.131,
+          0.0
+        ]
+      ],
+      "FM135.Check.Reboard": [
+        [
+          3.0,
+          0.467,
+          0.0
+        ]
+      ],
+      "FM135.Check.Parked": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    }
+  }
+}

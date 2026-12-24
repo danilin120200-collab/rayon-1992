@@ -1,0 +1,84 @@
+{
+  "final": [
+    {
+      "beam": "off",
+      "rectPx": [
+        398,
+        454,
+        840,
+        550
+      ],
+      "pixels": 2664,
+      "meanLuma": 40.147,
+      "meanAbsChange": 0.0,
+      "brighterBy20": 0
+    },
+    {
+      "beam": "dipped",
+      "rectPx": [
+        398,
+        454,
+        840,
+        550
+      ],
+      "pixels": 2664,
+      "meanLuma": 40.159,
+      "meanAbsChange": 0.21,
+      "brighterBy20": 0
+    },
+    {
+      "beam": "high",
+      "rectPx": [
+        398,
+        454,
+        840,
+        550
+      ],
+      "pixels": 2664,
+      "meanLuma": 40.152,
+      "meanAbsChange": 0.176,
+      "brighterBy20": 0
+    }
+  ],
+  "before": [
+    {
+      "beam": "off",
+      "rectPx": [
+        398,
+        454,
+        840,
+        550
+      ],
+      "pixels": 2664,
+      "meanLuma": 40.146,
+      "meanAbsChange": 0.0,
+      "brighterBy20": 0
+    },
+    {
+      "beam": "dipped",
+      "rectPx": [
+        398,
+        454,
+        840,
+        550
+      ],
+      "pixels": 2664,
+      "meanLuma": 40.161,
+      "meanAbsChange": 0.213,
+      "brighterBy20": 0
+    },
+    {
+      "beam": "high",
+      "rectPx": [
+        398,
+        454,
+        840,
+        550
+      ],
+      "pixels": 2664,
+      "meanLuma": 60.589,
+      "meanAbsChange": 20.469,
+      "brighterBy20": 450
+    }
+  ]
+}

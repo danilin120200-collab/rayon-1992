@@ -99,10 +99,17 @@ foreach ($route in $routes.Keys) {
         }
         if ($route -eq 'Cockpit') {
             if ($log.Contains('all audio being disabled')) { throw 'Audio disabled' }
-            foreach ($soundEvent in @('17N.Horn.On','17N.Horn.Release','17R.Horn.PalmDelta')) {
+            foreach ($soundEvent in @('17N.Horn.On','17R.Horn.PalmDelta')) {
                 $countEvent = [regex]::Matches($log,[regex]::Escape($soundEvent)).Count
                 if ($countEvent -ne 2) { throw "$soundEvent occurred $countEvent times, expected 2" }
             }
+            $events = [regex]::Matches($log,'17N\.Horn\.(?:On|Release)|17R\.Horn\.Cancel') | ForEach-Object Value
+            if (($events -join ',') -ne '17N.Horn.On,17R.Horn.Cancel,17N.Horn.On,17N.Horn.Release'){
+                throw "Unexpected held and tapped horn events $events"
+            }
+            $shift=[regex]::Match($log,'\]\[\s*(\d+)\]LogBlueprintUserMessages:.*17P\.Shift\.FromTo')
+            $cancel=[regex]::Match($log,'\]\[\s*(\d+)\]LogBlueprintUserMessages:.*17R\.Horn\.Cancel')
+            if (!$shift.Success -or !$cancel.Success -or $shift.Groups[1].Value -ne $cancel.Groups[1].Value) { throw 'Horn outlived shift start' }
         }
         Write-Output "$name completed, $($images.Count) images in $case\Saved\Screenshots\Windows"
     } catch {

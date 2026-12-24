@@ -35,7 +35,7 @@ $maps=if($Name -eq '16qa'){'/Game/Street/Block+/Game/Street/RefStand'}else{'/Gam
 if ($Task -in 'edit','cook') {
  $params=if($Task -eq 'edit'){"-run=pythonscript -script=$w\polish17r.py -userdir=$pr\Saved\Studio17 -NoShaderCompile -DDC=(Local) -NoAssetRegistryCache"}else{"-userdir=$pr\Saved\Bakery -DDC=(Local,InstalledEnginePak) -DisablePlugins=MetaHumanCharacter,ChaosVehiclesPlugin -run=cook -targetplatform=Windows -Map=$maps -NoZenStore -NoLoadingScreen -NoShaderWorkerDebug -NoAsyncLoadingThread -NoScreenMessages -CookCultures=en+ru -SkipCookingEditorContent"}
  $params="$prj $params -unattended -NoSound -nosplash -nop4 -NoLiveCoding -NullRHI -LocalDataCachePath=$loc\Rayon1992\DerivedDataCache -NoCrashDialog -NoCrashReportClient -NoLogTimes -abslog=$log -stdout -fullstdoutlogoutput -NoAutoSDK -NoZenAutoLaunch -NoUba -NoSteam -NoHangDetection -NoTimeout -NoPythonPipInstall"
- if($Task -eq 'edit' -and $Name -in @('detail17r','rigid17r')){$params=$params.Replace('polish17r.py',"$Name.py")}
+ if($Task -eq 'edit' -and $Name -in @('detail17r','rigid17r','shade17r')){$params=$params.Replace('polish17r.py',"$Name.py")}
  if($Task -eq 'cook' -and $Iterative){$params+=" -legacyiterative -ini:Editor:[CookSettings]:LegacyIterativeIgnoreIni=True"}
  try {Run-Quiet "$ue\Binaries\Win64\UnrealEditor-Cmd.exe" "$ue\Binaries\Win64" $params "$w\$Task$Name"}
  finally {if ($Task -eq 'edit') {$editorLock.Dispose()}}

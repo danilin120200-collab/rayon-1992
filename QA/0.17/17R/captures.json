@@ -1,0 +1,292 @@
+[
+  {
+    "file": "yard.jpg",
+    "sha256": "BA4C733484E120FDB5BC6A8A3EB7F28D9F5E25DF10B8BD952CA79739FB070600",
+    "source": [
+      {
+        "path": "run17_r2District17R\\Saved\\Screenshots\\Windows\\ScreenShot00001.png",
+        "sha256": "3AFB230F9D02A52767C8BC7A9C705B73EAFB79942E60BD3C477F33D209A6BEFE",
+        "caption": "Подъезд виден через смещённый проём"
+      },
+      {
+        "path": "run17_r2District17R\\Saved\\Screenshots\\Windows\\ScreenShot00002.png",
+        "sha256": "19ADF8958E284454D305C37BAFE25AE0154FFB7B05C5DD4FD025D54261EC5425",
+        "caption": "Галина в киоске во дворе"
+      },
+      {
+        "path": "run17_r2District17R\\Saved\\Screenshots\\Windows\\ScreenShot00003.png",
+        "sha256": "E7166994ECE9078FAE36E2B9CC41196DBFCD3BDDD3BE20533BA6D10649149CE7",
+        "caption": "Цех · крайний верстак у выступа стены"
+      },
+      {
+        "path": "run17_r2Gate15\\Saved\\Screenshots\\Windows\\ScreenShot00001.png",
+        "sha256": "606FE541A27F105110F86CF318F23F7D51DBB81091825D189E12B757445F5809",
+        "caption": "Завод · проезд после подъёма стрелы"
+      }
+    ]
+  },
+  {
+    "file": "light.jpg",
+    "sha256": "950656ECE0BD266FC5232314FC51986C41EADE718379716E61A62957322F7042",
+    "source": [
+      {
+        "path": "run17_r2District17R\\Saved\\Screenshots\\Windows\\ScreenShot00004.png",
+        "sha256": "4C3294809601D307F91A6AA03F57BE4777BD5A7DFB0C4330DB3BB7F6E10C8EF7",
+        "caption": "Боксёрский зал · фары выключены"
+      },
+      {
+        "path": "run17_r2District17R\\Saved\\Screenshots\\Windows\\ScreenShot00005.png",
+        "sha256": "28D55495A28A45BA867FC65B8723905680E30C90ED4DD06E7AAA7D111651F378",
+        "caption": "Ближний свет"
+      },
+      {
+        "path": "run17_r2District17R\\Saved\\Screenshots\\Windows\\ScreenShot00006.png",
+        "sha256": "0030737F932415BBF5232F68A9100970EFCFADF1A642EE149F52D8DA1A0BB53A",
+        "caption": "Дальний свет"
+      },
+      {
+        "path": "run17_r2District17R\\Saved\\Screenshots\\Windows\\ScreenShot00007.png",
+        "sha256": "711478CB5F6D90642D636EDC11A9F56196BD9C00E238D5BD4B92ACD68632045A",
+        "caption": "Та же стена со стороны улицы"
+      }
+    ]
+  },
+  {
+    "file": "booths.jpg",
+    "sha256": "B4C0930AA2D1F56884E1D85B5261C6B1485FCF00A8430ADB0D8B06C9DFC580B7",
+    "source": [
+      {
+        "path": "run17_rDepot17Q\\Saved\\Screenshots\\Windows\\ScreenShot00000.png",
+        "sha256": "3B02B34B7C650B9A4D20F2FB71C681D6497688CAF29DA681621E47B1D423020B",
+        "caption": "КПП · вид из окна проходной"
+      },
+      {
+        "path": "run17_rDepot17Q\\Saved\\Screenshots\\Windows\\ScreenShot00015.png",
+        "sha256": "5F24E2E326597741A06F4BE4A345529BD1F1F166C9BF76CF7B1751EEC4929D66",
+        "caption": "Папки и часы за спиной охранника"
+      },
+      {
+        "path": "run17_rDepot17Q\\Saved\\Screenshots\\Windows\\ScreenShot00040.png",
+        "sha256": "8BC478D385525C03A758F97ED5A1C071385E648449B56F947532079984B1DD9C",
+        "caption": "АЗС · вид через решётку"
+      },
+      {
+        "path": "run17_rDepot17Q\\Saved\\Screenshots\\Windows\\ScreenShot00042.png",
+        "sha256": "F475F51D5F946745DEAC6073EC695DA6BADDBD00AB6A711C1AF1F2F1A93F97A8",
+        "caption": "Архив и ёмкости на полках АЗС"
+      }
+    ]
+  },
+  {
+    "file": "steps.jpg",
+    "sha256": "AEAFC3591C6A31A20802A978FDCB45737513A8643B734E7A11E596F2BBC9A4D1",
+    "source": [
+      {
+        "path": "run17_rSteps17R\\Saved\\Screenshots\\Windows\\ScreenShot00003.png",
+        "sha256": "F3AC087B1E0B4416F097644365EC29DA79D9954AED70614C63440447E05A337E",
+        "caption": "Начало марша"
+      },
+      {
+        "path": "run17_rSteps17R\\Saved\\Screenshots\\Windows\\ScreenShot00009.png",
+        "sha256": "E5C0349B8766092CEE2783C1AC64C822EF00B37F2B4B0264D2CD8249936E5918",
+        "caption": "Спуск по ступеням"
+      },
+      {
+        "path": "run17_rSteps17R\\Saved\\Screenshots\\Windows\\ScreenShot00015.png",
+        "sha256": "90C514E2E6B59CF7627E43BBAE8977F2719B1B92AC27704F7D26DB67AD28B7C3",
+        "caption": "Нижняя ступень"
+      },
+      {
+        "path": "run17_rSteps17R\\Saved\\Screenshots\\Windows\\ScreenShot00018.png",
+        "sha256": "0F9CC39E59A554C9283EEA54DC3D503921412BF2470F7427DABF12E178BF506D",
+        "caption": "Выход на площадку"
+      }
+    ]
+  },
+  {
+    "file": "balcony.jpg",
+    "sha256": "95878E082106763C64C419FD7ED6E93274B9E7B9E137E338A242679D775A5D39",
+    "source": [
+      {
+        "path": "run17_r2Side17R\\Saved\\Screenshots\\Windows\\ScreenShot00000.png",
+        "sha256": "A6C4FF2BB69CD63AFA6E7A72B1B4B593B2C54152696EF0AB623C240B9C12FD27",
+        "caption": "На балконе перед переходом"
+      },
+      {
+        "path": "run17_r2Side17R\\Saved\\Screenshots\\Windows\\ScreenShot00003.png",
+        "sha256": "EEFF260994E81410A67F880569004366B9BFA95248EDD6A0673EEEB0A65ABEFA",
+        "caption": "Перенос веса на руки"
+      },
+      {
+        "path": "run17_r2Side17R\\Saved\\Screenshots\\Windows\\ScreenShot00005.png",
+        "sha256": "D3B4D5CED3086E53326473A702DB40D48CFF9674ADE00E9BDA750FB17F5C7D8C",
+        "caption": "Проход над ограждениями"
+      },
+      {
+        "path": "run17_r2Side17R\\Saved\\Screenshots\\Windows\\ScreenShot00010.png",
+        "sha256": "893B19C4F1B163522EC9C1CA825BC11C17015262E22720C2FE5A053103C28AA8",
+        "caption": "На соседней плите"
+      },
+      {
+        "path": "run17_r2Side17R\\Saved\\Screenshots\\Windows\\ScreenShot00016.png",
+        "sha256": "BE98F209D502778CCC9C9F86B136C444F5EFD43B13BDE12D795B95335E899646",
+        "caption": "Обратный переход"
+      },
+      {
+        "path": "run17_r2Side17R\\Saved\\Screenshots\\Windows\\ScreenShot00020.png",
+        "sha256": "32F191E98B2B21F208EB5AA172AEB63E1E895FD708ADBE9D8EC333C8C1376D43",
+        "caption": "Возвращение на исходный балкон"
+      }
+    ]
+  },
+  {
+    "file": "car.jpg",
+    "sha256": "0F1D971189D5611CB92C946952868EFD0EA0284D652FC9B7440F7EEA8CBF4A2A",
+    "source": [
+      {
+        "path": "run17_rBoard\\Saved\\Screenshots\\Windows\\ScreenShot00002.png",
+        "sha256": "C9E4DBDFFCF749E2FAA0BECA03EC3B1FAFDBF00394010D731863F20B52F39838",
+        "caption": "Левая дверь · поворот к сиденью"
+      },
+      {
+        "path": "run17_rBoard\\Saved\\Screenshots\\Windows\\ScreenShot00003.png",
+        "sha256": "138E726A98F9A22C0F49C7D350876F0976BA4BD7FB427C6AB46CDD08D4169408",
+        "caption": "Иван опускается на сиденье"
+      },
+      {
+        "path": "run17_rBoard\\Saved\\Screenshots\\Windows\\ScreenShot00005.png",
+        "sha256": "414290BF134B38A01EF9F619786041965D56CFCF96FAED55F6D27594FAF71D9F",
+        "caption": "Ноги в салоне"
+      },
+      {
+        "path": "run17_rBoard\\Saved\\Screenshots\\Windows\\ScreenShot00009.png",
+        "sha256": "A564FB88F70A01E80EE365D6CB68D25673691A4F67FE8048E1A48F13CE2D39BC",
+        "caption": "Выход с места водителя"
+      },
+      {
+        "path": "run17_rBoard\\Saved\\Screenshots\\Windows\\ScreenShot00013.png",
+        "sha256": "5CDE1B4A10E05D526360EAF7D402999C0427AB2FE5BD2493DA5D6B2D1A6776CA",
+        "caption": "Правая дверь · разворот"
+      },
+      {
+        "path": "run17_rBoard\\Saved\\Screenshots\\Windows\\ScreenShot00014.png",
+        "sha256": "40C2E29823FF649594C392895D6B4E355423FB393EDCCC6A1FD7E3AC5CB03354",
+        "caption": "Посадка справа"
+      }
+    ]
+  },
+  {
+    "file": "locker.jpg",
+    "sha256": "1295264041C6884FBC34DACE92F501BDB73D779BCCA718D8EDFDCA7DB1424CA6",
+    "source": [
+      {
+        "path": "run17_rLocker133\\Saved\\Screenshots\\Windows\\ScreenShot00003.png",
+        "sha256": "251596533A196E0284B8A1751C6A9D20F087C0C755D9E1B5C0076CD563538DF4",
+        "caption": "Шкафчик № 28 · перчатки на крючке"
+      },
+      {
+        "path": "run17_rLocker133\\Saved\\Screenshots\\Windows\\ScreenShot00007.png",
+        "sha256": "4072E57D67A4F41AF4DE6DA5E46BCA9AC37A1FA2489283BCE0E8FFB97BC61C3F",
+        "caption": "Иван берётся за шнур"
+      },
+      {
+        "path": "run17_rLocker133\\Saved\\Screenshots\\Windows\\ScreenShot00009.png",
+        "sha256": "E96F0749A888D4988C59CE0DA488FC772853D6B114D02034983AE0CAE4EF4FF3",
+        "caption": "Перчатки в руке перед переодеванием"
+      },
+      {
+        "path": "run17_rLocker133\\Saved\\Screenshots\\Windows\\ScreenShot00021.png",
+        "sha256": "476C433722F0AC290BD5741604ECBDE5E5406E214286E7155F6AD1CBAB0FACB5",
+        "caption": "Обратное движение"
+      },
+      {
+        "path": "run17_rLocker133\\Saved\\Screenshots\\Windows\\ScreenShot00027.png",
+        "sha256": "EA3257A45B98AB508418803577B792F65084CC05EA79A4BF530D4F8D5C5343A8",
+        "caption": "Перчатки снова на крючке"
+      },
+      {
+        "path": "run17_rLocker133\\Saved\\Screenshots\\Windows\\ScreenShot00033.png",
+        "sha256": "255162D965E5E0E6A1E24A4FE21B8FE641F13B5E4226ADDB3EBC4685D0576375",
+        "caption": "Закрытие шкафчика"
+      }
+    ]
+  },
+  {
+    "file": "gym.jpg",
+    "sha256": "FC99188FAE819720D30B6F254CA66D32C234A58E143635DE3F1A3948E4B8E25C",
+    "source": [
+      {
+        "path": "run17_rRopes\\Saved\\Screenshots\\Windows\\ScreenShot00000.png",
+        "sha256": "DFD0C1211D90E291C125DD153D5B15401B86284BBF369FEBB3CD00E24A26E602",
+        "caption": "Миша ждёт у канатов"
+      },
+      {
+        "path": "run17_rRopes\\Saved\\Screenshots\\Windows\\ScreenShot00007.png",
+        "sha256": "BA443273FF62754423650C1C7DF1AEF22697CC622C489B8034A50A3C0B614610",
+        "caption": "Вход на ринг · первая нога внутри"
+      },
+      {
+        "path": "run17_rDuel\\Saved\\Screenshots\\Windows\\ScreenShot00005.png",
+        "sha256": "DE446679AA338CF30E74E8B7D18001CE9C7A15E028FB3BC4036884FA91891EEA",
+        "caption": "Встреча в ринге"
+      },
+      {
+        "path": "run17_rDuel\\Saved\\Screenshots\\Windows\\ScreenShot00007.png",
+        "sha256": "116D2F1A5C169E5B7B32A710F0C9CEA00190590B57AA105927C301623D68F6BA",
+        "caption": "Спарринг"
+      }
+    ]
+  },
+  {
+    "file": "mirrors.jpg",
+    "sha256": "46D986D3DDDDCFF8CC24DFCF3AB6C8B384FCB6175024FF99FD7D80623F7E5C1A",
+    "source": [
+      {
+        "path": "run17_r2Glass\\Saved\\Screenshots\\Windows\\ScreenShot00001.png",
+        "sha256": "C2B695FB9346254863FB9466D9647C78D2313421282E91BDBD292B50AE2052EC",
+        "caption": "Зеркало у ринга"
+      },
+      {
+        "path": "run17_r2Glass\\Saved\\Screenshots\\Windows\\ScreenShot00002.png",
+        "sha256": "6EF7741F8433457204F6C6A27F5AD3CCEDE8B518FC8DCBF961B0BCF925071FA0",
+        "caption": "Вид сбоку"
+      },
+      {
+        "path": "run17_r2Glass\\Saved\\Screenshots\\Windows\\ScreenShot00004.png",
+        "sha256": "F3030D30C91E4C180B7CA87D4D991F9B71197FB1005FC9537E046D3E815DCBEC",
+        "caption": "Раздевалка · отражение в среднем зеркале"
+      },
+      {
+        "path": "run17_r2Glass\\Saved\\Screenshots\\Windows\\ScreenShot00005.png",
+        "sha256": "0A44FA4D45EAFF7787D1A76FDD07AB6EC69901DA0736316511C127DB24D7F1C1",
+        "caption": "Раздевалка · другой ракурс"
+      }
+    ]
+  },
+  {
+    "file": "driver.jpg",
+    "sha256": "C735DDB85B23418D7E986B62617CA925ECFF2208D422FF44CB6912C020BE5CA1",
+    "source": [
+      {
+        "path": "run17_rCockpit\\Saved\\Screenshots\\Windows\\ScreenShot00000.png",
+        "sha256": "1E0C833BA9B24E6E7EC812F84BB54325103A0E9D26F5FFF37777977DC99AF5FC",
+        "caption": "Гудок · нажим ладонью"
+      },
+      {
+        "path": "run17_rCockpit\\Saved\\Screenshots\\Windows\\ScreenShot00002.png",
+        "sha256": "2C53515BCF7F5281C33F308AA298AEDA0538EA3798749A359BD9AB6EAD3066F1",
+        "caption": "Переключение · рука возвращается к рулю"
+      },
+      {
+        "path": "run17_rCockpit\\Saved\\Screenshots\\Windows\\ScreenShot00003.png",
+        "sha256": "43E62C45D7AA8921E424E2CB586C291EB3B716D719D1F45A2CD4AA222F350C57",
+        "caption": "Повторное короткое нажатие"
+      },
+      {
+        "path": "run17_rCockpit\\Saved\\Screenshots\\Windows\\ScreenShot00004.png",
+        "sha256": "D7888C7A92EC14500B01E633A097792653D0A3173198F1AAD3862CEB485A1A74",
+        "caption": "После отпускания кнопки"
+      }
+    ]
+  }
+]
